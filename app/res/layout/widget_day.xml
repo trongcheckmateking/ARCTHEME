@@ -1,0 +1,15 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent">
+  <ImageView android:id="@+id/glass" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/glass_wide_dark" android:scaleType="fitXY" android:contentDescription="@null"/>
+  <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="16dp" android:paddingVertical="9dp">
+    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+      <TextClock android:textSize="13sp" android:textColor="#DFFFFFFF" android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:fontFamily="sans-serif-medium" android:format12Hour="EEE, dd MMM" android:format24Hour="EEE, dd MMM"/>
+      <TextClock android:textSize="39sp" android:textColor="#FFFFFFFF" android:id="@+id/value" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:fontFamily="sans-serif-light" android:format12Hour="h:mm a" android:format24Hour="HH:mm" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="20sp" android:autoSizeMaxTextSize="40sp"/>
+      <TextView android:textSize="11sp" android:textColor="#9BF8DA" android:ellipsize="end" android:id="@+id/day_alarm" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Đồng hồ" android:maxLines="1"/>
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@+id/mini_pet" android:visibility="gone" android:layout_width="52dp" android:layout_height="52dp" android:scaleType="fitCenter" android:contentDescription="Vuốt ve"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="90dp" android:layout_height="wrap_content">
+      <TextView android:textSize="14sp" android:textColor="#9BF8DA" android:gravity="center" android:id="@+id/day_power" android:background="@drawable/widget_action_button" android:layout_width="match_parent" android:layout_height="37dp" android:text="Pin" android:fontFamily="sans-serif-medium"/>
+      <TextView android:textSize="14sp" android:textColor="#9BF8DA" android:gravity="center" android:id="@+id/day_mail" android:background="@drawable/widget_action_button" android:layout_width="match_parent" android:layout_height="37dp" android:layout_marginTop="7dp" android:text="Mail" android:fontFamily="sans-serif-medium"/>
+    </LinearLayout>
+  </LinearLayout>
+</FrameLayout>

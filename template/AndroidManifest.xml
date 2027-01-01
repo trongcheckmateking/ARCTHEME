@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="vn.luuly.arcplus.personal" android:versionCode="17" android:versionName="5.0">
+ <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
+ <application android:theme="@style/AppTheme" android:label="Arc Studio · Cá nhân" android:icon="@drawable/app_icon" android:allowBackup="false" android:usesCleartextTraffic="false">
+ <activity android:name="vn.luuly.arcpack.PackActivity" android:exported="true">
+  <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  <intent-filter>
+   <action android:name="org.adw.launcher.THEMES"/><action android:name="com.anddoes.launcher.THEME"/><action android:name="com.gau.go.launcherex.theme"/><action android:name="com.fede.launcher.THEME_ICONPACK"/><action android:name="com.novalauncher.THEME"/><action android:name="com.teslacoilsw.launcher.THEME"/><action android:name="com.actionlauncher.THEME"/><action android:name="com.dlto.atom.launcher.THEME"/><action android:name="com.tsf.shell.themes"/><category android:name="android.intent.category.DEFAULT"/>
+  </intent-filter>
+  <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="com.anddoes.launcher.THEME"/><category android:name="org.adw.launcher.THEMES"/><category android:name="com.novalauncher.THEME"/></intent-filter>
+ </activity>
+ </application>
+</manifest>

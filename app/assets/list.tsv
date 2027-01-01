@@ -1,0 +1,1431 @@
+luuly_zalo	Zalo	com.zing.zalo	VN	0	VNG 
+luuly_windywx	Windy.com · Dự báo thời tiết	com.windyty.android	APP	0	windy red weather thời tiết 
+luuly_merlinai	Merlin AI	com.foyer.merlin	APP	0	merlin chatbot 
+luuly_momo	MoMo	com.mservice.momotransfer	VN	0	 
+luuly_facebook	Facebook	com.facebook.katana	APP	0	 
+luuly_messenger	Messenger	com.facebook.orca	APP	0	 
+luuly_phone	Điện thoại	com.google.android.dialer com.android.dialer com.oplus.dialer com.oplus.phone com.android.phone com.oppo.dialer com.coloros.dialer com.oneplus.dialer com.realme.dialer com.coloros.phone com.oppo.phone	GT	0	Điện thoại Phone Phone app Dialer Dialpad Gọi điện Bàn phím gọi Ống nghe 电话 拨号 撥號
+luuly_vneid	VNeID	com.vnid	VN	0	 
+luuly_mbbank	MB Bank	com.mbmobile	VN	0	 
+luuly_playstore	CH Play	com.android.vending	APP	0	 
+luuly_gallery	Ảnh ColorOS	com.coloros.gallery3d com.oppo.gallery3d com.oplus.gallery com.android.gallery3d com.android.gallery	GT	0	  Ảnh
+luuly_shopee	Shopee	com.shopee.vn	VN	0	 
+luuly_camera	Máy ảnh	com.oplus.camera com.oppo.camera com.android.camera2 com.google.android.GoogleCamera com.android.camera	GT	0	 
+luuly_youtube	YouTube	com.google.android.youtube	APP	0	 
+luuly_chrome	Chrome	com.android.chrome com.chrome.beta com.chrome.canary com.chrome.dev	APP	0	 
+luuly_tdtu	TDTU Student	tdtu.edu.vn.apptdtsinhvien tdtu.edu.vn.apptdtnhansu com.pi.pu.tdt	VN	0	tôn đức thắng sinh viên tdt 
+luuly_fblite	Facebook Lite	com.facebook.lite	APP	0	 
+luuly_instagram	Instagram	com.instagram.android com.instagram.lite	APP	0	 
+luuly_threads	Threads	com.instagram.barcelona	APP	0	 
+luuly_tiktok	TikTok	com.zhiliaoapp.musically com.ss.android.ugc.trill	APP	0	 
+luuly_tiktoklite	TikTok Lite	com.zhiliaoapp.musically.go	APP	0	 
+luuly_whatsapp	WhatsApp	com.whatsapp	APP	0	 
+luuly_whatsbiz	WhatsApp Business	com.whatsapp.w4b	APP	0	 
+luuly_telegram	Telegram	org.telegram.messenger org.telegram.messenger.web	APP	0	 
+luuly_viber	Viber	com.viber.voip	APP	0	 
+luuly_signal	Signal	org.thoughtcrime.securesms	APP	0	 
+luuly_snap	Snapchat	com.snapchat.android	APP	0	 
+luuly_discord	Discord	com.discord	APP	0	 
+luuly_line	LINE	jp.naver.line.android	APP	0	 
+luuly_wechat	WeChat	com.tencent.mm	GT	0	 
+luuly_kakao	KakaoTalk	com.kakao.talk	APP	0	 
+luuly_xapp	X	com.twitter.android	APP	0	 
+luuly_reddit	Reddit	com.reddit.frontpage	APP	0	 
+luuly_pin	Pinterest	com.pinterest	APP	0	 
+luuly_tumblr	Tumblr	com.tumblr	APP	0	 
+luuly_tinder	Tinder	com.tinder	APP	0	 
+luuly_bumble	Bumble	com.bumble.app	APP	0	 
+luuly_lotus	Lotus Chat	vn.lotus.messenger	VN	0	 
+luuly_mocha	Mocha	com.viettel.mocha.app	VN	0	 
+luuly_linkedin	LinkedIn	com.linkedin.android	APP	0	 
+luuly_bluesky	Bluesky	xyz.blueskyweb.app	APP	0	 
+luuly_lark	Lark	com.larksuite.suite	APP	0	 
+luuly_zalopay	Zalopay	vn.com.vng.zalopay	VN	0	 
+luuly_viettelmoney	Viettel Money	com.bplus.vtpay	VN	0	 
+luuly_vnpay	VNPAY	vnpay.smartacccount	VN	0	 
+luuly_vnptmoney	VNPT Money	vnptpay.vnptmedia.vnpt.com.vnptpay	VN	0	 
+luuly_shopeepay	ShopeePay	com.beeasy.toppay	VN	0	 
+luuly_vcb	Vietcombank	com.VCB com.vcb	VN	0	 
+luuly_acb	ACB ONE	mobile.acb.com.vn	VN	0	 
+luuly_techcombank	Techcombank	vn.com.techcombank.bb.app	VN	0	 
+luuly_bidv	BIDV	com.vnpay.bidv	VN	0	 
+luuly_vietinbank	VietinBank iPay	com.vietinbank.ipay	VN	0	 
+luuly_agri	Agribank Plus	com.vnpay.Agribank3g	VN	0	 
+luuly_tpbank	TPBank	com.tpb.mb.gprsandroid	VN	0	 
+luuly_vpbank	VPBank NEO	com.vnpay.vpbankonline	VN	0	 
+luuly_vib	MyVIB	com.vib.myvib2	VN	0	 
+luuly_shb	SHB SAHA	vn.shb.saha.mbanking	VN	0	 
+luuly_sacombank	Sacombank Pay	com.sacombank.ewallet	VN	0	 
+luuly_hdbank	HDBank	com.vnpay.hdbank	VN	0	 
+luuly_msb	MSB mBank	vn.com.msb.smartBanking com.msb.digibank.retail	VN	0	 
+luuly_ocb	OCB OMNI	vn.com.ocb.awe	VN	0	 
+luuly_seabank	SeAMobile	vn.com.seabank.mb1	VN	0	 
+luuly_exim	Eximbank	com.vnpay.EximBankOmni	VN	0	 
+luuly_namabank	Nam A Bank	ops.namabank.com.vn	VN	0	 
+luuly_lpbank	LPBank	vn.com.lpb.lienviet24h	VN	0	 
+luuly_cake	Cake	xyz.be.cake	VN	0	 
+luuly_timo	Timo	io.lifestyle.plus	VN	0	 
+luuly_cimb	CIMB OCTO	vn.cimbbank.octo	VN	0	 
+luuly_hsbc	HSBC Việt Nam	vn.hsbc.hsbcvietnam	VN	0	 
+luuly_woori	Woori WON	vn.com.woori.smart	VN	0	 
+luuly_kplusbank	K PLUS Vietnam	com.kasikornbank.kplus.vn	VN	0	 
+luuly_paypal	PayPal	com.paypal.android.p2pmobile	APP	0	 
+luuly_ssi	SSI iBoard	org.ssi.iBoardSSI.Pro	VN	0	 
+luuly_tcbs	TCInvest	com.fss.tcbs.mobiletrading	VN	0	 
+luuly_vndirect	VNDIRECT	vn.com.vndirect.stocks vn.com.vndirect.protrade	VN	0	 
+luuly_mbs	MBS Mobile	vn.com.mbs.m24np	VN	0	 
+luuly_finhay	Finhay	vn.finhay.finhay	VN	0	 
+luuly_tikop	Tikop	com.tikop	VN	0	 
+luuly_homecredit	Home Credit	vn.homecredit.capp	VN	0	 
+luuly_misa	Sổ Thu Chi MISA	vn.com.misa.sothuchi	VN	0	 
+luuly_food	ShopeeFood	com.deliverynow	VN	0	 
+luuly_lazada	Lazada	com.lazada.android	VN	0	 
+luuly_tiki	Tiki	vn.tiki.app.tikiandroid	VN	0	 
+luuly_chotot	Chợ Tốt	com.chotot.vn	VN	0	 
+luuly_foody	Foody	com.foody.vn.activity	VN	0	 
+luuly_bhx	Bách Hóa Xanh	com.bachhoaxanh	VN	0	 
+luuly_dmx	Điện Máy Xanh	com.dmx.dienmayxanhvn.tgdd	VN	0	 
+luuly_mwg	Quà Tặng VIP	mwg.tgdd.loyalty	VN	0	 
+luuly_win	WiN+	com.masangroup.crownx.winplus	VN	0	 
+luuly_aeon	AEON Vietnam	com.tinhvan.aeon.customer com.aeoneshop.mobile	VN	0	 
+luuly_lotte	LOTTE Mart	vn.ldcc.martpickerapp	VN	0	 
+luuly_seven	7-Eleven	vn.sevensystem.rewards	VN	0	 
+luuly_highlands	Highlands Coffee	com.vti.highlands	VN	0	 
+luuly_katinat	Katinat	com.katinat.mobile	VN	0	 
+luuly_coffeehouse	The Coffee House	com.thecoffeehouse.guestapp	VN	0	 
+luuly_starbucks	Starbucks	com.starbucks.vn com.starbucks.mobilecard	VN	0	 
+luuly_kfc	KFC	kfc.vietnam	VN	0	 
+luuly_jolli	Jollibee	com.jollibee.loyalty	VN	0	 
+luuly_lotteria	Lotteria	com.cntt.vt.lotteria	VN	0	 
+luuly_pizza	Pizza Hut	com.pizzahut.app.vn	VN	0	 
+luuly_hasaki	Hasaki	vn.hasaki.buyer	VN	0	 
+luuly_watsons	Watsons	com.watsons.vn.android	VN	0	 
+luuly_uniqlo	UNIQLO	com.uniqlo.vn.catalogue	APP	0	 
+luuly_nike	Nike	com.nike.omega	APP	0	 
+luuly_adidas	adidas	com.adidas.app	APP	0	 
+luuly_aliexpress	AliExpress	com.alibaba.aliexpresshd	APP	0	 
+luuly_amazon	Amazon	com.amazon.mShop.android.shopping	APP	0	 
+luuly_taobao	Taobao	com.taobao.taobao	APP	0	 
+luuly_shein	SHEIN	com.zzkko	APP	0	 
+luuly_grab	Grab	com.grabtaxi.passenger	VN	0	 
+luuly_be	be	xyz.be.customer	VN	0	 
+luuly_xanhsm	Green SM	com.gsm.customer	VN	0	  Xanh SM
+luuly_maillinh	Mai Linh	ml.online.passenger	VN	0	 
+luuly_vinasun	Vinasun	com.vinasuntaxi.clientapp	VN	0	 
+luuly_bus	BusMap	com.t7.busmap com.t7.busmaphn	VN	0	 
+luuly_vinbus	VinBus	vn.vinbus.app.prd	VN	0	 
+luuly_hanoibus	Tìm Buýt	com.binhanh.bushanoi	VN	0	 
+luuly_vexere	Vexere	com.vexere.vexere	VN	0	 
+luuly_vietmap	VIETMAP LIVE	vn.vietmap.live vn.vietmap.live.v2	VN	0	 
+luuly_vinfast	VinFast	com.vinfast.companion.app com.vinfast.as	VN	0	 
+luuly_honda	My Honda+	vn.co.honda.hondacrm	VN	0	 
+luuly_vetc	VETC	vn.com.vetc.app	VN	0	 
+luuly_epass	ePass	com.viettel.etc.epass	VN	0	 
+luuly_petrolimex	Petrolimex	vn.com.petrolimexSuper vn.com.plxid	VN	0	 
+luuly_vna	Vietnam Airlines	com.vietnamairlines.android.app	VN	0	 
+luuly_vietjet	Vietjet Air	com.vietjetair.vjmobileapp	VN	0	 
+luuly_ghn	GHN	vn.ghn.app.giaohangnhanh	VN	0	 
+luuly_ghtk	GHTK	vn.giaohangtietkiem.ghtk_pro vn.ghtk.ightk.ez	VN	0	 
+luuly_viettelpost	Viettel Post	com.viettel.ViettelPost	VN	0	 
+luuly_vnpost	Vietnam Post	vn.vnpost.myvnp	VN	0	 
+luuly_jt	J&T Express	com.jtexpress.customer.vn com.jt.customer.vietnam	VN	0	 
+luuly_aha	Ahamove	com.ahamove.user	VN	0	 
+luuly_traveloka	Traveloka	com.traveloka.android	APP	0	 
+luuly_klook	Klook	com.klook	APP	0	 
+luuly_booking	Booking.com	com.booking	APP	0	 
+luuly_agoda	Agoda	com.agoda.mobile.consumer	APP	0	 
+luuly_airbnb	Airbnb	com.airbnb.android	APP	0	 
+luuly_trip	Trip.com	ctrip.english	APP	0	 
+luuly_tripadvisor	Tripadvisor	com.tripadvisor.tripadvisor	APP	0	 
+luuly_vinpearl	MyVinpearl	net.cloudhms.booking.vinpearl	APP	0	 
+luuly_vssid	VssID	com.bhxhapp	VN	0	 
+luuly_vnetraffic	VNeTraffic	com.ots.c08.vnetraffic	VN	0	 
+luuly_etax	eTax Mobile	com.etax.icanhan	VN	0	 
+luuly_ihanoi	iHanoi	com.viettel.citizens.hanoi	VN	0	 
+luuly_hcmc	Công dân số TP.HCM	vn.gov.tphcm.hcmccitizen	VN	0	 
+luuly_evnhcm	EVNHCMC	com.evnhcmc.evnmobileapp	VN	0	 
+luuly_evnhn	EVNHANOI	cskh.evnhanoi	VN	0	 
+luuly_viettel	My Viettel	com.vttm.vietteldiscovery	VN	0	 
+luuly_vnpt	My VNPT	com.vnp.myvinaphone	VN	0	 
+luuly_mobi	My MobiFone	vms.com.vn.mymobifone	VN	0	 
+luuly_hifpt	Hi FPT	com.rad.hifpt	VN	0	 
+luuly_longchau	Long Châu	vn.frt.longchau.app	VN	0	 
+luuly_pharma	Pharmacity	com.pharmacity_extracare	VN	0	 
+luuly_ankhang	An Khang	com.ankhang	VN	0	 
+luuly_medpro	Medpro	vn.com.medpro	VN	0	 
+luuly_ssk	Sổ sức khỏe	com.mohviettel.sskdt com.hspt.sskdt	VN	0	 
+luuly_batdongsan	Bất động sản	vn.com.batdongsan	VN	0	 
+luuly_vnworks	VietnamWorks	com.vietnamworks.vietnamworks	VN	0	 
+luuly_amis	MISA AMIS	vn.com.misa.amis vn.com.misa.amisworld	VN	0	 
+luuly_kiotviet	KiotViet	net.citigo.kiotviet.manager	VN	0	 
+luuly_sapo	Sapo	com.dkt.pos com.sapo.retail.pos	VN	0	 
+luuly_ytmusic	YouTube Music	com.google.android.apps.youtube.music	APP	0	 
+luuly_ytstudio	YouTube Studio	com.google.android.apps.youtube.creator	APP	0	 
+luuly_ytkids	YouTube Kids	com.google.android.apps.youtube.kids	APP	0	 
+luuly_spotify	Spotify	com.spotify.music com.spotify.lite	APP	0	 
+luuly_zing	Zing MP3	com.zing.mp3 vng.zing.mp3	VN	0	 
+luuly_nct	NhacCuaTui	ht.nct	VN	0	 
+luuly_soundcloud	SoundCloud	com.soundcloud.android	APP	0	 
+luuly_applemusic	Apple Music	com.apple.android.music	APP	0	 
+luuly_shazam	Shazam	com.shazam.android	APP	0	 
+luuly_netflix	Netflix	com.netflix.mediaclient	APP	0	 
+luuly_fptplay	FPT Play	com.fplay.activity	VN	0	 
+luuly_vieon	VieON	vieon.phim.tv	VN	0	 
+luuly_tv360	TV360	com.viettel.tv360	VN	0	 
+luuly_vtv	VTVgo	vn.vtv.vtvgo	VN	0	 
+luuly_mytv	MyTV	vn.mytvnet.mobileb2c	VN	0	 
+luuly_kplus	K+	com.irdeto.kplus	VN	0	 
+luuly_galaxyplay	Galaxy Play	vn.fimplus.app.and	VN	0	 
+luuly_iqiyi	iQIYI	com.iqiyi.i18n	APP	0	 
+luuly_wetv	WeTV	com.tencent.qqlivei18n	APP	0	 
+luuly_bilibili	Bilibili	com.bstar.intl tv.danmaku.bili	APP	0	 
+luuly_twitch	Twitch	tv.twitch.android.app	APP	0	 
+luuly_vlc	VLC	org.videolan.vlc	APP	0	 
+luuly_cgv	CGV	com.cgv.cinema.vn	VN	0	 
+luuly_lottecinema	Lotte Cinema	vn.com.lottecinema.pro	VN	0	 
+luuly_galaxy	Galaxy Cinema	com.galaxy.cinema	VN	0	 
+luuly_vnexpress	VnExpress	fr.playsoft.vnexpress	VN	0	 
+luuly_baomoi	Báo Mới	com.epi	VN	0	 
+luuly_tuoitre	Tuổi Trẻ	vn.tuoitre.app	VN	0	 
+luuly_thanhnien	Thanh niên Việt Nam	com.vnpt.tnvn	VN	0	 
+luuly_vietnamnet	VietNamNet	vn.vietnamnet.appvnn	VN	0	 
+luuly_vietcetera	Vietcetera	com.vietcetera	VN	0	 
+luuly_sms	Tin nhắn	com.google.android.apps.messaging com.android.mms com.oplus.mms	GT	0	 
+luuly_contacts	Danh bạ	com.google.android.contacts com.android.contacts com.oplus.contacts com.coloros.contacts com.oppo.contacts com.realme.contacts	GT	0	Danh bạ Contacts People 联系人 通讯录
+luuly_clock	Đồng hồ	com.coloros.alarmclock com.android.deskclock com.google.android.deskclock com.oplus.alarmclock	GT	0	 
+luuly_calendar	Lịch ColorOS	com.android.calendar com.coloros.calendar com.oplus.calendar	GT	0	  Lịch
+luuly_settings	Cài đặt	com.android.settings com.oplus.settings	GT	0	 
+luuly_calc	Máy tính	com.coloros.calculator com.google.android.calculator com.android.calculator2 com.oplus.calculator	GT	0	 
+luuly_weather	Thời tiết	com.coloros.weather2 com.coloros.weather com.oplus.weather com.google.android.apps.weather	GT	0	 
+luuly_files	Tệp	com.coloros.filemanager com.oppo.filemanager com.oplus.filemanager com.android.documentsui com.google.android.documentsui	GT	0	 
+luuly_notes	Ghi chú	com.coloros.note com.nearme.note com.oplus.note	GT	0	 
+luuly_record	Ghi âm	com.coloros.soundrecorder com.android.soundrecorder com.oplus.soundrecorder com.google.android.apps.recorder com.coloros.recorder	GT	0	 
+luuly_compass	La bàn	com.coloros.compass2 com.coloros.compass com.oplus.compass	GT	0	 
+luuly_music	Nhạc	com.heytap.music com.oppo.music com.realme.as.music com.android.music	GT	0	 
+luuly_video	Video	com.coloros.video com.heytap.yoli com.oplus.video	GT	0	 
+luuly_browser	Trình duyệt	com.heytap.browser com.coloros.browser com.nearme.browser com.android.browser	GT	0	 
+luuly_omarket	Chợ ứng dụng	com.heytap.market com.nearme.atlas com.oppo.market com.oplus.market	GT	0	 
+luuly_themes	Chủ đề	com.heytap.themestore com.nearme.themestore com.nearme.themespace com.oplus.themestore	GT	0	 
+luuly_manager	Quản lý điện thoại	com.oplus.phonemanager com.coloros.phonemanager com.coloros.safecenter com.oplus.safecenter	GT	0	 
+luuly_clone	Nhân bản điện thoại	com.coloros.backuprestore com.realme.backuprestore com.oplus.phoneclone com.heytap.datamigration	GT	0	 
+luuly_games	Trò chơi	com.oplus.gamespace com.coloros.gamespaceui com.coloros.gamespace com.nearme.gamecenter	GT	0	 
+luuly_remotectl	Điều khiển	com.oplus.consumerIRApp com.oplus.remotecontrol	GT	0	 
+luuly_oppo	My OPPO	com.oplus.member com.heytap.member com.oppo.usercenter com.oplus.vip com.oplus.account com.heytap.usercenter	GT	0	 
+luuly_cloud	HeyTap Cloud	com.heytap.cloud	GT	0	 
+luuly_headphones	HeyMelody	com.heytap.headset com.oplus.melody	GT	0	 
+luuly_health	OHealth	com.heytap.health com.heytap.health.international com.coloros.health	GT	0	OPPO Health 
+luuly_realme	realme Link	com.realme.link com.realme.linkcn	GT	0	 
+luuly_screenrec	Ghi màn hình	com.coloros.screenrecorder com.oplus.screenrecorder	GT	0	 
+luuly_download	Tải xuống	com.coloros.providers.downloads.ui com.android.providers.downloads.ui	GT	0	 
+luuly_relax	O Relax	com.coloros.relax	GT	0	 
+luuly_oplusai	Trợ lý AI	com.oplus.aiassistant com.heytap.speechassist	GT	0	 
+luuly_irscan	OSee	com.coloros.ocrscanner	GT	0	  Máy quét
+luuly_mspace	Không gian ký ức	com.oplus.aimemory	GT	0	 
+luuly_tip	Mẹo sử dụng	com.oplus.tips com.coloros.operationtips com.coloros.operationManual com.oppo.operationManual	GT	0	 
+luuly_update	Cập nhật	com.oplus.ota com.oppo.ota	GT	0	 
+luuly_search	Tìm kiếm	com.heytap.quicksearchbox com.oppo.quicksearchbox	GT	0	 
+luuly_wallpaper	Hình nền	com.google.android.apps.wallpaper com.android.wallpaper com.android.wallpaperpicker com.oplus.wallpapers	GT	0	 
+luuly_email	Thư	com.android.email	GT	0	 
+luuly_sim	Ứng dụng SIM	com.android.stk com.android.stk2	GT	0	 
+luuly_safety	An toàn	com.google.android.apps.safetyhub	GT	0	 
+luuly_wellbeing	Sức khỏe số	com.google.android.apps.wellbeing com.coloros.digitalwellbeing com.realme.wellbeing	GT	0	 
+luuly_google	Google	com.google.android.googlequicksearchbox	GT	0	Tìm kiếm Google 
+luuly_gmail	Gmail	com.google.android.gm com.google.android.gm.lite	GT	0	 
+luuly_maps	Bản đồ	com.google.android.apps.maps com.google.android.apps.mapslite	APP	0	 
+luuly_gcalendar	Google Lịch	com.google.android.calendar	APP	0	 
+luuly_gphotos	Google Photos	com.google.android.apps.photos	APP	0	 
+luuly_drive	Drive	com.google.android.apps.docs	APP	0	 
+luuly_gdocs	Google Tài liệu	com.google.android.apps.docs.editors.docs	APP	0	  Tài liệu
+luuly_sheets	Trang tính	com.google.android.apps.docs.editors.sheets	APP	0	 
+luuly_slides	Trang trình bày	com.google.android.apps.docs.editors.slides	APP	0	 
+luuly_meet	Meet	com.google.android.apps.tachyon com.google.android.apps.meetings	APP	0	 
+luuly_gchat	Google Chat	com.google.android.apps.dynamite	APP	0	 
+luuly_keep	Keep	com.google.android.keep	APP	0	 
+luuly_gtasks	Tasks	com.google.android.apps.tasks	APP	0	 
+luuly_translate	Google Dịch	com.google.android.apps.translate	APP	0	  Dịch
+luuly_wallet	Google Wallet	com.google.android.apps.walletnfcrel	APP	0	 
+luuly_glens	Google Ống kính	com.google.ar.lens	APP	0	 
+luuly_gfiles	Files by Google	com.google.android.apps.nbu.files	APP	0	 
+luuly_gtv	Google TV	com.google.android.videos	APP	0	 
+luuly_gauth	Authenticator	com.google.android.apps.authenticator2	APP	0	 
+luuly_gnews	Google Tin tức	com.google.android.apps.magazines	APP	0	 
+luuly_ghome	Google Home	com.google.android.apps.chromecast.app	APP	0	 
+luuly_gearth	Google Earth	com.google.earth	APP	0	 
+luuly_gboard	Gboard	com.google.android.inputmethod.latin com.android.inputmethod.latin	APP	0	 
+luuly_gbooks	Play Sách	com.google.android.apps.books	APP	0	 
+luuly_gzone	Play Trò chơi	com.google.android.play.games	APP	0	 
+luuly_findmy	Trung tâm tìm	com.google.android.apps.adm	APP	0	 
+luuly_gone	Google One	com.google.android.apps.subscriptions.red	APP	0	 
+luuly_gfit	Google Fit	com.google.android.apps.fitness	APP	0	 
+luuly_coccoc	Cốc Cốc	com.coccoc.trinhduyet	VN	0	 
+luuly_edge	Edge	com.microsoft.emmx	APP	0	 
+luuly_firefox	Firefox	org.mozilla.firefox	APP	0	 
+luuly_brave	Brave	com.brave.browser	APP	0	 
+luuly_opera	Opera	com.opera.browser com.opera.mini.native	APP	0	 
+luuly_duck	DuckDuckGo	com.duckduckgo.mobile.android	APP	0	 
+luuly_vnedu	vnEdu Connect	com.vnptit.vnedu.parent com.vnptit.vnedu	VN	0	 
+luuly_vioedu	VioEdu	vn.edu.vioedu.student	VN	0	 
+luuly_azota	Azota	azt.azt azt.teacher	VN	0	 
+luuly_eduone	Edu.One	com.viettel.android.handset.eduone	VN	0	 
+luuly_olm	OLM	vn.olm.olmapp	VN	0	 
+luuly_vuihoc	Vuihoc	vn.vuihoc	VN	0	 
+luuly_vietschool	VietSchool	com.vietschool	VN	0	 
+luuly_oneuni	OneUni	vn.com.oneuni	VN	0	 
+luuly_laban	Laban Key	com.vng.inputmethod.labankey	VN	0	 
+luuly_labandict	Từ điển Laban	com.vng.dict.app	VN	0	 
+luuly_tflat	TFlat		VN	0	 
+luuly_duolingo	Duolingo	com.duolingo	APP	0	 
+luuly_quizlet	Quizlet	com.quizlet.quizletandroid	APP	0	 
+luuly_anki	AnkiDroid	com.ichi2.anki	APP	0	 
+luuly_classroom	Classroom	com.google.android.apps.classroom	APP	0	 
+luuly_zoom	Zoom	us.zoom.videomeetings	APP	0	 
+luuly_teams	Teams	com.microsoft.teams	APP	0	 
+luuly_word	Word	com.microsoft.office.word	APP	0	 
+luuly_excel	Excel	com.microsoft.office.excel	APP	0	 
+luuly_powerpoint	PowerPoint	com.microsoft.office.powerpoint	APP	0	 
+luuly_outlook	Outlook	com.microsoft.office.outlook	APP	0	 
+luuly_onedrive	OneDrive	com.microsoft.skydrive	APP	0	 
+luuly_onenote	OneNote	com.microsoft.office.onenote	APP	0	 
+luuly_authenticator	Microsoft Authenticator	com.azure.authenticator	APP	0	 
+luuly_office	Microsoft 365	com.microsoft.office.officehubrow	APP	0	 
+luuly_wps	WPS Office	cn.wps.moffice_eng cn.wps.moffice cn.wps.moffice_eng.xiaomi.lite	APP	0	 
+luuly_acrobat	Acrobat	com.adobe.reader	APP	0	 
+luuly_notion	Notion	notion.id	APP	0	 
+luuly_obsidian	Obsidian	md.obsidian	APP	0	 
+luuly_github	GitHub	com.github.android	APP	0	 
+luuly_termux	Termux	com.termux	APP	0	 
+luuly_slack	Slack	com.Slack	APP	0	 
+luuly_trello	Trello	com.trello	APP	0	 
+luuly_todoist	Todoist	com.todoist	APP	0	 
+luuly_dropbox	Dropbox	com.dropbox.android	APP	0	 
+luuly_bitwarden	Bitwarden	com.x8bit.bitwarden	APP	0	 
+luuly_chatgpt	ChatGPT	com.openai.chatgpt	APP	0	 
+luuly_gemini	Gemini	com.google.android.apps.bard	APP	0	 
+luuly_perplexity	Perplexity	ai.perplexity.app.android	APP	0	 
+luuly_claude	Claude	com.anthropic.claude	APP	0	 
+luuly_deepseek	DeepSeek	com.deepseek.chat	APP	0	 
+luuly_copilot	Copilot	com.microsoft.copilot	APP	0	 
+luuly_grok	Grok	ai.x.grok	APP	0	 
+luuly_capcut	CapCut	com.lemon.lvoverseas	APP	0	 
+luuly_canva	Canva	com.canva.editor	APP	0	 
+luuly_picsart	Picsart	com.picsart.studio	APP	0	 
+luuly_snapseed	Snapseed	com.niksoftware.snapseed	APP	0	 
+luuly_lr	Lightroom	com.adobe.lrmobile	APP	0	 
+luuly_ps	Photoshop Express	com.adobe.psmobile	APP	0	 
+luuly_vsco	VSCO	com.vsco.cam	APP	0	 
+luuly_meitu	Meitu	com.mt.mtxx.mtxx	APP	0	 
+luuly_b612	B612	com.linecorp.b612.android	APP	0	 
+luuly_snow	SNOW	com.campmobile.snow	APP	0	 
+luuly_hypic	Hypic	com.xt.retouchoversea	APP	0	 
+luuly_inshot	InShot	com.camerasideas.instashot	APP	0	 
+luuly_chess	Chess.com	com.chess	APP	0	 
+luuly_lichess	Lichess	org.lichess.mobileapp org.lichess.mobile org.lichess.mobileV2	APP	0	 
+luuly_garena	Liên Quân	com.garena.game.kgvn	VN	0	 
+luuly_rift	Tốc Chiến	com.riotgames.league.wildriftvn com.riotgames.league.wildrift	VN	0	 
+luuly_tft	ĐTCL	com.riotgames.league.teamfighttacticsvn com.riotgames.league.teamfighttactics	VN	0	 
+luuly_pubg	PUBG Mobile	com.vng.pubgmobile com.tencent.ig	VN	0	 
+luuly_ff	Free Fire	com.garena.ffvn com.dts.freefireth com.dts.freefiremax	VN	0	 
+luuly_mlbb	Mobile Legends	com.mobile.legends com.hhgame.mlbbvn	VN	0	 
+luuly_cod	Call of Duty	com.vng.codmvn com.activision.callofduty.shooter	VN	0	 
+luuly_genshin	Genshin Impact	com.miHoYo.GenshinImpact com.miHoYo.GenshinImpact.vn	APP	0	 
+luuly_honkai	Honkai Star Rail	com.HoYoverse.hkrpgoversea com.HoYoverse.hkrpgvn	APP	0	 
+luuly_roblox	Roblox	com.roblox.client com.roblox.client.vnggames	APP	0	 
+luuly_minecraft	Minecraft	com.mojang.minecraftpe	APP	0	 
+luuly_steam	Steam	com.valvesoftware.android.steam.community	APP	0	 
+luuly_pokemon	Pokémon GO	com.nianticlabs.pokemongo	APP	0	 
+luuly_candy	Candy Crush	com.king.candycrushsaga	APP	0	 
+luuly_clash	Clash of Clans	com.supercell.clashofclans	APP	0	 
+luuly_brawl	Brawl Stars	com.supercell.brawlstars	APP	0	 
+luuly_cnmall	realme 商城	com.realme.storecn com.heytap.mall com.oppo.store com.oppo.store.saas	GT	0	 
+luuly_opcommunity	OPPO 社区	com.oppo.community com.oppo.community.global	GT	0	 
+luuly_quickgame	小游戏	com.heytap.quickgame com.oplus.play	GT	0	 
+luuly_locked	一键锁屏	com.coloros.onekeylockscreen	GT	0	 
+luuly_smart	智能家居	com.heytap.smarthome	GT	0	 
+luuly_card	负一屏	com.oplus.leftscreen com.coloros.assistantscreen	GT	0	 
+luuly_aiart	AI 工作室	com.oplus.ai.magicstudio	GT	0	 
+luuly_translatecn	Dịch ColorOS	com.coloros.translate com.oplus.translate	GT	0	  翻译
+luuly_assistant	小布指令	com.coloros.shortcuts	GT	0	 
+luuly_studio	即录	com.coloros.videoeditor com.oplus.videoeditor	GT	0	 
+luuly_reading	阅读	com.heytap.reader com.heytap.book	GT	0	 
+luuly_kids	儿童空间	com.coloros.childrenspace	GT	0	 
+luuly_qq	QQ	com.tencent.mobileqq	GT	0	 
+luuly_weibo	Weibo	com.sina.weibo	GT	0	 
+luuly_baidu	Baidu	com.baidu.searchbox	GT	0	 
+luuly_rednote	小红书	com.xingin.xhs	GT	0	 
+luuly_alipay	Alipay	com.eg.android.AlipayGphone	GT	0	 
+luuly_amap	Amap	com.autonavi.minimap	GT	0	 
+luuly_jd	京东	com.jingdong.app.mall	GT	0	 
+luuly_netease	网易云音乐	com.netease.cloudmusic	GT	0	 
+luuly_realmecommunity	realme 社区	com.realmecomm.app	GT	0	 
+luuly_brand_1dot1dot1dot1	1.1.1.1	com.cloudflare.onedotonedotonedotone	APP	0	 
+luuly_brand_1password	1Password	com.onepassword.android	APP	0	 
+luuly_brand_2fas	2FAS	com.twofasapp	APP	0	 
+luuly_brand_500px	500px	com.fivehundredpx.viewer	APP	0	 
+luuly_brand_9gag	9GAG	com.ninegag.android.app	APP	0	 
+luuly_brand_academia	Academia	com.academia.academia	APP	0	 
+luuly_brand_accuweather	AccuWeather	com.accuweather.android	APP	0	 
+luuly_brand_acode	Acode	com.foxdebug.acodefree	APP	0	 
+luuly_brand_acura	Acura	com.acura.acuralink.connect	APP	0	 
+luuly_brand_addydotio	addy.io	host.stjin.anonaddy	APP	0	 
+luuly_brand_adguard	AdGuard	com.adguard.android.contentblocker	APP	0	 
+luuly_brand_aegisauthenticator	Aegis Authenticator	com.beemdevelopment.aegis	APP	0	 
+luuly_brand_aeroflot	Aeroflot	ru.aeroflot	APP	0	 
+luuly_brand_aeromexico	Aeroméxico	com.aeromexico.app	APP	0	 
+luuly_brand_affine	AFFiNE	app.affine.pro	APP	0	 
+luuly_brand_aidungeon	AI Dungeon	com.aidungeon	APP	0	 
+luuly_brand_aiqfome	Aiqfome	com.vanuatu.aiqfome	APP	0	 
+luuly_brand_aircanada	Air Canada	com.aircanada	APP	0	 
+luuly_brand_airchina	Air China	com.rytong.airchina	APP	0	 
+luuly_brand_airfrance	Air France	com.airfrance.android.dinamoprd	APP	0	 
+luuly_brand_airindia	Air India	com.bets.airindia.ui	APP	0	 
+luuly_brand_airtransat	Air Transat	com.transat.airtransat	APP	0	 
+luuly_brand_airasia	AirAsia	com.airasia.mobile	APP	0	 
+luuly_brand_airtable	Airtable	com.formagrid.airtable	APP	0	 
+luuly_brand_airtel	Airtel	com.airtel.africa.selfcare	APP	0	 
+luuly_brand_akiflow	Akiflow	com.akiflow.mobile	APP	0	 
+luuly_brand_alibabadotcom	Alibaba.com	com.alibaba.intl.android.apps.poseidon	APP	0	 
+luuly_brand_allegro	Allegro	pl.allegro	APP	0	 
+luuly_brand_alltrails	AllTrails	com.alltrails.alltrails	APP	0	 
+luuly_brand_americanairlines	American Airlines	com.aa.android	APP	0	 
+luuly_brand_antennapod	AntennaPod	de.danoeh.antennapod	APP	0	 
+luuly_brand_anydesk	AnyDesk	com.anydesk.anydeskandroid	APP	0	 
+luuly_brand_anytype	Anytype	io.anytype.app	APP	0	 
+luuly_brand_argos	Argos	com.homeretailgroup.argos.android	APP	0	 
+luuly_brand_arlo	Arlo	com.arlo.app	APP	0	 
+luuly_brand_artstation	ArtStation	com.ballistiq.artstation	APP	0	 
+luuly_brand_asana	Asana	com.asana.app	APP	0	 
+luuly_brand_asda	ASDA	com.asda.android	APP	0	 
+luuly_brand_atandt	AT&T	com.att.myWireless	APP	0	 
+luuly_brand_auchan	Auchan	com.auchan.android	APP	0	 
+luuly_brand_audible	Audible	com.audible.application	APP	0	 
+luuly_brand_audiobookshelf	Audiobookshelf	com.audiobookshelf.app	APP	0	 
+luuly_brand_audiomack	Audiomack	com.audiomack	APP	0	 
+luuly_brand_autocad	AutoCAD	com.autodesk.autocadws	APP	0	 
+luuly_brand_autozone	AutoZone	com.autozone.mobile	APP	0	 
+luuly_brand_avast	Avast	com.avast.android.mobilesecurity	APP	0	 
+luuly_brand_avira	Avira	com.avira.android	APP	0	 
+luuly_brand_axios	Axios	com.axios.axios	APP	0	 
+luuly_brand_babelio	Babelio	com.babelio.babelio	APP	0	 
+luuly_brand_backblaze	Backblaze	com.backblaze.android	APP	0	 
+luuly_brand_badoo	Badoo	com.badoo.mobile	APP	0	 
+luuly_brand_bakalari	Bakaláři	cz.bakalari.mobile	APP	0	 
+luuly_brand_bandcamp	Bandcamp	com.bandcamp.android	APP	0	 
+luuly_brand_bandlab	BandLab	com.bandlab.bandlab	APP	0	 
+luuly_brand_bandsintown	Bandsintown	com.bandsintown	APP	0	 
+luuly_brand_bankofamerica	Bank of America	com.infonow.bofa	APP	0	 
+luuly_brand_barclays	Barclays	com.barclays.android.barclaysmobilebanking	APP	0	 
+luuly_brand_basecamp	Basecamp	com.basecamp.bc3	APP	0	 
+luuly_brand_battledotnet	Battle.net	com.blizzard.messenger	APP	0	 
+luuly_brand_beatstars	BeatStars	com.beatstars.mobile	APP	0	 
+luuly_brand_behance	Behance	com.behance.behance	APP	0	 
+luuly_brand_bereal	BeReal	com.bereal.ft	APP	0	 
+luuly_brand_bigbasket	bigbasket	com.bigbasket.mobileapp	APP	0	 
+luuly_brand_binance	Binance	com.binance.dev	APP	0	 
+luuly_brand_bitly	Bitly	com.bitly.app	APP	0	 
+luuly_brand_blogger	Blogger	com.google.android.apps.blogger	APP	0	 
+luuly_brand_bmw	BMW	de.bmw.connected.mobile20.row	APP	0	 
+luuly_brand_boardgamegeek	BoardGameGeek	com.boardgamegeek.app	APP	0	 
+luuly_brand_bookmeter	Bookmeter	com.bookmeter.android	APP	0	 
+luuly_brand_boosty	Boosty	to.boosty.mobile	APP	0	 
+luuly_brand_boots	Boots	com.boots.flagshiproi.android	APP	0	 
+luuly_brand_bose	Bose	com.bose.bosemusic	APP	0	 
+luuly_brand_boulanger	boulanger	fr.boulanger.application	APP	0	 
+luuly_brand_britishairways	British Airways	com.ba.mobile	APP	0	 
+luuly_brand_buffer	Buffer	org.buffer.android	APP	0	 
+luuly_brand_bukalapak	Bukalapak	com.bukalapak.android	APP	0	 
+luuly_brand_burgerking	Burger King	com.nosmk.burgerking	APP	0	 
+luuly_brand_buymeacoffee	Buy Me A Coffee	app.buymeacoffee	APP	0	 
+luuly_brand_buzzfeed	BuzzFeed	com.buzzfeed.android	APP	0	 
+luuly_brand_byjus	Byju's	com.byjus.thelearningapp	APP	0	 
+luuly_brand_caldotcom	Cal.com	com.calcom.companion	APP	0	 
+luuly_brand_calendly	Calendly	com.calendly.app	APP	0	 
+luuly_brand_canvas	Canvas	com.sameerasw.canvas	APP	0	 
+luuly_brand_carrefour	Carrefour	com.carrefourpay.ro	APP	0	 
+luuly_brand_cashapp	Cash App	com.squareup.cash	APP	0	 
+luuly_brand_castorama	Castorama	pl.looksoft.castorama	APP	0	 
+luuly_brand_cbc	CBC	ca.cbc.android.cbctv	APP	0	 
+luuly_brand_cbs	CBS	com.cbs.tve	APP	0	 
+luuly_brand_changedetection	Change Detection	com.bernaferrari.changedetection	APP	0	 
+luuly_brand_channel4	Channel 4	com.channel4.ondemand	APP	0	 
+luuly_brand_chase	Chase	com.chase.sig.android	APP	0	 
+luuly_brand_chevrolet	Chevrolet	com.gm.chevrolet.nomad.ownership	APP	0	 
+luuly_brand_citroen	Citroën	com.psa.mym.mycitroen	APP	0	 
+luuly_brand_clickup	ClickUp	co.mangotechnologies.clickup	APP	0	 
+luuly_brand_clockify	Clockify	me.clockify.android	APP	0	 
+luuly_brand_clubhouse	Clubhouse	com.clubhouse.app	APP	0	 
+luuly_brand_cnet	CNET	com.cbsinteractive.cnet	APP	0	 
+luuly_brand_cnn	CNN	com.cnn.mobile.android.phone	APP	0	 
+luuly_brand_coop	Co-op	uk.co.coop.app	APP	0	 
+luuly_brand_cocacola	Coca-Cola	com.cocacola.app.cee	APP	0	 
+luuly_brand_coda	Coda	io.coda.codaapp	APP	0	 
+luuly_brand_confluence	Confluence	com.atlassian.android.confluence.core	APP	0	 
+luuly_brand_coppel	Coppel	com.coppel.coppelapp	APP	0	 
+luuly_brand_coursera	Coursera	org.coursera.android	APP	0	 
+luuly_brand_credly	Credly	com.credly.android	APP	0	 
+luuly_brand_crehana	Crehana	com.crehana.android	APP	0	 
+luuly_brand_crowdsource	Crowdsource	com.google.android.apps.village.boond	APP	0	 
+luuly_brand_crunchyroll	Crunchyroll	com.crunchyroll.crunchyroid	APP	0	 
+luuly_brand_cryptomator	Cryptomator	org.cryptomator.lite	APP	0	 
+luuly_brand_dacia	Dacia	com.dacia.mydacia.one.fr	APP	0	 
+luuly_brand_dailydotdev	daily.dev	dev.daily	APP	0	 
+luuly_brand_dailymotion	Dailymotion	com.dailymotion.dailymotion	APP	0	 
+luuly_brand_daserste	Das Erste	com.daserste.daserste	APP	0	 
+luuly_brand_dashlane	Dashlane	com.dashlane	APP	0	 
+luuly_brand_datacamp	DataCamp	com.datacamp	APP	0	 
+luuly_brand_datadog	Datadog	com.datadog.app	APP	0	 
+luuly_brand_dazn	DAZN	com.dazn	APP	0	 
+luuly_brand_deepl	DeepL	com.deepl.mobiletranslator	APP	0	 
+luuly_brand_deezer	Deezer	deezer.android.app	APP	0	 
+luuly_brand_deliveroo	Deliveroo	com.deliveroo.orderapp	APP	0	 
+luuly_brand_deluge	Deluge	org.deluge.trireme	APP	0	 
+luuly_brand_derspiegel	Der Spiegel	de.spiegel.android.app.spon	APP	0	 
+luuly_brand_deviantart	DeviantArt	com.deviantart.android.damobile	APP	0	 
+luuly_brand_devrant	devRant	com.hexicallabs.devrant	APP	0	 
+luuly_brand_dhl	DHL	com.dhlparcel.nl	APP	0	 
+luuly_brand_diaspora	Diaspora	com.github.dfa.diaspora_android	APP	0	 
+luuly_brand_dictionarydotcom	Dictionary.com	com.dictionary	APP	0	 
+luuly_brand_digg	Digg	app.digg.mobile	APP	0	 
+luuly_brand_discogs	Discogs	com.discogs.app	APP	0	 
+luuly_brand_discover	Discover	com.discoverfinancial.mobile	APP	0	 
+luuly_brand_disroot	Disroot	org.disroot.disrootapp	APP	0	 
+luuly_brand_distrokid	Distrokid	com.distrokid.dk	APP	0	 
+luuly_brand_dmm	DMM	com.dmm.app.movieplayer	APP	0	 
+luuly_brand_dolby	Dolby	com.ontim.dolby	APP	0	 
+luuly_brand_doordash	DoorDash	com.dd.doordash	APP	0	 
+luuly_brand_douban	Douban	com.douban.frodo	APP	0	 
+luuly_brand_downdetector	Downdetector	com.serinus42.downdetector	APP	0	 
+luuly_brand_dpd	DPD	com.dpdgroup.chatbot.brt.prod	APP	0	 
+luuly_brand_dunzo	Dunzo	com.dunzo.user	APP	0	 
+luuly_brand_easyjet	easyJet	com.mttnow.droid.easyjet	APP	0	 
+luuly_brand_ebay	eBay	com.ebay.mobile	APP	0	 
+luuly_brand_ecosia	Ecosia	com.ecosia.android	APP	0	 
+luuly_brand_edx	edX	org.edx.mobile	APP	0	 
+luuly_brand_element	Element	io.element.android.x	APP	0	 
+luuly_brand_elevenlabs	ElevenLabs	io.elevenlabs.coreapp	APP	0	 
+luuly_brand_emby	Emby	tv.emby.embyatv	APP	0	 
+luuly_brand_emirates	Emirates	com.emirates.ek.android	APP	0	 
+luuly_brand_enpass	Enpass	io.enpass.app	APP	0	 
+luuly_brand_epicgames	Epic Games	com.epicgames.portal	APP	0	 
+luuly_brand_etsy	Etsy	com.etsy.android	APP	0	 
+luuly_brand_evernote	Evernote	com.evernote	APP	0	 
+luuly_brand_expedia	Expedia	com.expedia.bookings	APP	0	 
+luuly_brand_expensify	Expensify	org.me.mobiexpensifyg	APP	0	 
+luuly_brand_expo	Expo	host.exp.exponent	APP	0	 
+luuly_brand_expressvpn	ExpressVPN	com.expressvpn.vpn	APP	0	 
+luuly_brand_eyeem	EyeEm	com.baseapp.eyeem	APP	0	 
+luuly_brand_fdroid	F-Droid	org.fdroid.fdroid	APP	0	 
+luuly_brand_faceit	FACEIT	com.faceit.mobile	APP	0	 
+luuly_brand_fandango	Fandango	com.fandango	APP	0	 
+luuly_brand_fandom	Fandom	com.fandom.app	APP	0	 
+luuly_brand_farcaster	Farcaster	com.farcaster.mobile	APP	0	 
+luuly_brand_farfetch	FARFETCH	com.farfetch.farfetchshop	APP	0	 
+luuly_brand_fedex	FedEx	com.fedex.ida.android	APP	0	 
+luuly_brand_feedly	Feedly	com.devhd.feedly	APP	0	 
+luuly_brand_ferrari	Ferrari	ferrari.ccp.mobile	APP	0	 
+luuly_brand_fiat	Fiat	com.fca.myconnect.fiat	APP	0	 
+luuly_brand_figma	Figma	com.figma.mirror	APP	0	 
+luuly_brand_filen	Filen	io.filen.app	APP	0	 
+luuly_brand_fineco	Fineco	com.fineco.it	APP	0	 
+luuly_brand_fing	Fing	com.overlook.android.fing	APP	0	 
+luuly_brand_firefish	Firefish	social.firefish	APP	0	 
+luuly_brand_fitbit	Fitbit	com.fitbit.FitbitMobile	APP	0	 
+luuly_brand_fiverr	Fiverr	com.fiverr.fiverr	APP	0	 
+luuly_brand_fizz	Fizz	com.streamwide.fizz.vvm	APP	0	 
+luuly_brand_flat	Flat	com.tutteo.flat	APP	0	 
+luuly_brand_flickr	Flickr	com.flickr.android	APP	0	 
+luuly_brand_flightaware	Flightaware	com.flightaware.android.liveFlightTracker	APP	0	 
+luuly_brand_flipboard	Flipboard	flipboard.app	APP	0	 
+luuly_brand_floatplane	Floatplane	com.floatplane.floatplane	APP	0	 
+luuly_brand_flutter	Flutter	io.flutter.demo.gallery	APP	0	 
+luuly_brand_fluxer	Fluxer	com.fluxer	APP	0	 
+luuly_brand_fnac	Fnac	fr.fnac.com	APP	0	 
+luuly_brand_folo	Folo	is.follow	APP	0	 
+luuly_brand_foobar2000	foobar2000	com.foobar2000.foobar2000	APP	0	 
+luuly_brand_foodpanda	foodpanda	com.global.foodpanda.android	APP	0	 
+luuly_brand_fortnite	Fortnite	com.epicgames.fortnite	APP	0	 
+luuly_brand_foursquare	Foursquare	com.joelapenna.foursquared	APP	0	 
+luuly_brand_freecodecamp	freeCodeCamp	org.freecodecamp	APP	0	 
+luuly_brand_freelancer	Freelancer	com.freelancer.android.messenger	APP	0	 
+luuly_brand_freenet	freenet	org.freenetproject.mobile	APP	0	 
+luuly_brand_freepik	Freepik	com.freepikcompany.freepik	APP	0	 
+luuly_brand_freetube	FreeTube	io.freetubeapp.freetube	APP	0	 
+luuly_brand_freshrss	FreshRSS	fr.chenry.android.freshrss	APP	0	 
+luuly_brand_frigate	Frigate	de.kaiserdragon.frigatewrapper	APP	0	 
+luuly_brand_g2a	G2A	com.g2a.marketplace	APP	0	 
+luuly_brand_g2g	G2G	com.g2g.www	APP	0	 
+luuly_brand_galaxus	Galaxus	com.galaxusapp	APP	0	 
+luuly_brand_gamejolt	Game Jolt	com.gamejolt.app	APP	0	 
+luuly_brand_genius	Genius	com.genius.android	APP	0	 
+luuly_brand_geocaching	Geocaching	com.groundspeak.geocaching.intro	APP	0	 
+luuly_brand_ghostery	Ghostery	com.ghostery.android.ghostery	APP	0	 
+luuly_brand_giphy	GIPHY	com.giphy.messenger	APP	0	 
+luuly_brand_gitter	Gitter	im.gitter.gitter	APP	0	 
+luuly_brand_glassdoor	Glassdoor	com.glassdoor.app	APP	0	 
+luuly_brand_glovo	Glovo	com.glovo	APP	0	 
+luuly_brand_gmx	GMX	de.gmx.mobile.android.mail	APP	0	 
+luuly_brand_gofundme	GoFundMe	com.GoFundMe.GoFundMe	APP	0	 
+luuly_brand_gojek	Gojek	com.gojek.app	APP	0	 
+luuly_brand_goodreads	Goodreads	com.goodreads	APP	0	 
+luuly_brand_googleads	Google Ads	com.google.android.apps.adwords	APP	0	 
+luuly_brand_googleanalytics	Google Analytics	com.google.android.apps.giant	APP	0	 
+luuly_brand_googleassistant	Google Assistant	com.google.android.apps.googleassistant	APP	0	 
+luuly_brand_googlecloud	Google Cloud	com.google.android.apps.cloudconsole	APP	0	 
+luuly_brand_googlestreetview	Google Street View	com.google.android.street	APP	0	 
+luuly_brand_grammarly	Grammarly	com.grammarly.android.keyboard	APP	0	 
+luuly_brand_grocy	Grocy	xyz.zedler.patrick.grocy	APP	0	 
+luuly_brand_groupme	GroupMe	com.groupme.android	APP	0	 
+luuly_brand_groupon	Groupon	com.groupon	APP	0	 
+luuly_brand_guilded	Guilded	com.gg.guilded	APP	0	 
+luuly_brand_guitarpro	Guitar Pro	com.arobasmusic.guitarpro	APP	0	 
+luuly_brand_gumroad	Gumroad	com.gumroad.app	APP	0	 
+luuly_brand_gumtree	Gumtree	com.gumtree.android	APP	0	 
+luuly_brand_gusto	Gusto	com.gusto.money	APP	0	 
+luuly_brand_handm	H&M	com.hm.goe	APP	0	 
+luuly_brand_habr	Habr	ru.habrahabr	APP	0	 
+luuly_brand_handshake	Handshake	com.joinhandshake.student	APP	0	 
+luuly_brand_happycow	HappyCow	com.hcceg.veg.compassionfree	APP	0	 
+luuly_brand_hashnode	Hashnode	com.hashnode.hashnode	APP	0	 
+luuly_brand_hatenabookmark	Hatena Bookmark	com.hatena.android.bookmark	APP	0	 
+luuly_brand_hbomax	HBO Max	com.wbd.hbomax	APP	0	 
+luuly_brand_hdfcbank	HDFC Bank	com.hdfcbank.android.now	APP	0	 
+luuly_brand_headspace	Headspace	com.getsomeheadspace.android	APP	0	 
+luuly_brand_hellofresh	HelloFresh	com.hellofresh.androidapp	APP	0	 
+luuly_brand_hermes	Hermes	de.myhermes.app	APP	0	 
+luuly_brand_hevy	Hevy	com.hevy	APP	0	 
+luuly_brand_homeassistant	Home Assistant	io.homeassistant.companion.android	APP	0	 
+luuly_brand_hootsuite	Hootsuite	com.hootsuite.droid.full	APP	0	 
+luuly_brand_hotelsdotcom	Hotels.com	com.hcom.android	APP	0	 
+luuly_brand_houzz	Houzz	com.houzz.app	APP	0	 
+luuly_brand_hubspot	HubSpot	com.hubspot.android	APP	0	 
+luuly_brand_humblebundle	Humble Bundle	com.humblebundle.libary	APP	0	 
+luuly_brand_hungryjacks	Hungry Jack's	com.webling.hungryjacks	APP	0	 
+luuly_brand_hyundai	Hyundai	com.hmil.myhyundai	APP	0	 
+luuly_brand_iberia	Iberia	com.iberia.android	APP	0	 
+luuly_brand_iconify	Iconify	com.drdisagree.iconify	APP	0	 
+luuly_brand_ifood	iFood	br.com.brainweb.ifood	APP	0	 
+luuly_brand_ifttt	IFTTT	com.ifttt.ifttt	APP	0	 
+luuly_brand_ign	IGN	com.mobile.ign	APP	0	 
+luuly_brand_iheartradio	iHeartRadio	com.clearchannel.iheartradio.controller	APP	0	 
+luuly_brand_ikea	IKEA	com.ingka.ikea.app	APP	0	 
+luuly_brand_ilovepdf	iLovePDF	com.ilovepdf.www	APP	0	 
+luuly_brand_imagetoolbox	Image Toolbox	ru.tech.imageresizershrinker	APP	0	 
+luuly_brand_imdb	IMDb	com.imdb.mobile	APP	0	 
+luuly_brand_imgur	Imgur	com.imgur.mobile	APP	0	 
+luuly_brand_immich	Immich	app.alextran.immich	APP	0	 
+luuly_brand_indeed	Indeed	com.indeed.android.jobsearch	APP	0	 
+luuly_brand_infiniti	INFINITI	eu.infiniti.gcc.services	APP	0	 
+luuly_brand_ingress	Ingress	com.nianticproject.ingress	APP	0	 
+luuly_brand_inoreader	Inoreader	com.innologica.inoreader	APP	0	 
+luuly_brand_insta360	Insta360	com.arashivision.insta360akiko	APP	0	 
+luuly_brand_instacart	Instacart	com.instacart.client	APP	0	 
+luuly_brand_instapaper	Instapaper	com.instapaper.android	APP	0	 
+luuly_brand_instatus	Instatus	com.instatus.app	APP	0	 
+luuly_brand_intermarche	Intermarche	pt.inm.intermarche	APP	0	 
+luuly_brand_invoiceninja	Invoice Ninja	com.invoiceninja.app	APP	0	 
+luuly_brand_ionos	Ionos	com.oneandone.ciso.mobile.app.android	APP	0	 
+luuly_brand_irobot	iRobot	com.irobot.home	APP	0	 
+luuly_brand_issuu	Issuu	com.issuu.android.app	APP	0	 
+luuly_brand_itvx	ITVx	air.ITVMobilePlayer	APP	0	 
+luuly_brand_japanairlines	Japan Airlines	jp.co.jal.dom	APP	0	 
+luuly_brand_jellyfin	Jellyfin	org.jellyfin.mobile	APP	0	 
+luuly_brand_jetblue	JetBlue	com.jetblue.JetBlueAndroid	APP	0	 
+luuly_brand_jira	Jira	com.atlassian.android.jira.core	APP	0	 
+luuly_brand_jitsi	Jitsi	org.jitsi.meet	APP	0	 
+luuly_brand_joplin	Joplin	net.cozic.joplin	APP	0	 
+luuly_brand_justeat	Just Eat	com.justeat.app.es	APP	0	 
+luuly_brand_kahoot	Kahoot!	no.mobitroll.kahoot.android	APP	0	 
+luuly_brand_karakeep	Karakeep	app.hoarder.hoardermobile	APP	0	 
+luuly_brand_kasasmart	Kasa Smart	com.tplink.kasa_android	APP	0	 
+luuly_brand_kaufland	Kaufland	com.kaufland.Kaufland	APP	0	 
+luuly_brand_keenetic	Keenetic	com.keenetic.kn	APP	0	 
+luuly_brand_keeper	Keeper	com.callpod.android_apps.keeper	APP	0	 
+luuly_brand_keybase	Keybase	io.keybase.ossifrage	APP	0	 
+luuly_brand_khanacademy	Khan Academy	org.khanacademy.android	APP	0	 
+luuly_brand_kia	Kia	com.kia.mykia	APP	0	 
+luuly_brand_kick	Kick	com.kick.mobile	APP	0	 
+luuly_brand_kickstarter	Kickstarter	com.kickstarter.kickstarter	APP	0	 
+luuly_brand_kik	Kik	kik.android	APP	0	 
+luuly_brand_kimi	Kimi	com.moonshot.kimichat	APP	0	 
+luuly_brand_kinopoisk	Kinopoisk	ru.kinopoisk	APP	0	 
+luuly_brand_kiwix	Kiwix	org.kiwix.kiwixmobile.standalone	APP	0	 
+luuly_brand_klarna	Klarna	com.myklarnamobile	APP	0	 
+luuly_brand_kleinanzeigen	Kleinanzeigen	com.ebay.kleinanzeigen	APP	0	 
+luuly_brand_klm	KLM	com.afklm.mobile.android.gomobile.klm	APP	0	 
+luuly_brand_knip	Knip	nl.lecreditsportif.knip	APP	0	 
+luuly_brand_kodi	Kodi	org.xbmc.kodi	APP	0	 
+luuly_brand_komoot	Komoot	de.komoot.android	APP	0	 
+luuly_brand_koreader	KOReader	org.koreader.launcher	APP	0	 
+luuly_brand_krita	Krita	org.krita	APP	0	 
+luuly_brand_lequipe	L'Équipe	lequipe.fr	APP	0	 
+luuly_brand_lastdotfm	Last.fm	fm.last.android	APP	0	 
+luuly_brand_lastpass	LastPass	com.lastpass.lpandroid	APP	0	 
+luuly_brand_lbry	LBRY	io.lbry.browser	APP	0	 
+luuly_brand_leetcode	LeetCode	com.lingkou.leetcode	APP	0	 
+luuly_brand_lenovo	Lenovo	com.lenovo.serviceit	APP	0	 
+luuly_brand_leroymerlin	Leroy Merlin	ru.leroymerlin.mobile	APP	0	 
+luuly_brand_letterboxd	Letterboxd	com.letterboxd.letterboxd	APP	0	 
+luuly_brand_levelsdotfyi	levels.fyi	com.levels.mobile	APP	0	 
+luuly_brand_librarything	LibraryThing	com.librarything.librarything	APP	0	 
+luuly_brand_libreoffice	LibreOffice	org.documentfoundation.libreoffice	APP	0	 
+luuly_brand_libretube	LibreTube	com.github.libretube	APP	0	 
+luuly_brand_lidl	Lidl	de.sec.mobile	APP	0	 
+luuly_brand_lifx	LIFX	com.lifx.lifx	APP	0	 
+luuly_brand_linear	Linear	app.linear	APP	0	 
+luuly_brand_linksys	Linksys	com.cisco.connect.cloud	APP	0	 
+luuly_brand_linktree	Linktree	ee.linktr.admin	APP	0	 
+luuly_brand_linphone	Linphone	org.linphone	APP	0	 
+luuly_brand_localsend	LocalSend	org.localsend.localsend_app	APP	0	 
+luuly_brand_logseq	Logseq	com.logseq.app	APP	0	 
+luuly_brand_lufthansa	Lufthansa	com.lufthansa.android.lufthansa	APP	0	 
+luuly_brand_lydia	Lydia	com.lydia	APP	0	 
+luuly_brand_lyft	Lyft	me.lyft.android	APP	0	 
+luuly_brand_macys	Macy's	com.macys.android	APP	0	 
+luuly_brand_maildotcom	mail.com	com.mail.mobile.android.mail	APP	0	 
+luuly_brand_mailchimp	MailChimp	com.mailchimp.mailchimp	APP	0	 
+luuly_brand_malwarebytes	Malwarebytes	org.malwarebytes.antimalware	APP	0	 
+luuly_brand_marvelapp	MarvelApp	com.marvelapp	APP	0	 
+luuly_brand_mastodon	Mastodon	org.joinmastodon.android	APP	0	 
+luuly_brand_matomo	Matomo	org.piwik.mobile2	APP	0	 
+luuly_brand_mattermost	Mattermost	com.mattermost.rn	APP	0	 
+luuly_brand_maytag	Maytag	com.maytag.android.mtapp	APP	0	 
+luuly_brand_mazda	Mazda	com.interrait.mymazda	APP	0	 
+luuly_brand_mcdonalds	McDonald's	com.md.mcdonalds.gomcdo	APP	0	 
+luuly_brand_mediafire	MediaFire	com.mediafire.android	APP	0	 
+luuly_brand_mediamarkt	MediaMarkt	nl.com.media.markt	APP	0	 
+luuly_brand_medibangpaint	MediBang Paint	com.medibang.android.paint.tablet	APP	0	 
+luuly_brand_medium	Medium	com.medium.reader	APP	0	 
+luuly_brand_meetup	Meetup	com.meetup	APP	0	 
+luuly_brand_mega	MEGA	mega.privacy.android.app	APP	0	 
+luuly_brand_meituan	Meituan	com.sankuai.meituan	APP	0	 
+luuly_brand_mendeley	Mendeley	com.mendeley	APP	0	 
+luuly_brand_mercadopago	Mercado Pago	com.mercadopago.wallet	APP	0	 
+luuly_brand_metaai	Meta AI	com.facebook.stella	APP	0	 
+luuly_brand_mewe	MeWe	com.mewe	APP	0	 
+luuly_brand_microbit	micro:bit	com.samsung.microbit	APP	0	 
+luuly_brand_mihon	Mihon	app.mihon	APP	0	 
+luuly_brand_mikrotik	MikroTik	com.mikrotik.android.tikapp	APP	0	 
+luuly_brand_milanote	Milanote	com.milanote.milanoteApp	APP	0	 
+luuly_brand_minds	Minds	com.minds.mobile	APP	0	 
+luuly_brand_minimax	MiniMax	com.minimax.ai	APP	0	 
+luuly_brand_miro	Miro	com.realtimeboard	APP	0	 
+luuly_brand_misskey	Misskey	io.misskey	APP	0	 
+luuly_brand_mistralai	Mistral AI	ai.mistral.chat	APP	0	 
+luuly_brand_mixcloud	Mixcloud	com.mixcloud.player	APP	0	 
+luuly_brand_mlb	MLB	com.bamnetworks.mobile.android.gameday.atbat	APP	0	 
+luuly_brand_moneygram	MoneyGram	com.gpshopper.moneygram	APP	0	 
+luuly_brand_monzo	Monzo	co.uk.getmondo	APP	0	 
+luuly_brand_moodle	Moodle	com.moodle.moodlemobile	APP	0	 
+luuly_brand_movistar	Movistar	com.telefonica.movistar	APP	0	 
+luuly_brand_mpv	mpv	is.xyz.mpv	APP	0	 
+luuly_brand_mta	MTA	info.mta.mymta	APP	0	 
+luuly_brand_mubi	MUBI	com.mubi	APP	0	 
+luuly_brand_muller	Müller	at.helloagain.muellerde	APP	0	 
+luuly_brand_musicbrainz	MusicBrainz	org.metabrainz.android	APP	0	 
+luuly_brand_myanimelist	MyAnimeList	net.myanimelist.app	APP	0	 
+luuly_brand_myshows	MyShows	ru.myshows.app	APP	0	 
+luuly_brand_n26	N26	com.n26brasil.app	APP	0	 
+luuly_brand_namecheap	Namecheap	com.namecheap.android	APP	0	 
+luuly_brand_napster	Napster	com.rhapsody.napster	APP	0	 
+luuly_brand_nasa	NASA	gov.nasa	APP	0	 
+luuly_brand_nationalrail	National Rail	uk.co.nationalrail.google	APP	0	 
+luuly_brand_naver	Naver	com.nhn.android.search	APP	0	 
+luuly_brand_nba	NBA	com.nbadigital.gametimelite	APP	0	 
+luuly_brand_nebula	Nebula	ai.nreal.nebula.universal	APP	0	 
+luuly_brand_netto	Netto	com.valuephone.vpnetto	APP	0	 
+luuly_brand_newegg	Newegg	com.newegg.app	APP	0	 
+luuly_brand_newpipe	NewPipe	org.polymorphicshade.newpipe	APP	0	 
+luuly_brand_nextbike	nextbike	de.nextbike	APP	0	 
+luuly_brand_nextcloud	Nextcloud	com.nextcloud.client	APP	0	 
+luuly_brand_nextdns	NextDNS	io.nextdns.NextDNS	APP	0	 
+luuly_brand_nextdoor	Nextdoor	com.nextdoor	APP	0	 
+luuly_brand_nhl	NHL	com.nhl.gc1112.free	APP	0	 
+luuly_brand_nicehash	NiceHash	com.nicehash.metallum	APP	0	 
+luuly_brand_nissan	Nissan	com.nissan.mynissan	APP	0	 
+luuly_brand_nordvpn	NordVPN	com.nordvpn.android	APP	0	 
+luuly_brand_norwegian	Norwegian	com.norwegian.travelassistant	APP	0	 
+luuly_brand_notesnook	Notesnook	com.streetwriters.notesnook	APP	0	 
+luuly_brand_ntfy	ntfy	io.heckel.ntfy	APP	0	 
+luuly_brand_nubank	Nubank	com.my.nubank04	APP	0	 
+luuly_brand_nvidia	NVIDIA	com.nvidia.geforcenow	APP	0	 
+luuly_brand_oreilly	O'Reilly	com.safariflow.queue	APP	0	 
+luuly_brand_obb	ÖBB	at.oebb.ts	APP	0	 
+luuly_brand_obtainium	Obtainium	dev.imranr.obtainium.fdroid	APP	0	 
+luuly_brand_oculus	Oculus	com.oculus.twilight	APP	0	 
+luuly_brand_odido	Odido	nl.oberon.tmobile.my	APP	0	 
+luuly_brand_odnoklassniki	Odnoklassniki	ru.ok.android	APP	0	 
+luuly_brand_odysee	Odysee	com.odysee.app	APP	0	 
+luuly_brand_okcupid	okcupid	com.okcupid.okcupid	APP	0	 
+luuly_brand_onlyoffice	ONLYOFFICE	com.onlyoffice.documents	APP	0	 
+luuly_brand_opel	Opel	com.psa.mym.myopel	APP	0	 
+luuly_brand_openhab	openHAB	org.openhab.habdroid	APP	0	 
+luuly_brand_opensea	OpenSea	io.opensea	APP	0	 
+luuly_brand_openvpn	OpenVPN	net.openvpn.openvpn	APP	0	 
+luuly_brand_operagx	Opera GX	com.opera.gx	APP	0	 
+luuly_brand_organicmaps	Organic Maps	app.organicmaps	APP	0	 
+luuly_brand_osmand	OsmAnd	net.osmand	APP	0	 
+luuly_brand_osu	osu!	sh.ppy.osulazer	APP	0	 
+luuly_brand_otto	Otto	de.cellular.ottohybrid	APP	0	 
+luuly_brand_outline	Outline	org.outline.android.client	APP	0	 
+luuly_brand_overcast	Overcast	com.sameerasw.overcast	APP	0	 
+luuly_brand_owncloud	ownCloud	com.owncloud.android	APP	0	 
+luuly_brand_oyo	OYO	com.oyo.consumer	APP	0	 
+luuly_brand_padlet	Padlet	com.wallwisher.Padlet	APP	0	 
+luuly_brand_pagerduty	PagerDuty	com.pagerduty.android	APP	0	 
+luuly_brand_pandora	Pandora	com.pandora.android	APP	0	 
+luuly_brand_pangolin	Pangolin	net.pangolin.Pangolin	APP	0	 
+luuly_brand_paramountplus	Paramount+	com.cbs.app	APP	0	 
+luuly_brand_passbolt	Passbolt	com.passbolt.mobile.android	APP	0	 
+luuly_brand_pastebin	Pastebin	pzy64.pastebinpro	APP	0	 
+luuly_brand_patreon	Patreon	com.patreon.android	APP	0	 
+luuly_brand_payback	PAYBACK	de.payback.client.android	APP	0	 
+luuly_brand_payoneer	Payoneer	com.payoneer.android	APP	0	 
+luuly_brand_paytm	Paytm	net.one97.paytm	APP	0	 
+luuly_brand_peertube	PeerTube	org.framasoft.peertube	APP	0	 
+luuly_brand_pegasusairlines	Pegasus Airlines	com.pozitron.pegasus	APP	0	 
+luuly_brand_peloton	Peloton	com.onepeloton.callisto	APP	0	 
+luuly_brand_penny	Penny	de.penny.app	APP	0	 
+luuly_brand_personio	Personio	com.personio	APP	0	 
+luuly_brand_petsathome	Pets at Home	com.havas.petsathome	APP	0	 
+luuly_brand_peugeot	Peugeot	com.psa.mym.mypeugeot	APP	0	 
+luuly_brand_pexels	Pexels	com.pexels.app	APP	0	 
+luuly_brand_philipshue	Philips Hue	com.philips.lighting.hue2	APP	0	 
+luuly_brand_phonepe	PhonePe	com.phonepe.app	APP	0	 
+luuly_brand_picnic	Picnic	com.picnic.android	APP	0	 
+luuly_brand_picpay	PicPay	com.picpay	APP	0	 
+luuly_brand_picrew	Picrew	com.tc.picrew.me	APP	0	 
+luuly_brand_pingdom	Pingdom	com.pingdom.android.prime	APP	0	 
+luuly_brand_piwigo	Piwigo	com.piwigo.piwigo_ng	APP	0	 
+luuly_brand_pixabay	Pixabay	com.pixabay.pixabayapp	APP	0	 
+luuly_brand_pixelfed	Pixelfed	com.pixelfed	APP	0	 
+luuly_brand_pixiv	pixiv	jp.pxv.android	APP	0	 
+luuly_brand_pixlr	Pixlr	com.pixlr.express	APP	0	 
+luuly_brand_platzi	Platzi	com.platzi.platzi	APP	0	 
+luuly_brand_playerfm	Player FM	fm.player	APP	0	 
+luuly_brand_playstation	PlayStation	com.scee.psxandroid	APP	0	 
+luuly_brand_plesk	Plesk	com.odin.plesk.mobile	APP	0	 
+luuly_brand_pluralsight	Pluralsight	com.pluralsight	APP	0	 
+luuly_brand_plurk	Plurk	com.plurk.android	APP	0	 
+luuly_brand_pocketcasts	Pocket Casts	au.com.shiftyjelly.pocketcasts	APP	0	 
+luuly_brand_podcastaddict	Podcast Addict	com.bambuna.podcastaddict	APP	0	 
+luuly_brand_poe	Poe	com.poe.android	APP	0	 
+luuly_brand_polestar	Polestar	com.polestar.explore	APP	0	 
+luuly_brand_postmates	Postmates	com.postmates.android	APP	0	 
+luuly_brand_premierleague	Premier League	com.pl.premierleague	APP	0	 
+luuly_brand_producthunt	Product Hunt	com.producthuntmobile	APP	0	 
+luuly_brand_protoncalendar	Proton Calendar	me.proton.android.calendar	APP	0	 
+luuly_brand_protondrive	Proton Drive	me.proton.android.drive	APP	0	 
+luuly_brand_protonmail	Proton Mail	ch.protonmail.android	APP	0	 
+luuly_brand_protonvpn	Proton VPN	ch.protonvpn.android	APP	0	 
+luuly_brand_proxmox	Proxmox	com.proxmox.app.pve_flutter_frontend	APP	0	 
+luuly_brand_puma	Puma	com.puma.ecom.app	APP	0	 
+luuly_brand_pushbullet	Pushbullet	com.pushbullet.android	APP	0	 
+luuly_brand_qantas	Qantas	au.com.qantas.qantas	APP	0	 
+luuly_brand_qatarairways	Qatar Airways	com.m.qr	APP	0	 
+luuly_brand_qbittorrent	qbittorrent	com.lgallardo.qbittorrentclient	APP	0	 
+luuly_brand_quora	Quora	com.quora.android	APP	0	 
+luuly_brand_qwant	Qwant	com.qwant.liberty	APP	0	 
+luuly_brand_qwen	QWen	ai.qwenlm.chat.android	APP	0	 
+luuly_brand_radiofrance	Radio France	com.radiofrance.radio.radiofrance.android	APP	0	 
+luuly_brand_rakuten	Rakuten	jp.co.rakuten.android	APP	0	 
+luuly_brand_rakutenkobo	Rakuten Kobo	jp.co.rakuten.kobo	APP	0	 
+luuly_brand_redbubble	Redbubble	com.redbubble	APP	0	 
+luuly_brand_removedotbg	remove.bg	bg.remove.android	APP	0	 
+luuly_brand_replit	Replit	com.replit.app	APP	0	 
+luuly_brand_researchgate	ResearchGate	net.researchgate.shellapp	APP	0	 
+luuly_brand_retroarch	RetroArch	com.retroarch.ra32	APP	0	 
+luuly_brand_revolut	Revolut	com.revolut.revolut	APP	0	 
+luuly_brand_rewe	REWE	de.rewe.app.mobile	APP	0	 
+luuly_brand_ring	Ring	cx.ring	APP	0	 
+luuly_brand_riseup	Riseup	com.riseup.game	APP	0	 
+luuly_brand_robinhood	Robinhood	com.robinhood.android	APP	0	 
+luuly_brand_rocketdotchat	Rocket.Chat	chat.rocket.android	APP	0	 
+luuly_brand_roku	Roku	com.roku.remote	APP	0	 
+luuly_brand_roll20	Roll20	net.roll20.player	APP	0	 
+luuly_brand_rossmann	Rossmann	pl.com.rossmann.centauros	APP	0	 
+luuly_brand_rtm	RTM	ch.rtm.mobile	APP	0	 
+luuly_brand_rumble	Rumble	com.rumble.battles	APP	0	 
+luuly_brand_runkeeper	Runkeeper	com.fitnesskeeper.runkeeper.pro	APP	0	 
+luuly_brand_rustdesk	RustDesk	com.carriez.flutter_hbb	APP	0	 
+luuly_brand_ryanair	Ryanair	com.ryanair.cheapflights	APP	0	 
+luuly_brand_sahibinden	Sahibinden	com.sahibinden	APP	0	 
+luuly_brand_samsclub	Sam's Club	air.SamsClubMexico	APP	0	 
+luuly_brand_samsungpay	Samsung Pay	com.samsung.android.spay	APP	0	 
+luuly_brand_saopaulometro	São Paulo Metro	br.com.metrosp.appmetro	APP	0	 
+luuly_brand_seafile	Seafile	com.seafile.seadroid2	APP	0	 
+luuly_brand_seat	SEAT	tr.com.dteknoloji.seat	APP	0	 
+luuly_brand_sefaria	Sefaria	org.sefaria.sefaria	APP	0	 
+luuly_brand_sennheiser	Sennheiser	com.sennheiser.control	APP	0	 
+luuly_brand_sentry	Sentry	me.lucky.sentry	APP	0	 
+luuly_brand_session	Session	network.loki.messenger.fdroid	APP	0	 
+luuly_brand_shelly	Shelly	allterco.bg.shelly	APP	0	 
+luuly_brand_shikimori	Shikimori	com.gnoemes.shikimori	APP	0	 
+luuly_brand_shopify	Shopify	com.shopify.mobile	APP	0	 
+luuly_brand_showtime	Showtime	com.showtime.showtimeanytime	APP	0	 
+luuly_brand_sidequest	SideQuest	side.quest.mobile	APP	0	 
+luuly_brand_simplenote	Simplenote	com.automattic.simplenote	APP	0	 
+luuly_brand_simplex	SimpleX	chat.simplex.app	APP	0	 
+luuly_brand_singaporeairlines	Singapore Airlines	com.amadeus.merci.client.ui	APP	0	 
+luuly_brand_siyuan	SiYuan	org.b3log.siyuan	APP	0	 
+luuly_brand_sketchfab	Sketchfab	com.sketchfab.sketchfab	APP	0	 
+luuly_brand_sketchup	SketchUp	com.trimble.buildings.sketchup	APP	0	 
+luuly_brand_skillshare	Skillshare	com.skillshare.Skillshare	APP	0	 
+luuly_brand_smartthings	SmartThings	com.smartthings.android	APP	0	 
+luuly_brand_sncf	SNCF	com.sncf.fusion	APP	0	 
+luuly_brand_sololearn	Sololearn	com.sololearn	APP	0	 
+luuly_brand_songkick	Songkick	com.songkick	APP	0	 
+luuly_brand_sonos	Sonos	com.sonos.acr2	APP	0	 
+luuly_brand_soriana	Soriana	com.soriana.appsoriana	APP	0	 
+luuly_brand_southwestairlines	Southwest Airlines	com.southwestairlines.mobile	APP	0	 
+luuly_brand_spectrum	Spectrum	org.frap129.spectrum	APP	0	 
+luuly_brand_spond	Spond	com.spond.spond	APP	0	 
+luuly_brand_spreaker	Spreaker	com.spreaker.android	APP	0	 
+luuly_brand_squarespace	Squarespace	com.squarespace.android.squarespaceapp	APP	0	 
+luuly_brand_stackexchange	Stack Exchange	com.stackexchange.marvin	APP	0	 
+luuly_brand_stackoverflow	Stack Overflow	com.stackexchange.stackoverflow	APP	0	 
+luuly_brand_starlingbank	Starling Bank	com.starlingbank.android	APP	0	 
+luuly_brand_startpage	Startpage	com.startpage.app	APP	0	 
+luuly_brand_starz	STARZ	com.bydeluxe.d3.android.program.starz	APP	0	 
+luuly_brand_statista	Statista	com.statista.dailydata	APP	0	 
+luuly_brand_stockx	StockX	com.stockx.stockx	APP	0	 
+luuly_brand_strava	Strava	com.strava	APP	0	 
+luuly_brand_streamlabs	Streamlabs	com.streamlabs	APP	0	 
+luuly_brand_stremio	Stremio	com.stremio.one	APP	0	 
+luuly_brand_stripe	Stripe	com.stripe.android.dashboard	APP	0	 
+luuly_brand_strongswan	strongSwan	org.strongswan.android	APP	0	 
+luuly_brand_stubhub	StubHub	com.stubhub	APP	0	 
+luuly_brand_substack	Substack	com.substack.app	APP	0	 
+luuly_brand_sumup	SumUp	com.gustavoas.sumup	APP	0	 
+luuly_brand_suno	Suno	com.suno.android	APP	0	 
+luuly_brand_surfshark	Surfshark	com.surfshark.vpnclient.android	APP	0	 
+luuly_brand_surveymonkey	SurveyMonkey	com.surveymonkey	APP	0	 
+luuly_brand_suzuki	Suzuki	com.marutisuzuki.rewards	APP	0	 
+luuly_brand_swiggy	Swiggy	in.swiggy.android.instamart	APP	0	 
+luuly_brand_swisscows	Swisscows	com.swisscows.search	APP	0	 
+luuly_brand_symbolab	Symbolab	com.devsense.symbolab	APP	0	 
+luuly_brand_symphony	Symphony	io.github.zyrouge.symphony	APP	0	 
+luuly_brand_syncthing	Syncthing	com.github.catfriend1.syncthingandroid	APP	0	 
+luuly_brand_tabelog	Tabelog	com.kakaku.tabelog	APP	0	 
+luuly_brand_tacobell	Taco Bell	com.tacobell.ordering	APP	0	 
+luuly_brand_tado	tado°	com.tado	APP	0	 
+luuly_brand_tailscale	Tailscale	com.tailscale.ipn	APP	0	 
+luuly_brand_tapas	Tapas	com.tapastic	APP	0	 
+luuly_brand_teamspeak	TeamSpeak	com.teamspeak.ts3client	APP	0	 
+luuly_brand_teamviewer	TeamViewer	com.teamviewer.teamviewer.market.mobile	APP	0	 
+luuly_brand_ted	TED	com.ted.android	APP	0	 
+luuly_brand_telequebec	Télé-Québec	tv.telequebec	APP	0	 
+luuly_brand_telenor	Telenor	com.telenor.self_service	APP	0	 
+luuly_brand_termius	Termius	com.server.auditor.ssh.client	APP	0	 
+luuly_brand_tesco	Tesco	com.tesco.clubcardmobile	APP	0	 
+luuly_brand_tesla	Tesla	com.teslamotors.tesla	APP	0	 
+luuly_brand_thangs	Thangs	com.thangs.mobile	APP	0	 
+luuly_brand_theguardian	The Guardian	com.guardian	APP	0	 
+luuly_brand_theweatherchannel	The Weather Channel	com.weather.Weather	APP	0	 
+luuly_brand_threema	Threema	ch.threema.app	APP	0	 
+luuly_brand_thunderbird	Thunderbird	net.thunderbird.android	APP	0	 
+luuly_brand_ticketmaster	Ticketmaster	com.ticketmaster.tickets.international	APP	0	 
+luuly_brand_ticktick	TickTick	cn.ticktick.task	APP	0	 
+luuly_brand_tide	Tide	io.moreless.tide	APP	0	 
+luuly_brand_tistory	Tistory	net.daum.android.tistoryapp	APP	0	 
+luuly_brand_toggltrack	Toggl Track	com.toggl.giskard	APP	0	 
+luuly_brand_tomtom	TomTom	com.tomtom.speedcams.android.map	APP	0	 
+luuly_brand_torbrowser	Tor Browser	org.torproject.torbrowser	APP	0	 
+luuly_brand_toyota	Toyota	com.au.toyota.oneapp	APP	0	 
+luuly_brand_tradingview	TradingView	com.tradingview.tradingviewapp	APP	0	 
+luuly_brand_trailforks	Trailforks	com.pinkbike.trailforks	APP	0	 
+luuly_brand_trakt	Trakt	tv.trakt.trakt	APP	0	 
+luuly_brand_tresorit	Tresorit	com.tresorit.mobile	APP	0	 
+luuly_brand_trezor	Trezor	io.trezor.suite	APP	0	 
+luuly_brand_trivago	trivago	com.trivago	APP	0	 
+luuly_brand_trulia	trulia	com.trulia.android	APP	0	 
+luuly_brand_tubi	Tubi	com.tubitv	APP	0	 
+luuly_brand_tui	TUI	de.tui.meinetui	APP	0	 
+luuly_brand_turkishairlines	Turkish Airlines	com.turkishairlines.mobile	APP	0	 
+luuly_brand_tuta	Tuta	de.tutao.tutanota	APP	0	 
+luuly_brand_tvtime	TV Time	com.tozelabs.tvshowtime	APP	0	 
+luuly_brand_tv4play	TV4 Play	se.tv4.tv4playtab	APP	0	 
+luuly_brand_twinkly	Twinkly	com.twinkly	APP	0	 
+luuly_brand_uber	Uber	com.ubercab	APP	0	 
+luuly_brand_ubereats	Uber Eats	com.ubercab.eats	APP	0	 
+luuly_brand_udacity	Udacity	com.udacity.android	APP	0	 
+luuly_brand_udemy	Udemy	com.udemy.android	APP	0	 
+luuly_brand_ufc	UFC	com.neulion.smartphone.ufc.android	APP	0	 
+luuly_brand_unacademy	Unacademy	com.unacademyapp	APP	0	 
+luuly_brand_underarmour	Under Armour	com.akinon.underarmour	APP	0	 
+luuly_brand_unitedairlines	United Airlines	com.united.mobile.android	APP	0	 
+luuly_brand_unsplash	Unsplash	unsplash.aaid	APP	0	 
+luuly_brand_untappd	Untappd	com.untappdllc.app	APP	0	 
+luuly_brand_uphold	Uphold	com.uphold.wallet	APP	0	 
+luuly_brand_ups	UPS	com.ups.mobile.android	APP	0	 
+luuly_brand_upwork	Upwork	com.upwork.android.apps.main	APP	0	 
+luuly_brand_usps	USPS	com.usps	APP	0	 
+luuly_brand_utorrent	uTorrent	com.utorrent.client	APP	0	 
+luuly_brand_veepee	Veepee	com.venteprivee	APP	0	 
+luuly_brand_venmo	Venmo	com.venmo	APP	0	 
+luuly_brand_viaplay	Viaplay	com.viaplay.android	APP	0	 
+luuly_brand_vikunja	Vikunja	io.vikunja.app	APP	0	 
+luuly_brand_vimeo	Vimeo	com.vimeo.android.videoapp	APP	0	 
+luuly_brand_vinted	Vinted	fr.vinted	APP	0	 
+luuly_brand_virustotal	VirusTotal	com.funnycat.virustotal	APP	0	 
+luuly_brand_vivawallet	Viva Wallet	com.vivawallet.business	APP	0	 
+luuly_brand_vivaldi	Vivaldi	com.vivaldi.browser	APP	0	 
+luuly_brand_vivino	Vivino	vivino.web.app	APP	0	 
+luuly_brand_vivint	Vivint	com.vivint.vivintsky	APP	0	 
+luuly_brand_vodafone	Vodafone	com.vodafone.selfservis	APP	0	 
+luuly_brand_volkswagen	Volkswagen	com.volkswagen.weconnect	APP	0	 
+luuly_brand_vrchat	VRChat	com.vrchat.mobile.playstore	APP	0	 
+luuly_brand_wallabag	Wallabag	fr.gaulupeau.apps.InThePoche	APP	0	 
+luuly_brand_wantedly	Wantedly	com.wantedly.android.namecard_scanner	APP	0	 
+luuly_brand_wattpad	Wattpad	wp.wattpad	APP	0	 
+luuly_brand_waze	Waze	com.waze	APP	0	 
+luuly_brand_wazirx	WazirX	com.wrx.wazirx	APP	0	 
+luuly_brand_wearos	Wear OS	com.google.android.wearable.app	APP	0	 
+luuly_brand_webdotde	WEB.DE	de.web.mobile.android.mail	APP	0	 
+luuly_brand_webex	Webex	com.cisco.webex.meetings	APP	0	 
+luuly_brand_webtoon	WEBTOON	com.naver.linewebtoon	APP	0	 
+luuly_brand_wellsfargo	Wells Fargo	com.wf.wellsfargomobile	APP	0	 
+luuly_brand_wemo	WEMO	com.belkin.wemoandroid	APP	0	 
+luuly_brand_weread	WeRead	com.tencent.weread	APP	0	 
+luuly_brand_westernunion	Western Union	com.westernunion.moneytransferr3app.ca	APP	0	 
+luuly_brand_wetransfer	WeTransfer	com.wetransfer.transfer	APP	0	 
+luuly_brand_what3words	what3words	com.what3words.android	APP	0	 
+luuly_brand_wheniwork	When I Work	com.thisclicks.wiw	APP	0	 
+luuly_brand_wikimediacommons	Wikimedia Commons	fr.free.nrw.commons	APP	0	 
+luuly_brand_wikipedia	Wikipedia	org.wikipedia	APP	0	 
+luuly_brand_winamp	Winamp	com.winamp.release	APP	0	 
+luuly_brand_wire	Wire	com.wire	APP	0	 
+luuly_brand_wireguard	WireGuard	com.wireguard.android	APP	0	 
+luuly_brand_wise	Wise	com.transferwise.android	APP	0	 
+luuly_brand_wish	Wish	com.contextlogic.wish	APP	0	 
+luuly_brand_wizzair	Wizz Air	com.wizzair.WizzAirApp	APP	0	 
+luuly_brand_woocommerce	WooCommerce	com.woocommerce.android	APP	0	 
+luuly_brand_wordpress	WordPress	org.wordpress.android	APP	0	 
+luuly_brand_workplace	Workplace	com.citigroup.citi.workplace	APP	0	 
+luuly_brand_wwe	WWE	com.wwe.universe	APP	0	 
+luuly_brand_wykop	Wykop	pl.wykop.droid	APP	0	 
+luuly_brand_wyze	Wyze	com.hualai	APP	0	 
+luuly_brand_xing	Xing	com.xing.android	APP	0	 
+luuly_brand_yandexcloud	Yandex Cloud	ru.yandex.cloud	APP	0	 
+luuly_brand_yelp	Yelp	com.yelp.android	APP	0	 
+luuly_brand_youhodler	YouHodler	com.youhodler.youhodler	APP	0	 
+luuly_brand_youtubegaming	YouTube Gaming	com.google.android.apps.youtube.gaming	APP	0	 
+luuly_brand_youtubetv	YouTube TV	com.google.android.youtube.tvunplugged	APP	0	 
+luuly_brand_zaim	Zaim	net.zaim.android	APP	0	 
+luuly_brand_zalando	Zalando	de.zalando.lounge	APP	0	 
+luuly_brand_zara	Zara	com.inditex.zara	APP	0	 
+luuly_brand_zdf	ZDF	com.zdf.android.mediathek	APP	0	 
+luuly_brand_zhihu	Zhihu	com.zhihu.android	APP	0	 
+luuly_brand_zilch	Zilch	com.payzilch.app	APP	0	 
+luuly_brand_zillow	Zillow	com.zillow.android.rentals	APP	0	 
+luuly_brand_zoiper	Zoiper	com.zoiper.android.app	APP	0	 
+luuly_brand_zotero	Zotero	org.zotero.android	APP	0	 
+luuly_brand_zulip	Zulip	com.zulipmobile	APP	0	 
+luuly_brand_appletv	Apple TV	com.apple.tv	APP	0	 
+luuly_brand_castbox	Castbox	fm.castbox.audiobook.radio.podcast	APP	0	 
+luuly_brand_dji	DJI	dji.go.v5	APP	0	 
+luuly_brand_plex	Plex	com.plexapp.android	APP	0	 
+luuly_brand_tidal	TIDAL	com.aspiro.tidal	APP	0	 
+luuly_jbl	JBL Portable	com.harman.ble.jbllink jbl.stc.com	APP	0	JBL Portable JBL Headphones  JBL
+luuly_dmss	DMSS	com.mm.android.DMSS com.mm.android.DMSSHD	APP	0	 
+luuly_zingspeed	ZingSpeed	com.vng.speedvn	VN	0	 
+luuly_lottego	LOTTE Mart Vietnam	vn.ldcc.martonline	VN	0	 
+luuly_futabus	FUTA Bus Lines	client.facecar.com	VN	0	FUTA Phương Trang 
+luuly_evnspc	CSKH EVN SPC	vn.evnspc.cskh.cskhevnspc.CSKHEVNSPC	VN	0	 
+luuly_metrohurc	HCMC Metro HURC	com.fts.metro	VN	0	HCMC Metro 
+luuly_multigo	MultiGo	vn.golabs.multigo	VN	0	 
+luuly_mymesh	MyWIFI	com.wimeshtenologycorporation.mywifi	VN	0	wifi wi mesh 
+luuly_jblone	JBL One	com.jbl.oneapp	APP	0	 
+luuly_finshell	Ví ColorOS	com.finshell.wallet com.heytap.wallet cn.oneplus.wallet com.coloros.wallet	GT	0	Wallet 钱包 
+luuly_studyfour	STUDY4	com.study4.app	VN	0	 
+luuly_locket	Locket	com.locket.Locket	APP	0	 
+luuly_blockblast	Block Blast	com.block.juggle com.blockblast.vn	APP	0	 
+luuly_geodash	Geometry Dash	com.robtopx.geometryjump com.robtopx.geometryjumplite com.robtopx.geometrydashworld com.robtopx.geometrydashmeltdown com.robtopx.geometrydashsubzero	APP	0	 
+luuly_skyvn	Sky	com.tgc.sky.vn.android com.tgc.sky.android	APP	0	 
+luuly_subway	Subway Surfers	com.kiloo.subwaysurf	APP	0	 
+luuly_sudokugrid	Sudoku	com.easybrain.sudoku.android sudoku.classic.brain.number.puzzle.games easy.sudoku.puzzle.solver.free com.humblelogicgames.sudoku sudoku.puzzle.brain.games.number.puzzles.free	APP	0	 
+luuly_zombierun	Zombie Tsunami	net.mobigame.zombietsunami	APP	0	 
+luuly_hwinfo	Device Info HW	ru.andr7e.deviceinfohw	APP	0	 
+luuly_devcheck	DevCheck	flar2.devcheck	APP	0	 
+luuly_deviceview	Device Info	com.liuzh.deviceinfo com.inkwired.droidinfo com.sysinfodroid	APP	0	 
+luuly_hoyolab	HoYoLAB	com.mihoyo.hoyolab	APP	0	 
+luuly_bh3	Honkai Impact 3	com.miHoYo.bh3oversea_vn com.miHoYo.bh3oversea	APP	0	 
+luuly_wuwa	Wuthering Waves	com.kurogame.wutheringwaves.global	APP	0	 
+luuly_winkedit	Wink	com.meitu.wink	APP	0	 
+luuly_wintel	Wintel	com.reddi	VN	0	 
+luuly_vikkiapp	Vikki	com.finx.vikki	VN	0	 
+luuly_valstats	Valking.gg	www.valking.gg	APP	0	 
+luuly_valostore	ValoHub	com.valostore.app	APP	0	 
+luuly_readnote	Read AI	com.read.ai	APP	0	 
+luuly_hujicam	Huji Cam	kr.co.manhole.hujicam	APP	0	 
+luuly_edat	DAT học viên	com.Ecotek.etm com.Ecotek.ltx vn.bagps.smartdat com.hchiteck.datmanager	VN	0	 
+luuly_arcservice	Lưu Ly Arc	vn.luuly.arcpatch vn.luuly.arcicons vn.luuly.arcstudio vn.luuly.arcstudio.personal vn.luuly.arcplus vn.luuly.arcplus.personal	APP	0	 
+luuly_arc_115a3ed1e	EVNCPC CSKH	com.evn.evncpcmobile	VN	0	điện lực miền trung Đời sống
+luuly_arc_1c0a40bbc	EVNNPC CSKH	com.npcapp	VN	0	điện lực miền bắc Đời sống
+luuly_arc_afeb83459	EVN CSKH	com.evn.cskh.vn	VN	0	điện việt nam Đời sống
+luuly_arc_251f255be	SAWACO CSKH	vn.com.sawaco.cskh	VN	0	nước sài gòn Đời sống
+luuly_arc_a627970cf	My SAWACO	com.vtm.mocha.iteam	VN	0	nước Đời sống
+luuly_arc_35aff44ce	Hue-S	vn.stttt.hues	VN	0	Huế S Đời sống
+luuly_arc_ffec645ab	1022 TP.HCM	gov.tphcm.app1022hcm	VN	0	HCMC Đời sống
+luuly_arc_f596749a8	Bình Dương Số	vn.gov.binhduong.smartcity	VN	0	Bình dương smart city Đời sống
+luuly_arc_d3f6e6f46	Danang Smart City	com.smartdngapp	VN	0	Đà Nẵng Đời sống
+luuly_arc_e7a97f461	Tây Ninh Smart	com.paht.tayninh.app	VN	0	Tây ninh Đời sống
+luuly_arc_cd3c6abcc	MobiFone Money	com.mobifone.mmdt	VN	0	 Đời sống
+luuly_arc_db4730ceb	Vietnamobile	com.vietnamobile.vietnamobile	VN	0	 Đời sống
+luuly_arc_c19fd9dce	My iTel	itelecom.vn.myitel	VN	0	 Đời sống
+luuly_arc_42f4528e3	VNPT SmartCA	com.vnptit.vnpt_kyso_v2	VN	0	 Đời sống
+luuly_arc_a44b91f34	VNPT iOffice	vn.com.vnpt.vinaphone.vnptsoftware.vnptoffice vn.com.vnpt.vinaphone.vnptsoftware.qlvbdh.hcm	VN	0	 Đời sống
+luuly_arc_c769e73a6	MISA eSign	vn.com.misa.esignrm	VN	0	 Đời sống
+luuly_arc_05d774597	Viettel Home	com.viettel.vhome2	VN	0	 Đời sống
+luuly_arc_c21d49dfb	FPT Camera	ftel.cmr.camera	VN	0	 Đời sống
+luuly_arc_8fbfd53f1	FPT Life	vn.fpt.fptlife vn.fpt.fsh.fptlife	VN	0	 Đời sống
+luuly_arc_67370295d	FPT Shop	vn.frt.fptshop.app	VN	0	 Đời sống
+luuly_arc_4039026a0	CellphoneS	vn.com.cellphones.android.smember	VN	0	S Member Đời sống
+luuly_arc_69c588b9e	MyParking	vpmt.com.viettel.sparking	VN	0	 Đời sống
+luuly_arc_4c359fbce	GSpeed	vn.icar.gspeed	VN	0	iCar Đời sống
+luuly_arc_f006e0215	VIETMAP REC	com.blackview.dashcam.vietmap	VN	0	 Đời sống
+luuly_arc_67924db01	FUTA ERP	vn.futa.android.erp	VN	0	Phương Trang Đời sống
+luuly_arc_098d16c45	Vé tàu DSVN	com.tls.dsvn.muave2	VN	0	đường sắt Đời sống
+luuly_arc_0a9cd8ef4	Bamboo Airways	com.bambooairways.app com.app.vinajet.bambooairways	VN	0	 Đời sống
+luuly_arc_d3cbd9c97	Vietravel Airlines	com.vietravelairlines.checkin.pro	VN	0	 Đời sống
+luuly_arc_fa79cb28a	Ticketbox	ticketbox.event.user	VN	0	 Đời sống
+luuly_arc_c025ee677	SPX Express	com.shopee.spx.vn.express	VN	0	Shopee Đời sống
+luuly_arc_38dce5f0b	Shopee Partner	com.shopeepay.merchant.vn	VN	0	 Đời sống
+luuly_arc_9539fab3a	Tài xế ShopeeFood	vn.foody.delivery	VN	0	 Đời sống
+luuly_arc_b8699671a	Grab Driver	com.grabtaxi.driver2	VN	0	 Đời sống
+luuly_arc_475f2cd88	GrabMerchant	com.grab.merchant	VN	0	 Đời sống
+luuly_arc_34ac84b91	bePartner	xyz.be.driver	VN	0	 Đời sống
+luuly_arc_e4a55b2b9	beMerchant	xyz.be.merchant	VN	0	 Đời sống
+luuly_arc_221aa4325	Xanh Driver	com.xanh.driver	VN	0	xanh sm Đời sống
+luuly_arc_40effa1b7	Tài xế Aha	com.ahamove.supplier	VN	0	 Đời sống
+luuly_arc_a2ce81c9e	Lalamove	hk.easyvan.app.client	VN	0	 Đời sống
+luuly_arc_19208a92a	Lalamove Driver	com.lalamove.global.driver.sea	VN	0	 Đời sống
+luuly_arc_bb8f68d02	inDrive	sinet.startup.inDriver	VN	0	 Đời sống
+luuly_arc_4b3d752db	Co.op Online	vn.android.consumer.sgc	VN	0	coopmart Đời sống
+luuly_arc_166f5fbe7	GO!	com.bigc.appbigc	VN	0	Big C Đời sống
+luuly_arc_1154492dd	CK Club	com.app.ckvietnam	VN	0	Circle K Đời sống
+luuly_arc_1790fb462	FamilyMart	jp.co.toshiba.famipoint.membership.mobile.android	VN	0	 Đời sống
+luuly_arc_dc09a192d	GS25	com.gs25loyalty	VN	0	 Đời sống
+luuly_arc_f3b7d04b9	Gong Cha	com.foodbook.gongchav3	VN	0	 Đời sống
+luuly_arc_de011cb44	Phê La	com.phela.app vn.phela.mobileapp	VN	0	 Đời sống
+luuly_arc_923ec4e3d	Trung Nguyên Legend	com.sw.trungnguyenlegend	VN	0	 Đời sống
+luuly_arc_bf43c66dc	Cheese Coffee	vn.cnv.cnvloyalty.cheesecoffee	VN	0	 Đời sống
+luuly_arc_0d5e1ea28	MIXUE	com.mxbc.mxsaos	VN	0	 Đời sống
+luuly_arc_92be2e6ff	Domino’s Pizza	com.app.dominos.vfbs com.Dominos	VN	0	 Đời sống
+luuly_arc_8fe563ac2	Popeyes	com.popeyes	VN	0	 Đời sống
+luuly_arc_7d1f4e6b8	The Pizza Company	com.minor.pizzacompany	VN	0	 Đời sống
+luuly_arc_014f9f69c	Guardian VN	vn.com.guardian	VN	0	 Đời sống
+luuly_arc_15b509171	Nhà thuốc Trung Sơn	vn.trungsoncare.trung_son_care	VN	0	 Đời sống
+luuly_arc_fcafb5a44	Con Cưng	com.concung.ecapp	VN	0	 Đời sống
+luuly_arc_2b32dd7e0	Fahasa	com.fahasa.android.fahasa	VN	0	 Đời sống
+luuly_arc_a30429a32	UMC Care	vn.com.umc.patient	VN	0	Đại học Y Dược Đời sống
+luuly_arc_ddeabb203	MyVinmec	com.vinmec.onevinmec	VN	0	 Đời sống
+luuly_arc_d996a0121	Jio Health	com.jiohealth.patient	VN	0	 Đời sống
+luuly_arc_00c1f6ea2	IVIE	com.isofh.isofhcare	VN	0	 Đời sống
+luuly_arc_11b4c241a	Doctor Anywhere	com.doctoranywhere	VN	0	 Đời sống
+luuly_arc_b572f2c29	Y tế HCM	hcm.kbyt	VN	0	 Đời sống
+luuly_arc_2fd567db4	Nhi đồng 1	vn.pkh.medpro.nhidong1	VN	0	 Đời sống
+luuly_arc_1a7acbdb3	Nhi đồng 2	vn.com.medpro.bvnhidong2 com.ch2.doctor com.nhidong2.BacSiNhiDong2	VN	0	 Đời sống
+luuly_arc_c75f01967	Chợ Rẫy	vn.com.medpro.choray com.isofh.bvchorayproduction	VN	0	 Đời sống
+luuly_arc_feada90b6	Hiến máu Chợ Rẫy	com.blood.choray	VN	0	 Đời sống
+luuly_arc_fb9676264	BV Thống Nhất	vn.com.medpro.bvthongnhat com.bvtn	VN	0	 Đời sống
+luuly_arc_0c1dc8089	DrCare247	com.vnptit.vnpt.drcare247	VN	0	 Đời sống
+luuly_arc_5ee588c12	VNPT Health	vn.vnpt.vnptit.health	VN	0	 Đời sống
+luuly_arc_2974c03f7	VTelehealth	com.app.vntelehealth	VN	0	 Đời sống
+luuly_arc_e08ccf7c1	VNyTe	com.ytethongminh.hpa	VN	0	 Đời sống
+luuly_arc_9f0142e96	BAOVIET Smart	com.vnpay.bvbank	VN	0	 Tài chính
+luuly_arc_b67bb5e7b	PVConnect	com.pvcombank.retail	VN	0	PVcomBank Tài chính
+luuly_arc_2f7d94eda	NCB iziMobile	com.ncb.bank	VN	0	 Tài chính
+luuly_arc_aee823f52	NCB iziMobiz	com.ncb.bank.biz	VN	0	 Tài chính
+luuly_arc_6a2d72356	MBV Bank	com.mbv.mobilebanking	VN	0	 Tài chính
+luuly_arc_02f6e6cf6	Vietbank Digital Plus	com.vn.vietbankomni	VN	0	 Tài chính
+luuly_arc_8e062665d	KienlongBank Plus	com.sunshine.ksbank	VN	0	 Tài chính
+luuly_arc_fbf318958	BVBank digimi	vn.banvietbank.mobilebanking	VN	0	 Tài chính
+luuly_arc_c0f1feb4f	BAC A BANK	com.bab.retailUAT com.bacbank.mobile	VN	0	 Tài chính
+luuly_arc_e034c258d	Co-opBank	com.vnpay.coopbank	VN	0	 Tài chính
+luuly_arc_d71aced79	PGBank	pgbankApp.pgbank.com.vn	VN	0	 Tài chính
+luuly_arc_ed2119686	UOB TMRW	com.uob.mightyvn com.uob.mighty.app	VN	0	 Tài chính
+luuly_arc_f263897e3	Shinhan SOL	com.shinhan.global.vn.bank	VN	0	 Tài chính
+luuly_arc_34c805b06	iShinhan	vn.com.shinhanfinance.ishinhan	VN	0	 Tài chính
+luuly_arc_e4de6b647	SC Mobile	com.sc.mobilebanking.vn	VN	0	Standard Chartered Tài chính
+luuly_arc_4b29fbd9b	ACB ONE BIZ	com.acb.acbb.prod	VN	0	 Tài chính
+luuly_arc_4c40289b2	BIZ MBBank	com.mbbank.biz.prod com.mbcorp	VN	0	 Tài chính
+luuly_arc_aeed86bb0	Techcombank Business	vn.com.techcombank.bb.corp.app	VN	0	 Tài chính
+luuly_arc_7716ff3fb	VCB DigiBiz	com.vcb.sme	VN	0	Vietcombank Tài chính
+luuly_arc_a93858652	BIDV iBank	vn.com.bidv.ibank	VN	0	 Tài chính
+luuly_arc_e98885ac1	TNEX	vn.tnex.consumer	VN	0	 Tài chính
+luuly_arc_258516526	Liobank	com.ocb.liobank	VN	0	 Tài chính
+luuly_arc_a0029ee3a	Fmarket	com.fincorp.fmarket	VN	0	 Tài chính
+luuly_arc_06a86cfd5	Mirae Asset MAPS	com.masvn.mts.pro	VN	0	 Tài chính
+luuly_arc_5754c25d7	VPS SmartOne	vn.com.vpbs.smartone	VN	0	 Tài chính
+luuly_arc_207c1a46c	VPS SmartPro	vpbs.derivative	VN	0	 Tài chính
+luuly_arc_25bd523f6	HSC ONE	vn.com.hsc.lotus.trading	VN	0	 Tài chính
+luuly_arc_d66616b41	Vietcap	com.vcsc.vietcap	VN	0	 Tài chính
+luuly_arc_58c98f00b	Entrade X · DNSE	vn.com.encapital.arrow vn.com.encapital.entrade	VN	0	 Tài chính
+luuly_arc_be813e8b2	FPTS EzTrade	com.fpts.eztrade	VN	0	 Tài chính
+luuly_arc_70071e893	VCBS Mobile	com.vcbs2.mobiletrading	VN	0	 Tài chính
+luuly_arc_381a9aaf0	iKIS	com.koreainvestment.vietnam	VN	0	 Tài chính
+luuly_arc_5677d13a3	Pinetree AlphaTrading	com.pinetree.alphatrading	VN	0	 Tài chính
+luuly_arc_dd6be3191	Stock123	com.pinetree.stock123	VN	0	 Tài chính
+luuly_arc_31d14fd68	TDTU Alumni	vn.id.tpm.appcuusinhvien	VN	0	Đại học Tôn Đức Thắng cựu sinh viên Học tập và công việc
+luuly_arc_58fb1318e	MyHCMUT	vn.edu.hcmut.myhcmut	VN	0	Bách khoa HCM BKU Học tập và công việc
+luuly_arc_4962b37c8	My UEL	psctelecom.uis.universal.uel	VN	0	 Học tập và công việc
+luuly_arc_443a7c678	UEH Students	vn.edu.ueh.students	VN	0	Đại học kinh tế Học tập và công việc
+luuly_arc_47aaa61d5	UEH Alumni	vn.ueh.alumni.alumni_mobile	VN	0	 Học tập và công việc
+luuly_arc_8aba677ca	e-HUTECH	hutech.edu.vn714799	VN	0	 Học tập và công việc
+luuly_arc_80644bac3	HUTECH eLearning	vn.edu.hutech.lms	VN	0	 Học tập và công việc
+luuly_arc_99c35b98b	HCMIU	com.emglab.qlsv	VN	0	 Học tập và công việc
+luuly_arc_219da97e8	myDTU	cse.duytan.edu.vn.my_dtu_mobile	VN	0	 Học tập và công việc
+luuly_arc_f14157953	Sinh Viên Việt Nam	vn.unihome.sinhvienvietnam	VN	0	 Học tập và công việc
+luuly_arc_77a1bd856	Tuyensinh247	com.tp.ts247	VN	0	 Học tập và công việc
+luuly_arc_710485fd0	Onluyen.vn	vn.onluyen.app	VN	0	 Học tập và công việc
+luuly_arc_cdd5b6aef	K12Online	vn.viettelstudy.k12	VN	0	 Học tập và công việc
+luuly_arc_7f9ca0ae7	SHub Classroom	com.shub.classroom	VN	0	 Học tập và công việc
+luuly_arc_d30de84f6	SHub Giáo viên	com.shub.teacher	VN	0	 Học tập và công việc
+luuly_arc_2f48fcc1e	Moon.vn	com.moon.app.prod	VN	0	 Học tập và công việc
+luuly_arc_43712e2b7	HOCMAI	com.hocmai	VN	0	 Học tập và công việc
+luuly_arc_cf3834c5e	PREP	vn.prep	VN	0	 Học tập và công việc
+luuly_arc_6b202efde	ELSA Speak	us.nobarriers.elsa	VN	0	 Học tập và công việc
+luuly_arc_430a1d030	Santa TOEIC	co.riiid.vida	VN	0	 Học tập và công việc
+luuly_arc_d7f9a4551	MochiVocab	com.mochimochi.android.en	VN	0	MochiMochi tiếng anh Học tập và công việc
+luuly_arc_b0cbf8574	Mochi Listening	com.mochimochi.mochivideo	VN	0	 Học tập và công việc
+luuly_arc_b1c44311a	TOEIC Test Pro	com.youredu.newtoeic	VN	0	 Học tập và công việc
+luuly_arc_37618be61	Examy TOEIC	com.ezt.englishlearn.toeicapp	VN	0	 Học tập và công việc
+luuly_arc_9b01b5678	Mazii	com.mazii.dictionary	VN	0	 Học tập và công việc
+luuly_arc_e03973e8a	Hanzii	com.eup.hanzii	VN	0	 Học tập và công việc
+luuly_arc_9bc2f83a2	Migii JLPT	com.eup.mytest	VN	0	 Học tập và công việc
+luuly_arc_475d27eac	Migii HSK	com.eup.migiihsk	VN	0	 Học tập và công việc
+luuly_arc_e6aeb62da	Vikey	app.vikey	VN	0	gõ tiếng việt Học tập và công việc
+luuly_arc_748f5970b	Lịch Việt	com.huyenlab.lichviet com.nguyenphonlua.lich_viet com.huynhtandung304.lichviet com.rvn.licham vn.appfree.lichviet vn.inftech.vietcalendar com.daotr.lich_viet_final vn.wegame.lichvietlite	VN	0	 Học tập và công việc
+luuly_arc_0246ad494	Lịch Vạn Niên	com.somestudio.lichvietnam com.zegome.app.lichvannien com.dpro.lichvannien pro.appaz.lichvannien com.sau.lichvannien com.suza.lichvannien	VN	0	 Học tập và công việc
+luuly_arc_e530cbc32	TopCV	com.topcv	VN	0	 Học tập và công việc
+luuly_arc_0cc7f198a	TopCV Tuyển dụng	com.topcvemployer	VN	0	 Học tập và công việc
+luuly_arc_b49a4d50e	Việc Làm 24h	com.vieclam24h	VN	0	 Học tập và công việc
+luuly_arc_43bf45dfc	CareerViet	vn.careerbuilder.android.app	VN	0	 Học tập và công việc
+luuly_arc_a58e95c1f	TopDev	it.jobs.topdev	VN	0	 Học tập và công việc
+luuly_arc_3fa80e5cb	vLance	com.vLance.flutterapp	VN	0	 Học tập và công việc
+luuly_arc_cd0d5075f	CafeLand	com.cafeland.icdmg	VN	0	 Học tập và công việc
+luuly_arc_31baafd5f	Dân trí	vn.com.dantrinews.android	VN	0	 Tin tức và giải trí
+luuly_arc_810d43336	VTV Online	vn.vtvnews	VN	0	 Tin tức và giải trí
+luuly_arc_8f2fe7260	24h	mobi.fiveplay.tinmoi24h	VN	0	 Tin tức và giải trí
+luuly_arc_b93ef7918	Thể Thao 247	vn.thethao247.android	VN	0	 Tin tức và giải trí
+luuly_arc_5fd9905cd	VOV	gov.vn.vov com.vov_clone_mobile_app	VN	0	 Tin tức và giải trí
+luuly_arc_a5aba5e41	Lao Động	com.ninepoints.ldo.reader	VN	0	 Tin tức và giải trí
+luuly_arc_fdb96ec56	ON Plus	com.vtvcab.onsports com.vtvcab.onsportstv	VN	0	 Tin tức và giải trí
+luuly_arc_94bcea716	VTVcab ON	com.vtvcab.epg	VN	0	 Tin tức và giải trí
+luuly_arc_aadb2bdb5	HTVC	com.hplus vn.com.tms.sonyflix	VN	0	 Tin tức và giải trí
+luuly_arc_0f81b4563	HTVm	vn.com.htv.phone	VN	0	 Tin tức và giải trí
+luuly_arc_692ec150b	SCTV Online	io.vimai.sctvonline	VN	0	 Tin tức và giải trí
+luuly_arc_341a0d103	Waka	anim.dqh.tvw	VN	0	 Tin tức và giải trí
+luuly_arc_ee0d14495	Fonos	vn.fonos.mobile	VN	0	 Tin tức và giải trí
+luuly_arc_37dd07f68	Voiz FM	com.wewe.musicsounds	VN	0	 Tin tức và giải trí
+luuly_arc_0efb0820a	ZingPlay	com.gsn.zps.full gsn.game.zingplaynew com.zps.gl3 com.zps.gl2	VN	0	 Tin tức và giải trí
+luuly_arc_df72e07eb	Cờ Tướng ZingPlay	gsn.game.sam gsn.zingplay.cotuong	VN	0	 Tin tức và giải trí
+luuly_arc_b34868c11	FC Mobile VN	com.garena.game.fcmobilevn com.ea.gp.fifamobile	VN	0	ea sports fifa Trò chơi
+luuly_arc_a6639313a	FC Online M	com.garena.game.fo4mvn com.garena.game.fo4mth	VN	0	fifa Trò chơi
+luuly_arc_27370989d	Play Together	com.vng.playtogether com.haegin.playtogether	VN	0	 Trò chơi
+luuly_arc_f14970cc2	Delta Force	com.garena.game.dfvn com.garena.game.df com.proxima.dfm	VN	0	garena Trò chơi
+luuly_arc_61b1d49dd	Farlight 84	com.miraclegames.farlight84 com.farlightgames.farlight84.gray	VN	0	 Trò chơi
+luuly_arc_b5debcaa6	Thiên Long Bát Bộ 2	vng.games.thienlong.kiemhiep3d.mobile	VN	0	 Trò chơi
+luuly_arc_58569dc01	Nghịch Thủy Hàn	vng.game.nth	VN	0	 Trò chơi
+luuly_arc_5543f3f4c	Võ Lâm Truyền Kỳ	com.vng.vltkm	VN	0	 Trò chơi
+luuly_arc_d43608943	VLTK 1 Mobile	vn.pg1.vltk1m	VN	0	 Trò chơi
+luuly_arc_fa6fc8761	Kiếm Thế Origin	vnggames.volam.kiemthe.origin	VN	0	 Trò chơi
+luuly_arc_016737247	Gunny Mobi	com.angame.gunnymobi.vn	VN	0	 Trò chơi
+luuly_arc_3ba14a69b	Gunny Origin	vng.game.gunny.mobi.classic.original	VN	0	 Trò chơi
+luuly_arc_70b17b5e5	Chế độ GT	com.oplus.gtmode	GT	0	GT Mode realme 性能模式 realme và ColorOS
+luuly_arc_8a71904c2	Kết nối đa màn hình	com.oplus.synergy com.heytap.synergy com.oplus.padconnect	GT	0	multi screen connect 跨屏互联 realme và ColorOS
+luuly_arc_17f1d47fa	O+ Connect	com.oplus.linker com.heytap.linker	GT	0	oplus connect 互联 realme và ColorOS
+luuly_arc_f159be8a9	OPPO Share	com.coloros.oshare	GT	0	OShare 互传 realme và ColorOS
+luuly_arc_dbf63d993	Truyền màn hình	com.oplus.cast com.heytap.cast	GT	0	Screencast 投屏 realme và ColorOS
+luuly_arc_ac1a48f03	ColorOS Omoji	com.oplus.omoji	GT	0	Omoji biểu cảm realme và ColorOS
+luuly_arc_6d3c6036d	GT · Trợ lý game	com.oplus.game.empowerment.folder com.oplus.plugin.cosa.gameperformanceopt	GT	0	game assistant 游戏助手 realme và ColorOS
+luuly_arc_72eea9862	Thu phóng ảnh AI	com.oplus.ai	GT	0	AI 智能 realme và ColorOS
+luuly_arc_9db28ac3b	Quản lý pin	com.oplus.battery	GT	0	pin battery 电池 realme và ColorOS
+luuly_arc_d937128a5	Khôi phục ứng dụng	com.oplus.apprecover	GT	0	Apps 恢复 realme và ColorOS
+luuly_arc_9042f87ad	Tủ bảo mật	com.coloros.encryption com.oplus.encryption	GT	0	Private safe 私密保险箱 realme và ColorOS
+luuly_arc_e942e0f33	Bản sao hệ thống	com.coloros.systemclone	GT	0	system cloner 系统分身 realme và ColorOS
+luuly_arc_be30b154c	Nhân đôi ứng dụng	com.oplus.multiapp com.coloros.oppomultiapp	GT	0	App Cloner 应用分身 realme và ColorOS
+luuly_arc_791932a35	Trợ lý thanh bên	com.coloros.smartsidebar	GT	0	Smart Sidebar 智能侧边栏 realme và ColorOS
+luuly_arc_9c566cbbd	Chạm trợ năng	com.coloros.floatassistant	GT	0	Assistive Ball 悬浮球 realme và ColorOS
+luuly_arc_5fc459656	Không gian gia đình	com.coloros.familyguard com.coloros.remoteguardservice	GT	0	family guard 家庭空间 realme và ColorOS
+luuly_arc_db58266ee	Thiết bị của tôi	com.heytap.mydevices	GT	0	devices 我的设备 realme và ColorOS
+luuly_arc_c0e40ce1a	Tìm điện thoại	com.coloros.findmyphone	GT	0	find my phone 查找手机 realme và ColorOS
+luuly_arc_88d259685	Car+	com.oplus.ocar com.heytap.opluscarlink	GT	0	car link 车联 realme và ColorOS
+luuly_arc_42edd3800	Chìa khóa ô tô	com.oplus.cardigitalkey	GT	0	Car key realme và ColorOS
+luuly_arc_bf6092f4a	realme MovieShot	com.realme.movieshot	GT	0	Movie Shot realme và ColorOS
+luuly_arc_435369282	Quản lý mật khẩu	com.coloros.codebook	GT	0	Passwords 密码本 realme và ColorOS
+luuly_arc_3a4ae26de	Trợ giúp khẩn cấp	com.oppo.sos com.oplus.sos	GT	0	Emergency realme và ColorOS
+luuly_arc_cd1829fc0	Bảo vệ mắt	com.oplus.eyeprotect	GT	0	Eye comfort realme và ColorOS
+luuly_arc_379789d97	Ảnh chụp màn hình	com.oplus.screenshot	GT	0	Screenshot realme và ColorOS
+luuly_arc_67ef228a2	Màn hình luôn bật	com.oplus.aod	GT	0	Always on Display AOD realme và ColorOS
+luuly_arc_ff68f0fe0	HeyTap Pictorial	com.heytap.pictorial	GT	0	Magazine realme và ColorOS
+luuly_arc_30f03eebd	realme Security	com.realme.securitycheck	GT	0	Bảo mật realme và ColorOS
+luuly_arc_e6bc2528b	Trung tâm học tập	com.oplus.studycenter	GT	0	Study center 学习中心 realme và ColorOS
+luuly_arc_16725cd18	Đo nhịp tim	com.oplus.heartrate.detect	GT	0	Heart rate realme và ColorOS
+luuly_arc_9dff5d1c6	Thanh toán an toàn	com.coloros.securepay	GT	0	Secure payment realme và ColorOS
+luuly_arc_0b21f1fe5	Trợ năng	com.coloros.accessibilityassistant	GT	0	Accessibility realme và ColorOS
+luuly_arc_60d562d21	Doubao · 豆包	com.larus.nova	CN	0	Doubao AI Thiết bị và dịch vụ
+luuly_arc_229f3336b	Yuanbao · 元宝	com.tencent.hunyuan.app.chat	CN	0	 Thiết bị và dịch vụ
+luuly_arc_4ab8df666	QQ Music	com.tencent.qqmusic	CN	0	QQ音乐 Thiết bị và dịch vụ
+luuly_arc_71343510a	JOOX	com.tencent.ibg.joox	CN	0	 Thiết bị và dịch vụ
+luuly_arc_929214ae3	Youku	com.youku.international.phone com.youku.phone	CN	0	优酷 Thiết bị và dịch vụ
+luuly_arc_7fa94e8a4	MangoTV	com.hunantv.imgo.activity.inter com.hunantv.imgo.activity	CN	0	芒果TV Thiết bị và dịch vụ
+luuly_arc_e0c91ee0d	UC Browser	com.UCMobile.intl com.UCMobile	CN	0	UC浏览器 Thiết bị và dịch vụ
+luuly_arc_1bce82308	Xianyu · 闲鱼	com.taobao.idlefish	CN	0	idlefish Thiết bị và dịch vụ
+luuly_arc_718f1c280	Mi Fitness	com.xiaomi.wearable	CN	0	Xiaomi Wear Thiết bị và dịch vụ
+luuly_arc_052083313	Baidu Maps	com.baidu.BaiduMap	CN	0	百度地图 Thiết bị và dịch vụ
+luuly_arc_a0046c948	Baidu IME	com.baidu.input com.baidu.input_oppo	CN	0	input bàn phím Thiết bị và dịch vụ
+luuly_arc_31f9d7214	Dianping	com.dianping.v1	CN	0	大众点评 Thiết bị và dịch vụ
+luuly_arc_ae64ed20f	Xiaomi Home	com.xiaomi.smarthome	CN	0	Mi Home Thiết bị và dịch vụ
+luuly_arc_5ed80c3c1	Railway 12306	com.chinarailway.globalticketing com.MobileTicket	CN	0	China Railway 铁路12306 Thiết bị và dịch vụ
+luuly_arc_2b3cd4365	Zepp Life	com.xiaomi.hm.health	CN	0	 Thiết bị và dịch vụ
+luuly_arc_c22f99cd3	Zepp	com.huami.watch.hmwatchmanager	CN	0	Amazfit Thiết bị và dịch vụ
+luuly_arc_884915c53	Huawei Health	com.huawei.health	CN	0	华为运动健康 Thiết bị và dịch vụ
+luuly_arc_43b284007	Garmin Connect	com.garmin.android.apps.connectmobile	CN	0	 Thiết bị và dịch vụ
+luuly_arc_20abbf8d4	GoPro Quik	com.gopro.smarty	CN	0	 Thiết bị và dịch vụ
+luuly_arc_7bd4b6b4d	Sony Sound Connect	com.sony.songpal.mdr	CN	0	 Thiết bị và dịch vụ
+luuly_arc_320dfe991	Sony Music Center	com.sony.songpal	CN	0	 Thiết bị và dịch vụ
+luuly_arc_0aad0f42f	Harman Kardon One	com.harmankardon.oneapp	CN	0	 Thiết bị và dịch vụ
+luuly_arc_ac68ea975	Marshall Bluetooth	com.zoundindustries.marshallbt	CN	0	 Thiết bị và dịch vụ
+luuly_arc_f18818f4d	JBL Pro Connect	com.harman.jbl.pro.connect	CN	0	 Thiết bị và dịch vụ
+luuly_arc_2ae0128d4	JBL PartyBox	com.jbl.partybox	CN	0	 Thiết bị và dịch vụ
+luuly_arc_aa83b1892	JBL Quantum	com.jbl.quantum	CN	0	 Thiết bị và dịch vụ
+luuly_arc_e10623fa6	Soundcore	com.oceanwing.soundcore	CN	0	Anker Thiết bị và dịch vụ
+luuly_arc_608498d97	Beats	com.apple.bnd	CN	0	 Thiết bị và dịch vụ
+luuly_arc_8bbfe700b	Bose Connect	com.bose.monet	CN	0	 Thiết bị và dịch vụ
+luuly_arc_76a5b2df4	FiiO Music	com.fiio.music	CN	0	 Thiết bị và dịch vụ
+luuly_arc_bf7d1ab0b	Poweramp	com.maxmpz.audioplayer	CN	0	 Thiết bị và dịch vụ
+luuly_arc_2cdba2b86	Musicolet	in.krosbits.musicolet	CN	0	 Thiết bị và dịch vụ
+luuly_arc_90d9dcb5b	HelloChinese	com.hellochinese	APP	0	 Học tập
+luuly_arc_eeff7392d	SuperChinese	com.superchinese	APP	0	 Học tập
+luuly_arc_b35ccb96a	Pleco	com.pleco.chinesesystem	APP	0	 Học tập
+luuly_arc_e086c29ce	ChineseSkill	com.chineseskill	APP	0	 Học tập
+luuly_arc_8b244b124	HSK Test Prep	com.yonasoft.hskprep	APP	0	 Học tập
+luuly_arc_8d7090745	HSK Vocabulary	com.wordx.hsk_vocabulary cn.hskez.hskvocabulary	APP	0	 Học tập
+luuly_arc_b3b469644	Skritter	com.inkren.skritter.chinese	APP	0	 Học tập
+luuly_arc_1863e4daf	HelloTalk	com.hellotalk	APP	0	 Học tập
+luuly_arc_8f922238d	Speak Pal	club.speakpal	APP	0	 Học tập
+luuly_arc_e0079aa5d	Tandem	net.tandem	APP	0	 Học tập
+luuly_arc_2603427a5	Memrise	com.memrise.android.memrisecompanion	APP	0	 Học tập
+luuly_arc_e18bdd17f	Lingokids	es.monkimun.lingokids	APP	0	 Học tập
+luuly_arc_f1f29fb88	LingoDeer	com.lingodeer	APP	0	 Học tập
+luuly_arc_7b166d19f	Mondly	com.atistudios.mondly.languages	APP	0	 Học tập
+luuly_arc_449294264	Speak	com.selabs.speak	APP	0	 Học tập
+luuly_arc_1f1aeab81	ChessKid	com.chesskid	APP	0	 Học tập
+luuly_arc_91e3f1a57	Chessable	com.chessable.chessable	APP	0	 Học tập
+luuly_arc_dabdbb680	Chess Tempo	com.chesstempo.mobile	APP	0	 Học tập
+luuly_arc_e3f54cbc0	Chess Clock	com.chess.clock giulio.di.maria.chessclock.google	APP	0	 Học tập
+luuly_arc_0f7df82a9	Chess Tactics	com.chessking.android.learn.ctforbeginners	APP	0	 Học tập
+luuly_arc_036e85b62	CT-ART 4.0	com.chessking.android.learn.ctart4	APP	0	 Học tập
+luuly_arc_2b6201c07	Chessbook	com.chessbook.android	APP	0	 Học tập
+luuly_arc_ce19e08f3	Chessreps	com.chessreps.app	APP	0	 Học tập
+luuly_arc_488797a68	Stockfish	com.stockfish141	APP	0	 Học tập
+luuly_arc_a6348d79d	Notebook · Google	com.google.android.apps.labs.language.tailwind	APP	0	Gemini Notebook sổ tay AI và sáng tạo NotebookLM
+luuly_arc_f91f70655	AI Edge Gallery	com.google.ai.edge.gallery	APP	0	Google AI và sáng tạo
+luuly_arc_9a9e6522b	Character AI	ai.character.app	APP	0	character.ai AI và sáng tạo
+luuly_arc_a36d0e6d2	CHAI	com.Beauchamp.Messenger.external	APP	0	 AI và sáng tạo
+luuly_arc_5cae9a1a1	Monica AI	im.monica.app.monica	APP	0	 AI và sáng tạo
+luuly_arc_47fb70490	Manus AI	tech.butterfly.app	APP	0	 AI và sáng tạo
+luuly_arc_356e4ab6e	Genspark	ai.mainfunc.genspark	APP	0	 AI và sáng tạo
+luuly_arc_f06f921cb	Microsoft Designer	com.microsoft.designer	APP	0	 AI và sáng tạo
+luuly_arc_c4d522d81	Adobe Firefly	com.adobe.firefly	APP	0	 AI và sáng tạo
+luuly_arc_9e9c8cf83	Edits	com.instagram.basel	APP	0	instagram AI và sáng tạo
+luuly_arc_37b2f3d22	Lemon8	com.bd.nproject	APP	0	 AI và sáng tạo
+luuly_arc_2828b1ff7	TikTok Studio	com.ss.android.tt.creator	APP	0	 AI và sáng tạo
+luuly_arc_a3063f763	TikTok Shop Seller	com.tiktokshop.seller	APP	0	 AI và sáng tạo
+luuly_arc_fcce26ae1	Bigo Live	sg.bigo.live	APP	0	 AI và sáng tạo
+luuly_arc_8caefe195	VN Video Editor	com.frontrow.vlog	APP	0	VlogNow AI và sáng tạo
+luuly_arc_f2cd48a78	Photoroom	com.photoroom.app	APP	0	 AI và sáng tạo
+luuly_arc_ef4849482	LightCut	com.lightcut.videoeditor	APP	0	 AI và sáng tạo
+luuly_arc_26e630701	LumaFusion	com.luma_touch.lumafusion	APP	0	 AI và sáng tạo
+luuly_arc_6364adce2	Filmora	com.wondershare.filmorago	APP	0	 AI và sáng tạo
+luuly_arc_779f71222	PREQUEL	com.prequel.app	APP	0	 AI và sáng tạo
+luuly_arc_ff9a8e4f9	Remini	com.bigwinepot.nwdn.international	APP	0	 AI và sáng tạo
+luuly_arc_4b7bb768f	PicWish	com.wangxutech.picwish	APP	0	 AI và sáng tạo
+luuly_arc_fd1fc0538	Open Camera	net.sourceforge.opencamera	APP	0	 AI và sáng tạo
+luuly_arc_d5b5a1df9	Blackmagic Camera	com.blackmagicdesign.android.blackmagiccam	APP	0	 AI và sáng tạo
+luuly_arc_c0615e6cf	Dazz Cam	com.dazz.cam.vintage.camera	APP	0	 AI và sáng tạo
+luuly_arc_d012d257e	OldRoll	com.accordion.analogcam	APP	0	 AI và sáng tạo
+luuly_arc_560cdd693	Camera360	vStudio.Android.Camera360	APP	0	 AI và sáng tạo
+luuly_arc_5231a8f35	MOLDIV	com.jellybus.Moldiv	APP	0	 AI và sáng tạo
+luuly_arc_9c1bf5c38	Foodie	com.linecorp.foodcam.android	APP	0	 AI và sáng tạo
+luuly_arc_209f9cca8	Widgetable	com.widgetable.theme.android	APP	0	 AI và sáng tạo
+luuly_arc_86f23d90e	noteit	me.bukovitz.noteit	APP	0	 AI và sáng tạo
+luuly_arc_ebc0a8249	Windy.app	co.windyapp.android	APP	0	windy blue Tiện ích
+luuly_arc_9d2353092	Ventusky	cz.ackee.ventusky	APP	0	 Tiện ích
+luuly_arc_f6832091a	RainViewer	com.lucky_apps.RainViewer	APP	0	 Tiện ích
+luuly_arc_8fa8f5daa	Weather Underground	com.wunderground.android.weather	APP	0	 Tiện ích
+luuly_arc_6115e7703	WeatherBug	com.aws.android	APP	0	 Tiện ích
+luuly_arc_7d7f380e5	Windfinder	com.studioeleven.windfinder	APP	0	 Tiện ích
+luuly_arc_4a362b736	Moovit	com.tranzmate	APP	0	 Tiện ích
+luuly_arc_e98943f9a	ZArchiver	ru.zdevs.zarchiver	APP	0	 Tiện ích
+luuly_arc_bc141e77f	RAR	com.rarlab.rar	APP	0	winrar Tiện ích
+luuly_arc_69f5c2908	7Z	com.sociosoft.unzip	APP	0	 Tiện ích
+luuly_arc_c34dfc4eb	Mi File Manager	com.mi.android.globalFileexplorer	APP	0	 Tiện ích
+luuly_arc_979cd8daa	AirDroid	com.sand.airdroid	APP	0	 Tiện ích
+luuly_arc_30d2912e6	Send Anywhere	com.estmob.android.sendanywhere	APP	0	 Tiện ích
+luuly_arc_0d68ca457	X-plore	com.lonelycatgames.Xplore	APP	0	 Tiện ích
+luuly_arc_8aad876a5	Cx File Explorer	com.cxinventor.file.explorer	APP	0	 Tiện ích
+luuly_arc_8cfe758ce	Solid Explorer	pl.solidexplorer2	APP	0	 Tiện ích
+luuly_arc_f153e21bf	Xender	cn.xender	APP	0	 Tiện ích
+luuly_arc_942f4c6fa	File Manager +	com.alphainventor.filemanager	APP	0	 Tiện ích
+luuly_arc_9d9f2ab94	Aloha Browser	com.aloha.browser	APP	0	 Tiện ích
+luuly_arc_77fd9e6ae	Arc Search	company.thebrowser.arc	APP	0	 Tiện ích
+luuly_arc_e407a7069	Truecaller	com.truecaller	APP	0	 Tiện ích
+luuly_arc_679b34be7	CallApp	com.callapp.contacts	APP	0	 Tiện ích
+luuly_arc_acc19d921	Adobe Scan	com.adobe.scan.android	APP	0	 Tiện ích
+luuly_arc_33b609848	Google Go	com.google.android.apps.searchlite	APP	0	 Tiện ích
+luuly_arc_024f01c27	Google Gallery	com.google.android.apps.photosgo	APP	0	Gallery Go Tiện ích
+luuly_arc_b965a126c	Google Opinion Rewards	com.google.android.apps.paidtasks	APP	0	 Tiện ích
+luuly_arc_fe0ae08ef	Google Family Link	com.google.android.apps.kids.familylink	APP	0	 Tiện ích
+luuly_arc_6634e3fa6	Arts & Culture	com.google.android.apps.cultural	APP	0	Google arts Tiện ích
+luuly_arc_3e0f3e241	Chrome Remote Desktop	com.google.chromeremotedesktop	APP	0	Google Chrome Tiện ích
+luuly_arc_8de2d2df1	Microsoft To Do	com.microsoft.todos	APP	0	Microsoft todo Tiện ích
+luuly_arc_2a30913f4	Microsoft SwiftKey	com.touchtype.swiftkey	APP	0	 Tiện ích
+luuly_arc_a8751f1db	Microsoft 365 Admin	com.ms.office365admin	APP	0	 Tiện ích
+luuly_arc_8781a089d	Windows App	com.microsoft.rdc.androidx	APP	0	Remote Desktop Tiện ích
+luuly_arc_d9a8e8f30	Link to Windows	com.microsoft.appmanager	APP	0	 Tiện ích
+luuly_arc_7847549d0	Microsoft Power BI	com.microsoft.powerbim	APP	0	 Tiện ích
+luuly_arc_89cc7afc7	Microsoft Loop	com.microsoft.loop	APP	0	 Tiện ích
+luuly_arc_f5129832c	Bing	com.microsoft.bing	APP	0	 Tiện ích
+luuly_arc_d835749b6	SharePoint	com.microsoft.sharepoint	APP	0	 Tiện ích
+luuly_arc_a003d6724	Microsoft Launcher	com.microsoft.launcher	APP	0	 Tiện ích
+luuly_arc_648fb9fc1	Spck Editor	io.spck	APP	0	 Tiện ích
+luuly_arc_ef3e0852e	Cxxdroid	ru.iiec.cxxdroid	APP	0	 Tiện ích
+luuly_arc_4f419682a	Pydroid 3	ru.iiec.pydroid3	APP	0	Python Tiện ích
+luuly_arc_5ee129f13	Code Editor	com.rhmsoft.code	APP	0	 Tiện ích
+luuly_arc_873327732	Hacker News	com.monoid.hackernews com.jiaqifeng.hacki com.simon.harmonichackernews	APP	0	 Tiện ích
+luuly_arc_c518e1f81	Zenless Zone Zero	com.HoYoverse.Nap	APP	0	ZZZ Game
+luuly_arc_8f9f939eb	Once Human	com.h73.jhqyna	APP	0	 Game
+luuly_arc_b91bf6329	OP.GG	gg.op.lol.android	APP	0	 Game
+luuly_arc_857850599	OP.GG Esports	gg.op.esports	APP	0	 Game
+luuly_arc_6df4b40a7	ValoPlant	valoplant.gg	APP	0	 Game
+luuly_arc_957cb4bcf	Tracker Network	network.tracker.app	APP	0	Valorant Tracker Game
+luuly_arc_11f301652	Riot Mobile	com.riotgames.mobile.leagueconnect	APP	0	 Game
+luuly_arc_7d30b808d	Garena Authenticator	com.garena.android.authenticator	APP	0	 Game
+luuly_arc_c50f2ea3a	Plants vs Zombies	com.ea.game.pvzfree_row	APP	0	 Game
+luuly_arc_12c036579	Plants vs Zombies 2	com.ea.game.pvz2_row	APP	0	 Game
+luuly_arc_4265d998f	Stumble Guys	com.kitkagames.fallbuddies	APP	0	 Game
+luuly_arc_25613a9ef	Clash Royale	com.supercell.clashroyale	APP	0	 Game
+luuly_arc_379340061	Hay Day	com.supercell.hayday	APP	0	 Game
+luuly_arc_83f8d3520	8 Ball Pool	com.miniclip.eightballpool	APP	0	 Game
+luuly_arc_d8e33f346	Township	com.playrix.township	APP	0	 Game
+luuly_arc_4927900a9	Good Pizza	com.tapblaze.pizzabusiness	APP	0	 Game
+luuly_arc_4416cff0e	Hill Climb Racing	com.fingersoft.hillclimb	APP	0	 Game
+luuly_arc_c0ba55013	Hill Climb Racing 2	com.fingersoft.hcr2	APP	0	 Game
+luuly_arc_4bab9c12b	Among Us	com.innersloth.spacemafia	APP	0	 Game
+luuly_custom_cube	CubeStation	com.gan.cubestation	APP	1	https://play.google.com/store/apps/details?id=com.gan.cubestation
+luuly_custom_yersin	My Yersin	psctelecom.uis.universal.yu	VN	1	https://play.google.com/store/apps/details?id=psctelecom.uis.universal.yu
+luuly_custom_tammi	Viettel Tammi	com.viettel.appviettel	VN	1	https://play.google.com/store/apps/details?id=com.viettel.appviettel
+luuly_custom_soda	汽水音乐	com.luna.music	CN	1	https://r.app.xiaomi.com/details?id=com.luna.music
+luuly_custom_valorant	无畏契约：源能行动	com.tencent.tmgp.codev com.tencent.tmgp.codev.hw	CN	1	https://app.mi.com/details?id=com.tencent.tmgp.codev
+luuly_douyin	抖音 · Douyin	com.ss.android.ugc.aweme com.ss.android.ugc.aweme.lite	CN	1	抖音,抖音极速版
+luuly_elittdtu	ELIT TDTU		VN	1	ELIT TDTU
+luuly_grokbot	Grok Bot	ai.x.grok.bot	APP	1	Grok Bot
+luuly_hasslekam	Hassle Kam.	com.xpanmode.app com.xpanmode.app.cn	APP	1	Hassel Kam,Hassle Kam
+luuly_petitplanet	Hành Tinh Bé	com.HoYoverse.PlanetVn com.HoYoverse.Planet	APP	1	Petit Planet,Hành Tinh Bé
+luuly_nctflow	NCT Flow	vn.nct.flow	VN	1	NCT Flow
+luuly_notespace	NoteSpace		APP	1	NoteSpace
+luuly_smartlecture	Smart Lecture		VN	1	Smart Lecture
+luuly_kala	Translate KALA	com.vn.dic.e.v.ui	VN	1	Translate KALA
+luuly_gamehelper	Trợ lý trò chơi	com.oplus.cosa com.oplus.games	GT	1	Trợ lý trò chơi,Game Assistant,游戏助手
+luuly_opdocs	Tài liệu ColorOS	com.coloros.office com.oplus.office	GT	1	ColorOS Docs

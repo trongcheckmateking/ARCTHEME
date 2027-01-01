@@ -1,0 +1,49 @@
+name: Publish signed Arc Studio 5.0
+on:
+  push:
+    branches: [main]
+    paths: ['packaging/5.0/*']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'trongcheckmateking/ARCTHEME' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Assemble the supplied files and verify both SHA-256 digests
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f packaging/5.0/apk-00
+          test ! -e graphics.arc
+          test ! -e releases/Arc-Studio-5.0.apk
+          mkdir -p releases
+          cat packaging/5.0/graphics-{00,01,02} > graphics.arc
+          cat packaging/5.0/apk-{00,01,02} > releases/Arc-Studio-5.0.apk
+          echo "c8a7ca5a4cb26ba70a52d0bdc12bafa75d6772e46a08c236015a9897e9a591c3  graphics.arc" | sha256sum -c -
+          echo "30c5ea8af4ab29b2797a9250be120c06e7b728624a824a426474d86da1936742  releases/Arc-Studio-5.0.apk" | sha256sum -c -
+          (cd releases && sha256sum -c ../SHA256SUMS)
+      - name: Commit complete files on top of this upload
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -- packaging/5.0/{graphics,apk}-{00,01,02}
+          git add -- graphics.arc releases/Arc-Studio-5.0.apk
+          git commit -m "Publish verified Arc Studio 5.0 APK and graphics bundle"
+          git push origin HEAD:refs/heads/main
+      - name: Attach the verified installer to v5.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create v5.0 releases/Arc-Studio-5.0.apk SHA256SUMS \
+            --target "$(git rev-parse HEAD)" --title 'Arc Studio 5.0 · Mew 2.0 và pin động' --notes-file CHANGELOG.md
+          gh release download v5.0 -p 'Arc-Studio-5.0.apk' -D "$RUNNER_TEMP/arc-check"
+          cmp releases/Arc-Studio-5.0.apk "$RUNNER_TEMP/arc-check/Arc-Studio-5.0.apk"

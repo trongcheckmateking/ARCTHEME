@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/g_root"
+ android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+ <TextView android:id="@+id/g_setup" android:layout_width="match_parent" android:layout_height="match_parent" android:textSize="15sp"
+   android:gravity="center" android:background="@drawable/group_pill" android:textColor="#a4f7ea" android:text="Chọn nhóm ứng dụng"/>
+ <LinearLayout android:id="@+id/g_row1" android:layout_weight="1" android:layout_width="match_parent" android:layout_height="0dp" android:orientation="horizontal"/>
+ <LinearLayout android:id="@+id/g_row2" android:layout_weight="1" android:layout_width="match_parent" android:layout_height="0dp" android:orientation="horizontal"/>
+ <LinearLayout android:id="@+id/g_footer" android:visibility="gone" android:layout_width="wrap_content" android:layout_gravity="center"
+  android:background="@drawable/group_pill" android:gravity="center" android:layout_height="32dp" android:orientation="horizontal">
+  <TextView android:id="@+id/g_previous" android:text="‹" android:textSize="21sp" android:contentDescription="Trang trước" android:textColor="#ffffff"
+    android:gravity="center" android:layout_width="48dp" android:layout_height="match_parent"/>
+  <TextView android:id="@+id/g_page" android:textColor="#d6ffff" android:textSize="12sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="match_parent"/>
+  <TextView android:id="@+id/g_next" android:text="›" android:textSize="21sp" android:contentDescription="Trang sau" android:textColor="#ffffff"
+    android:gravity="center" android:layout_width="48dp" android:layout_height="match_parent"/>
+ </LinearLayout>
+</LinearLayout>

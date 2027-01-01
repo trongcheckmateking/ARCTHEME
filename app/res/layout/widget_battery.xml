@@ -1,0 +1,15 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent">
+  <ImageView android:id="@+id/glass" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/glass_square_dark" android:scaleType="fitXY" android:contentDescription="@null"/>
+  <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingTop="10dp" android:paddingBottom="10dp" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="15dp" android:paddingEnd="15dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+    <ImageView android:id="@+id/mew_meter" android:visibility="gone" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="5dp" android:contentDescription="@null" />
+    <TextView android:textSize="10sp" android:textColor="#DFFFFFFF" android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/battery_label" android:maxLines="1" android:fontFamily="sans-serif-medium" android:letterSpacing="0.07"/>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+      <TextView android:textSize="35sp" android:textColor="#FFFFFFFF" android:id="@+id/value" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/battery_placeholder" android:maxLines="1" android:includeFontPadding="false" android:layout_weight="1.0" android:fontFamily="sans-serif-light" android:autoSizeTextType="uniform" android:autoSizeStepGranularity="1sp" android:autoSizeMinTextSize="15sp" android:autoSizeMaxTextSize="35sp"/>
+      <ImageView android:layout_gravity="center_vertical" android:id="@+id/mini_pet" android:visibility="gone" android:layout_width="49dp" android:layout_height="49dp" android:scaleType="fitCenter" android:contentDescription="Vuốt ve"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="8dp" android:max="100" android:progress="0" android:progressDrawable="@drawable/battery_bar" style="?android:attr/progressBarStyleHorizontal"/>
+    <TextView android:textSize="9sp" android:textColor="#DFFFFFFF" android:id="@+id/detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/battery_detail" android:maxLines="1"/>
+  </LinearLayout>
+</FrameLayout>

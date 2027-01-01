@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="clock_name">Arc Studio · Đồng hồ kính</string>
+    <string name="date_name">Arc Studio · Lịch kính</string>
+    <string name="battery_name">Arc Studio · Pin kính</string>
+    <string name="note_name">Arc Studio · Ghi chú kính</string>
+    <string name="clock_label">ĐỒNG HỒ</string>
+    <string name="date_label">LỊCH</string>
+    <string name="battery_label">PIN THIẾT BỊ</string>
+    <string name="note_label">GHI CHÚ</string>
+    <string name="note_placeholder">Chạm để ghi chú</string>
+    <string name="battery_placeholder">—%</string>
+    <string name="battery_detail">Mở phần pin</string>
+    <string name="mail_name">Arc Studio · Mail kính</string>
+<string name="photo_name">Arc Studio · Ảnh kính / Locket</string>
+<string name="audio_name">Arc Studio · Tai nghe kính</string>
+<string name="quick_name">Arc Studio · Mở nhanh kính</string>
+</resources>

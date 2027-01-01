@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="vn.luuly.arcplus" android:versionCode="50" android:versionName="5.0">
+ <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36" />
+ <uses-permission android:name="android.permission.BIND_APPWIDGET"/>
+ <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+ <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <queries><package android:name="vn.luuly.arcplus.personal"/><intent><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent><intent><action android:name="android.intent.action.SENDTO" /><data android:scheme="mailto" /></intent><package android:name="com.locket.Locket" /><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.APP_EMAIL"/></intent></queries>
+ <application android:theme="@style/AppTheme" android:label="Arc Studio" android:icon="@drawable/arc_badge" android:allowBackup="false" android:usesCleartextTraffic="false">
+ <activity android:name="vn.luuly.arcwidgets.MewSettings" android:exported="false" android:launchMode="singleTop"/>
+ <service android:name="vn.luuly.arcwidgets.MewService" android:exported="false" android:foregroundServiceType="specialUse">
+   <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started, draggable visible virtual pet and live battery display, stopped by long press or notification action"/>
+ </service>
+ <receiver android:name="vn.luuly.arcwidgets.MewWidget" android:label="Arc · Mew đi dạo" android:exported="false">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/mew_widget"/>
+ </receiver>
+ <receiver android:name=".PackInstaller" android:exported="false"/>
+ <receiver android:name=".PinReceipt" android:exported="false"/>
+ <receiver android:name=".LiveGroup" android:label="Arc Studio · Nhóm Live Icon" android:exported="false">
+  <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+  <meta-data android:name="android.appwidget.provider" android:resource="@xml/live_group"/>
+ </receiver>
+ <receiver android:name=".LiveTile" android:label="Arc Studio · Live Icon" android:exported="false">
+  <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+  <meta-data android:name="android.appwidget.provider" android:resource="@xml/live_tile"/>
+ </receiver>
+ <activity android:name=".MainActivity" android:configChanges="orientation|screenSize|keyboardHidden" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter><intent-filter>
+   <action android:name="org.adw.launcher.THEMES" /><action android:name="com.anddoes.launcher.THEME" /><action android:name="com.gau.go.launcherex.theme" /><action android:name="com.fede.launcher.THEME_ICONPACK" /><action android:name="com.novalauncher.THEME" /><action android:name="com.teslacoilsw.launcher.THEME" /><action android:name="com.actionlauncher.THEME" /><action android:name="com.dlto.atom.launcher.THEME" /><action android:name="com.tsf.shell.themes" /><category android:name="android.intent.category.DEFAULT" />
+  </intent-filter>
+  <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="com.anddoes.launcher.THEME" /><category android:name="org.adw.launcher.THEMES" /><category android:name="com.novalauncher.THEME" /></intent-filter>
+ </activity>
+
+    <receiver android:name="vn.luuly.arcwidgets.ClockWidget" android:label="@string/clock_name" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/clock_widget" />
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.DateWidget" android:label="@string/date_name" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/date_widget" />
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.BatteryWidget" android:label="@string/battery_name" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/battery_widget" />
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.NoteWidget" android:label="@string/note_name" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/note_widget" />
+    </receiver>
+    <activity android:name="vn.luuly.arcwidgets.WidgetActionActivity" android:exported="false" android:noHistory="true" android:excludeFromRecents="true" />
+    <receiver android:name="vn.luuly.arcwidgets.MailWidget" android:label="@string/mail_name" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/mail_widget" />
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.PhotoWidget" android:label="@string/photo_name" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/photo_widget" />
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.AudioWidget" android:label="@string/audio_name" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/audio_widget" />
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.QuickWidget" android:label="@string/quick_name" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/quick_widget" />
+    </receiver>
+    <service android:name="vn.luuly.arcwidgets.MailListener" android:label="Arc Studio · Thông báo Mail" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" android:exported="false"><intent-filter><action android:name="android.service.notification.NotificationListenerService"/></intent-filter></service>
+    <receiver android:name="vn.luuly.arcwidgets.DayWidget" android:label="Arc Studio · Hôm nay" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/day_widget" /></receiver>
+    <activity android:name="vn.luuly.arcwidgets.MailBoxActivity" android:exported="false"/>
+    <receiver android:name="vn.luuly.arcwidgets.InboxWidget" android:label="Arc Studio · Hộp thư" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/inbox_widget"/></receiver>
+    <receiver android:name="vn.luuly.arcwidgets.MonthWidget" android:label="Arc Studio · Lịch tháng" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/month_widget"/></receiver>
+    <receiver android:name="vn.luuly.arcwidgets.TasksWidget" android:label="Arc Studio · Việc cần làm" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/tasks_widget"/>
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.PetWidget" android:label="Arc Studio · Thú cưng" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/pet_widget"/>
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.CountdownWidget" android:label="Arc Studio · Đếm ngược" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.DATE_CHANGED"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/countdown_widget"/>
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.WorldWidget" android:label="Arc Studio · Giờ thế giới" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/world_widget"/>
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.StorageWidget" android:label="Arc Studio · Bộ nhớ máy" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/storage_widget"/>
+    </receiver>
+    <receiver android:name="vn.luuly.arcwidgets.SwitchesWidget" android:label="Arc Studio · Cài đặt nhanh" android:exported="false">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/switches_widget"/>
+    </receiver>
+  </application>
+</manifest>

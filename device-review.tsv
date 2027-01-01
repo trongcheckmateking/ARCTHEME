@@ -1,0 +1,128 @@
+Tên	Mẫu	Mã gói tham chiếu
+Zalo	luuly_zalo	com.zing.zalo
+YouTube	luuly_youtube	com.google.android.youtube
+Gmail	luuly_gmail	com.google.android.gm
+Facebook	luuly_facebook	com.facebook.katana
+MoMo	luuly_momo	com.mservice.momotransfer
+Instagram	luuly_instagram	com.instagram.android
+ChatGPT	luuly_chatgpt	com.openai.chatgpt
+Điện thoại	luuly_phone	com.google.android.dialer
+Danh bạ	luuly_contacts	com.google.android.contacts
+ACB ONE	luuly_acb	mobile.acb.com.vn
+Acrobat	luuly_acrobat	com.adobe.reader
+adidas	luuly_adidas	com.adidas.app
+AEON Vietnam	luuly_aeon	com.tinhvan.aeon.customer
+Agoda	luuly_agoda	com.agoda.mobile.consumer
+Agribank Plus	luuly_agri	com.vnpay.Agribank3g
+Ahamove	luuly_aha	com.ahamove.user
+AI 工作室	luuly_aiart	com.oplus.ai.magicstudio
+Airbnb	luuly_airbnb	com.airbnb.android
+AliExpress	luuly_aliexpress	com.alibaba.aliexpresshd
+Alipay	luuly_alipay	com.eg.android.AlipayGphone
+Amap	luuly_amap	com.autonavi.minimap
+Amazon	luuly_amazon	com.amazon.mShop.android.shopping
+MISA AMIS	luuly_amis	vn.com.misa.amis
+An Khang	luuly_ankhang	com.ankhang
+AnkiDroid	luuly_anki	com.ichi2.anki
+Apple Music	luuly_applemusic	com.apple.android.music
+IVIE	luuly_arc_00c1f6ea2	com.isofh.isofhcare
+Guardian VN	luuly_arc_014f9f69c	vn.com.guardian
+Gunny Mobi	luuly_arc_016737247	com.angame.gunnymobi.vn
+Lịch Vạn Niên	luuly_arc_0246ad494	com.somestudio.lichvietnam
+Google Gallery	luuly_arc_024f01c27	com.google.android.apps.photosgo
+Vietbank Digital Plus	luuly_arc_02f6e6cf6	com.vn.vietbankomni
+CT-ART 4.0	luuly_arc_036e85b62	com.chessking.android.learn.ctart4
+Baidu Maps	luuly_arc_052083313	com.baidu.BaiduMap
+Viettel Home	luuly_arc_05d774597	com.viettel.vhome2
+Mirae Asset MAPS	luuly_arc_06a86cfd5	com.masvn.mts.pro
+Vé tàu DSVN	luuly_arc_098d16c45	com.tls.dsvn.muave2
+Bamboo Airways	luuly_arc_0a9cd8ef4	com.bambooairways.app
+Harman Kardon One	luuly_arc_0aad0f42f	com.harmankardon.oneapp
+Trợ năng	luuly_arc_0b21f1fe5	com.coloros.accessibilityassistant
+DrCare247	luuly_arc_0c1dc8089	com.vnptit.vnpt.drcare247
+TopCV Tuyển dụng	luuly_arc_0cc7f198a	com.topcvemployer
+MIXUE	luuly_arc_0d5e1ea28	com.mxbc.mxsaos
+X-plore	luuly_arc_0d68ca457	com.lonelycatgames.Xplore
+ZingPlay	luuly_arc_0efb0820a	com.gsn.zps.full
+Chess Tactics	luuly_arc_0f7df82a9	com.chessking.android.learn.ctforbeginners
+HTVm	luuly_arc_0f81b4563	vn.com.htv.phone
+CK Club	luuly_arc_1154492dd	com.app.ckvietnam
+EVNCPC CSKH	luuly_arc_115a3ed1e	com.evn.evncpcmobile
+Doctor Anywhere	luuly_arc_11b4c241a	com.doctoranywhere
+Riot Mobile	luuly_arc_11f301652	com.riotgames.mobile.leagueconnect
+Plants vs Zombies 2	luuly_arc_12c036579	com.ea.game.pvz2_row
+Nhà thuốc Trung Sơn	luuly_arc_15b509171	vn.trungsoncare.trung_son_care
+GO!	luuly_arc_166f5fbe7	com.bigc.appbigc
+Đo nhịp tim	luuly_arc_16725cd18	com.oplus.heartrate.detect
+FamilyMart	luuly_arc_1790fb462	jp.co.toshiba.famipoint.membership.mobile.android
+O+ Connect	luuly_arc_17f1d47fa	com.oplus.linker
+HelloTalk	luuly_arc_1863e4daf	com.hellotalk
+Lalamove Driver	luuly_arc_19208a92a	com.lalamove.global.driver.sea
+Nhi đồng 2	luuly_arc_1a7acbdb3	vn.com.medpro.bvnhidong2
+Xianyu · 闲鱼	luuly_arc_1bce82308	com.taobao.idlefish
+EVNNPC CSKH	luuly_arc_1c0a40bbc	com.npcapp
+ChessKid	luuly_arc_1f1aeab81	com.chesskid
+VPS SmartPro	luuly_arc_207c1a46c	vpbs.derivative
+Widgetable	luuly_arc_209f9cca8	com.widgetable.theme.android
+GoPro Quik	luuly_arc_20abbf8d4	com.gopro.smarty
+myDTU	luuly_arc_219da97e8	cse.duytan.edu.vn.my_dtu_mobile
+Xanh Driver	luuly_arc_221aa4325	com.xanh.driver
+Yuanbao · 元宝	luuly_arc_229f3336b	com.tencent.hunyuan.app.chat
+SAWACO CSKH	luuly_arc_251f255be	vn.com.sawaco.cskh
+Clash Royale	luuly_arc_25613a9ef	com.supercell.clashroyale
+Liobank	luuly_arc_258516526	com.ocb.liobank
+HSC ONE	luuly_arc_25bd523f6	vn.com.hsc.lotus.trading
+Memrise	luuly_arc_2603427a5	com.memrise.android.memrisecompanion
+LumaFusion	luuly_arc_26e630701	com.luma_touch.lumafusion
+Play Together	luuly_arc_27370989d	com.vng.playtogether
+TikTok Studio	luuly_arc_2828b1ff7	com.ss.android.tt.creator
+VTelehealth	luuly_arc_2974c03f7	com.app.vntelehealth
+Microsoft SwiftKey	luuly_arc_2a30913f4	com.touchtype.swiftkey
+JBL PartyBox	luuly_arc_2ae0128d4	com.jbl.partybox
+Fahasa	luuly_arc_2b32dd7e0	com.fahasa.android.fahasa
+Zepp Life	luuly_arc_2b3cd4365	com.xiaomi.hm.health
+Chessbook	luuly_arc_2b6201c07	com.chessbook.android
+Musicolet	luuly_arc_2cdba2b86	in.krosbits.musicolet
+Moon.vn	luuly_arc_2f48fcc1e	com.moon.app.prod
+NCB iziMobile	luuly_arc_2f7d94eda	com.ncb.bank
+Send Anywhere	luuly_arc_30d2912e6	com.estmob.android.sendanywhere
+realme Security	luuly_arc_30f03eebd	com.realme.securitycheck
+Dân trí	luuly_arc_31baafd5f	vn.com.dantrinews.android
+TDTU Alumni	luuly_arc_31d14fd68	vn.id.tpm.appcuusinhvien
+Dianping	luuly_arc_31f9d7214	com.dianping.v1
+Sony Music Center	luuly_arc_320dfe991	com.sony.songpal
+Google Go	luuly_arc_33b609848	com.google.android.apps.searchlite
+Waka	luuly_arc_341a0d103	anim.dqh.tvw
+bePartner	luuly_arc_34ac84b91	xyz.be.driver
+iShinhan	luuly_arc_34c805b06	vn.com.shinhanfinance.ishinhan
+Genspark	luuly_arc_356e4ab6e	ai.mainfunc.genspark
+Hue-S	luuly_arc_35aff44ce	vn.stttt.hues
+Examy TOEIC	luuly_arc_37618be61	com.ezt.englishlearn.toeicapp
+Hay Day	luuly_arc_379340061	com.supercell.hayday
+Ảnh chụp màn hình	luuly_arc_379789d97	com.oplus.screenshot
+Lemon8	luuly_arc_37b2f3d22	com.bd.nproject
+Voiz FM	luuly_arc_37dd07f68	com.wewe.musicsounds
+iKIS	luuly_arc_381a9aaf0	com.koreainvestment.vietnam
+Shopee Partner	luuly_arc_38dce5f0b	com.shopeepay.merchant.vn
+Trợ giúp khẩn cấp	luuly_arc_3a4ae26de	com.oppo.sos
+Gunny Origin	luuly_arc_3ba14a69b	vng.game.gunny.mobi.classic.original
+Chrome Remote Desktop	luuly_arc_3e0f3e241	com.google.chromeremotedesktop
+vLance	luuly_arc_3fa80e5cb	com.vLance.flutterapp
+CellphoneS	luuly_arc_4039026a0	vn.com.cellphones.android.smember
+Tài xế Aha	luuly_arc_40effa1b7	com.ahamove.supplier
+Stumble Guys	luuly_arc_4265d998f	com.kitkagames.fallbuddies
+Chìa khóa ô tô	luuly_arc_42edd3800	com.oplus.cardigitalkey
+VNPT SmartCA	luuly_arc_42f4528e3	com.vnptit.vnpt_kyso_v2
+Santa TOEIC	luuly_arc_430a1d030	co.riiid.vida
+Quản lý mật khẩu	luuly_arc_435369282	com.coloros.codebook
+HOCMAI	luuly_arc_43712e2b7	com.hocmai
+Garmin Connect	luuly_arc_43b284007	com.garmin.android.apps.connectmobile
+CareerViet	luuly_arc_43bf45dfc	vn.careerbuilder.android.app
+Hill Climb Racing	luuly_arc_4416cff0e	com.fingersoft.hillclimb
+UEH Students	luuly_arc_443a7c678	vn.edu.ueh.students
+Speak	luuly_arc_449294264	com.selabs.speak
+Migii HSK	luuly_arc_475d27eac	com.eup.migiihsk
+GrabMerchant	luuly_arc_475f2cd88	com.grab.merchant
+UEH Alumni	luuly_arc_47aaa61d5	vn.ueh.alumni.alumni_mobile
+Manus AI	luuly_arc_47fb70490	tech.butterfly.app
+Stockfish	luuly_arc_488797a68	com.stockfish141

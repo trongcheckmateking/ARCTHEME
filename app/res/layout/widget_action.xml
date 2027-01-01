@@ -1,0 +1,22 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/glass" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/glass_wide_dark" android:scaleType="fitXY" android:contentDescription="@null"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="16dp" android:paddingVertical="8dp">
+        <ImageView android:id="@+id/symbol" android:layout_width="44dp" android:layout_height="44dp"
+            android:src="@drawable/widget_mail_icon" android:scaleType="fitCenter" android:contentDescription="@null"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="10dp">
+            <TextView android:id="@+id/label" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="TIỆN ÍCH" android:textSize="10sp" android:maxLines="1" android:textColor="#DFFFFFFF" android:letterSpacing=".06"/>
+            <TextView android:id="@+id/value" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Mở nhanh" android:textSize="17sp" android:maxLines="1" android:ellipsize="end" android:textColor="#FFFFFFFF" android:fontFamily="sans-serif-medium"/>
+            <TextView android:id="@+id/detail" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Chạm để mở" android:textSize="12sp" android:maxLines="1" android:ellipsize="end" android:textColor="#DFFFFFFF"/>
+            <TextView android:id="@+id/action_button" android:layout_width="wrap_content" android:layout_height="31dp"
+                android:layout_marginTop="2dp" android:paddingStart="9dp" android:paddingEnd="9dp" android:gravity="center"
+                android:background="@drawable/widget_action_button" android:text="Mở" android:textSize="12sp" android:textColor="#FFFFFFFF"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
