@@ -1,0 +1,40 @@
+name: Add the refreshed web preview to Arc Studio 5.1
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/web-5.1-r2.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'trongcheckmateking/ARCTHEME' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check and package the updated web files
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash web/prepare.sh
+          cd web/dist
+          zip -X -r -q "$RUNNER_TEMP/Arc-Studio-5.1-Web-r2.zip" .
+          cd "$RUNNER_TEMP"
+          unzip -tq Arc-Studio-5.1-Web-r2.zip
+          sha256sum Arc-Studio-5.1-Web-r2.zip > Arc-Studio-5.1-Web-r2.zip.sha256
+      - name: Add web revision 2 and verify the download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          zipfile=Arc-Studio-5.1-Web-r2.zip
+          gh release upload v5.1 "$RUNNER_TEMP/$zipfile" "$RUNNER_TEMP/$zipfile.sha256"
+          gh release download v5.1 -D "$RUNNER_TEMP/check" -p "$zipfile" -p "$zipfile.sha256"
+          cd "$RUNNER_TEMP/check"
+          sha256sum -c "$zipfile.sha256"
+          cmp "$zipfile" "$RUNNER_TEMP/$zipfile"

@@ -195,3 +195,8 @@ for(let k=0;k<12;k++)for(const step of [0,1,15,78,99,100])for(const charge of [t
  assert(paints>n);
 }
 console.log('Comparison, new routes and 144 canvas combinations passed');
+assert.equal(testSamples("fresh51.length"),12);
+assert.deepEqual(testSamples("fresh51.slice(0,6).map(group51)"),['Sắc Việt','Bông mềm','Kính màu','Sắc Việt','Bông mềm','Kính màu']);
+assert.equal(testSamples("new Set(fresh51).size"),12);
+assert(testSamples("widgetData()[0][2]").includes("12 chủ đề mới"));
+assert(!fs.readFileSync('dist/pet.js','utf8').includes('Xem 24 bộ'));

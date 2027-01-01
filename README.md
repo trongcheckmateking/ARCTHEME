@@ -10,7 +10,7 @@ Chọn **Khám phá → Mới** để xem 12 chủ đề. Mở **Tùy chỉnh �
 
 <img src="docs/media/Arc-5.1.png" width="660" alt="Ảnh từ bộ vẽ Android gồm 12 chủ đề Sắc Việt, Bông mềm và Kính màu">
 
-[Tải bản web chạy riêng](https://github.com/trongcheckmateking/ARCTHEME/releases/download/v5.1/Arc-Studio-5.1-Web.zip) · [Mã web và hướng dẫn](web/README.md)
+[Tải bản web chạy riêng](https://github.com/trongcheckmateking/ARCTHEME/releases/download/v5.1/Arc-Studio-5.1-Web-r2.zip) · [Mã web và hướng dẫn](web/README.md)
 
 <table>
 <tr>

@@ -100,7 +100,9 @@ function hero(o){
 // Interleave collections without changing saved family or recipe IDs.
 const newGroups=[27,28,29,21,22,23,24,25,26].map(k=>F.map((_,i)=>i).filter(i=>F[i].tags.includes(k)));
 const weave=sets=>Array.from({length:Math.max(...sets.map(g=>g.length))},(_,i)=>sets.map(g=>g[i])).flat().filter(Number.isInteger);
-const firstRow=[...weave(newGroups.slice(0,3)),...weave(newGroups.slice(3))];
+const fresh51=weave(newGroups.slice(0,3)).filter(i=>F[i].tags.includes(0));
+const group51=i=>cats[F[i].tags.find(tag=>tag>=27&&tag<=29)]||F[i].name;
+const firstRow=[...fresh51,...weave(newGroups.slice(3))];
 const travel=F.map((_,i)=>i).filter(i=>F[i].tags.includes(12)).flatMap((id,i)=>[id,id+16]);
 const lastRow=[...Array.from({length:4},(_,i)=>[124+i,128+i,132+i,136+i]),
  ...Array.from({length:8},(_,i)=>[100+i,108+i,116+i])].flat();
@@ -367,7 +369,7 @@ function compareIcons(){
   '<div id="cmpArt" aria-hidden="true"></div>'+
   '<div class="bar51"><button id="cmpOld">Đang dùng</button><button id="cmpNew">Bản chỉnh</button></div>'+
   '<input type="range" id="cmpSlide" min="0" max="100" value="50" aria-label="So sánh hai kiểu icon">'+
-  '<div class="steps51">'+(apps.length>1?'<button class="btn" id="cmpPrev" aria-label="Icon trước">‹</button><button class="btn" id="cmpNext" aria-label="Icon tiếp theo">›</button>':'')+
+  '<div class="steps51">'+(apps.length>1?'<button class="btn" id="cmpPrev" aria-label="Icon trước">Trước</button><button class="btn" id="cmpNext" aria-label="Icon tiếp theo">Tiếp</button>':'')+
   btn('close','Xong','','btn primary')+'</div></div>');
  const frame=$('#cmpArt'),slider=$('#cmpSlide'),tone=$('#cmpLight');
  function cut(value){

@@ -6,7 +6,7 @@ function arcTabs50(){
  return ['Khám phá','Studio','Widget','Mew','Cá nhân'].map((n,i)=>btn(['home:0','goStudio','quickWidgets','goMew','goMe'][i],n,['stack','tune','widget','cat','user'][i],i===current?'on':'')).join('')
 }
 function mewInvite(){
- return '<a class="mew-invite" href="#mew"><img src="img/pet/0-1-1.webp" alt=""><span><b>Mew 2.0</b><small>Đi dạo cùng bạn bè và 12 kiểu pin động</small></span><strong>Thử ngay ↗</strong></a>';
+ return '<a class="mew-invite" href="#mew"><img src="img/pet/0-1-1.webp" alt=""><span><b>Mew 2.0</b><small>Đi dạo cùng bạn bè và 12 kiểu pin động</small></span><strong>Thử ngay</strong></a>';
 }
 function area50(className,title){
  pop.close();f=-1;section=0;edit=null;home=0;header();document.body.classList.remove('inside');
@@ -16,7 +16,7 @@ function area50(className,title){
 function profile50(){
  area50('arcProfile','Cá nhân');
  data.mixes50??=[];
- main.innerHTML='<h1>Cá nhân</h1><div class="me-shelf">'+btn('home:1','Yêu thích','heart','btn')+btn('home:2','Đã lưu','save','btn')+btn('goMew','Mew và pin động','cat','btn')+'<a class="btn" href="https://github.com/trongcheckmateking/ARCTHEME/releases/latest" rel="noreferrer" target="_blank">Bản cập nhật ↗</a></div><h2>Bản phối trên máy</h2><p class="muted">Lưu kiểu icon chung và tùy chọn Mew trên trình duyệt này.</p><section class="me-sets">'+[0,1,2].map(k=>{
+ main.innerHTML='<h1>Cá nhân</h1><div class="me-shelf">'+btn('home:1','Yêu thích','heart','btn')+btn('home:2','Đã lưu','save','btn')+btn('goMew','Mew và pin động','cat','btn')+'<a class="btn" href="https://github.com/trongcheckmateking/ARCTHEME/releases/latest" rel="noreferrer" target="_blank">Bản cập nhật</a></div><h2>Bản phối trên máy</h2><p class="muted">Lưu kiểu icon chung và tùy chọn Mew trên trình duyệt này.</p><section class="me-sets">'+[0,1,2].map(k=>{
   const z=data.mixes50[k],u=z?.common||data.common;
   return '<article><div class="me-cover" style="'+surface(u)+'">'+icon(u,0)+icon(u,5)+'<img alt="" src="img/pet/'+(z?.pet??data.activePet)+'-1-1.webp"></div><h3>Ô '+(k+1)+' · '+(z?esc(F[family(u)].name):'Chưa lưu')+'</h3><button class="btn" data-slot="'+k+'">'+(z?'Ghi đè':'Lưu bản phối')+'</button> '+(z?'<button class="btn primary" data-restore="'+k+'">Khôi phục</button>':'')+'</article>'
  }).join('')+'</section>';

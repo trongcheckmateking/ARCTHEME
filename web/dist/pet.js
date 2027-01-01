@@ -48,7 +48,7 @@ function petPic(id,pose=0,xp=0,moving=false){
  return '<img width="168" height="168" alt="" src="img/'+file+'.webp">';
 }
 function petInvite(){
- return btn('petRoom',petPic(data.activePet,1)+'<span><b>Chăm thú cưng</b><small>Đưa bé lên Pin, Đồng hồ và 4 widget khác</small></span><span class="petArrow">→</span>','','petInvite');
+ return btn('petRoom',petPic(data.activePet,1)+'<span><b>Chăm thú cưng</b><small>Đưa bé lên Pin, Đồng hồ và 4 widget khác</small></span>','','petInvite');
 }
 function petBox(o){
  const id=data.activePet,p=petRead(),pose=petPose(p),lv=1+Math.floor(p.xp/60);
@@ -67,7 +67,7 @@ function petRoom(){
  document.title='Arc Studio · Thú cưng';document.body.classList.remove('inside');
  main.className='wrap petPage';
  const bar=$('header .tools');bar.innerHTML=dl();
- main.innerHTML='<div class="petIntro"><div>'+btn('home:0','Kho chủ đề','back','link')+'<h1>Thú cưng</h1></div>'+btn('quickWidgets','Tất cả widget','widget','btn')+'</div>'+mewInvite()+'<section id="petEditor"></section><section id="petCompanions"></section><section class="petGallery"><div class="row"><h2>Chủ đề mới</h2>'+btn('petNew','Xem 24 bộ →','','link')+'</div><div class="cards">'+firstRow.slice(0,6).map(i=>'<article><button type="button" class="card" data-a="open:'+pack(i).id+'"><span class="poster" style="'+surface(pack(i))+'">'+mainSet.slice(0,3).map(k=>icon(pack(i),k)).join('')+'</span><span class="caption"><b>'+F[i].name+'</b><small>'+cats[21+Math.floor((i-140)/4)]+'</small></span></button></article>').join('')+'</div></section>';
+ main.innerHTML='<div class="petIntro"><div>'+btn('home:0','Kho chủ đề','back','link')+'<h1>Thú cưng</h1></div>'+btn('quickWidgets','Tất cả widget','widget','btn')+'</div>'+mewInvite()+'<section id="petEditor"></section><section id="petCompanions"></section><section class="petGallery"><div class="row"><h2>Chủ đề mới</h2>'+btn('petNew','Xem '+fresh51.length+' bộ','','link')+'</div><div class="cards">'+fresh51.slice(0,6).map(i=>'<article><button type="button" class="card" data-a="open:'+pack(i).id+'"><span class="poster" style="'+surface(pack(i))+'">'+mainSet.slice(0,3).map(k=>icon(pack(i),k)).join('')+'</span><span class="caption"><b>'+F[i].name+'</b><small>'+group51(i)+'</small></span></button></article>').join('')+'</div></section>';
  paintPet();keep();scrollTo(0,0);
 }
 function paintPet(){
@@ -86,7 +86,7 @@ function paintPet(){
  }
  const p=current,o=skinOf(16,data.common);
  const choose=companions.map((name,k)=>'<button type="button" data-a="petPick:'+k+'" aria-pressed="'+(k===data.activePet)+'">'+petPic(k,0,data.pet47[k]?.xp||0)+'<span>'+name+'</span></button>').join('');
- const skins=[...new Set([0,140,144,148,152,156,160,124,128,132,136,139,family(o)])].map(i=>'<button type="button" style="'+surface(pack(i))+'" data-a="petTheme:'+i+'" aria-label="Nền '+esc(F[i].name)+'" aria-pressed="'+(family(o)===i)+'">'+icon(pack(i),mainSet[0])+'</button>').join('');
+ const skins=[...new Set([0,...fresh51,140,144,148,152,156,160,124,128,132,136,139,family(o)])].map(i=>'<button type="button" style="'+surface(pack(i))+'" data-a="petTheme:'+i+'" aria-label="Nền '+esc(F[i].name)+'" aria-pressed="'+(family(o)===i)+'">'+icon(pack(i),mainSet[0])+'</button>').join('');
  const offset=editor.querySelector('.skinRow')?.scrollLeft||0;
  editor.innerHTML='<div class="petDisplay">'+petBox(o)+'<p class="petNote">Chạm để vuốt ve bé. Tiến độ lưu riêng trên trình duyệt.</p></div>'+
   '<div class="petControls"><div class="row"><h2>Chọn bé</h2>'+btn('petEdit','Đổi tên','','mini43')+'</div><div class="animalRow">'+choose+'</div>'+

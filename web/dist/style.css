@@ -376,5 +376,5 @@ dialog.sampler[open]{padding:18px;width:min(94%,480px);display:flex;flex-directi
 #cmpOld,#cmpNew{padding:6px 0;font-weight:700;font-size:14px}
 #cmpNew{color:var(--mint)}
 .steps51 .primary{flex:1}
-.steps51 .btn:not(.primary){min-width:48px;font-size:25px;line-height:1}
+.steps51 .btn:not(.primary){min-width:60px;font-size:.93rem;padding:10px 12px}
 @media(max-width:460px){.stageTop{gap:5px}.stageTop button{font-size:12px;padding-inline:8px}}

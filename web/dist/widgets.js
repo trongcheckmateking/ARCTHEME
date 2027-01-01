@@ -47,7 +47,7 @@ function widgetData(){
  const time='<strong data-clock>'+now()+'</strong><span data-day>'+dateVN()+'</span>';
  const tasks=data.plan.filter(([text])=>text);
  return [
- ['Hộp thư','mail','<b>Arc Studio</b><span>24 chủ đề mới đã sẵn sàng.</span><b>Nhóm thiết kế</b><span>Bảng phối màu tháng này</span>','Thư đã chọn trong thông báo'],
+ ['Hộp thư','mail','<b>Arc Studio</b><span>'+fresh51.length+' chủ đề mới đã sẵn sàng.</span><b>Nhóm thiết kế</b><span>Bảng phối màu tháng này</span>','Thư đã chọn trong thông báo'],
  ['Hôm nay','widget',time+'<span>'+batteryLevel()+'% · 2 thư mới</span>','Đồng hồ, Lịch, Pin hoặc Mail'],
  ['Lịch tháng','days',calendar(),'Lịch'],
  ['Pin','charge',batterySample(),'Cài đặt pin'],
