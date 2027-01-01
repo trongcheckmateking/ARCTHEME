@@ -32,10 +32,10 @@ public class Companion50Spec {
   MewService.active=false;ShadowSettings.setCanDrawOverlays(false);
  }
  @After public void cleanup(){ShadowSettings.setCanDrawOverlays(false);MewService.active=false;}
- @Test public void eightDifferentMetersAndFill(){
+ @Test public void allMetersAndFill(){
   java.util.Set<Integer> ids=new java.util.HashSet<>();
   int[] px=new int[144*144];
-  for(int i=0;i<8;i++){
+  for(int i=0;i<SKINS.length;i++){
    Bitmap b=ArcGauge.picture(i,67,false,0xffaaffee,144);
    b.getPixels(px,0,144,0,0,144,144);assertTrue(ids.add(java.util.Arrays.hashCode(px)));
    assertFalse(b.sameAs(ArcGauge.picture(i,3,false,0xffaaffee,144)));
@@ -44,7 +44,7 @@ public class Companion50Spec {
   }
  }
  @Test public void everyStyleMoves(){
-  for(int i=0;i<8;i++){
+  for(int i=0;i<SKINS.length;i++){
    ArcGauge.Art renderer=new ArcGauge.Art();Bitmap b=Bitmap.createBitmap(128,128,Bitmap.Config.ARGB_8888),d=b.copy(b.getConfig(),true);
    renderer.draw(new Canvas(b),128,128,i,48,true,0xff9affde,.1,80);
    renderer.draw(new Canvas(d),128,128,i,48,true,0xff9affde,1.3,80);

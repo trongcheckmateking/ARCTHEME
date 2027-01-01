@@ -8,7 +8,7 @@ aapt, android = sys.argv[1:]
 java = Path("src/main/java/vn/luuly/arcplus")
 names = re.findall(r'new Set\("([^"]+)"', (java/"Themes.java").read_text())
 names += re.findall(r'\bs\("([^"]+)"', (java/"Atlas.java").read_text())
-assert len(names) == len(set(names)) == 164, names
+assert len(names) == len(set(names)) == 176, names
 src = Path("template/AndroidManifest.xml").read_text()
 dir = Path("build/pack-assets/packs")
 dir.mkdir(exist_ok=True, parents=True)
@@ -25,7 +25,7 @@ for family, label in enumerate(names):
                     "--no-resource-deduping","-o",str(compiled),"build/template-res.zip"],check=True)
     with ZipFile(compiled) as z, ZipFile(dir/(key+".zip"),"w") as out:
         assert {i.filename:i.CRC for i in z.infolist() if i.filename.startswith("res/")} == shared
-        # All 100 aapt2 resource tables have identical payloads except the package
+        # All aapt2 resource tables have identical payloads except the package
         # label. Store that byte range, and check the result against the original.
         table = z.read("resources.arsc")
         assert len(table)==len(base)

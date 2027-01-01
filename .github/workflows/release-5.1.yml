@@ -1,0 +1,67 @@
+name: Publish Arc Studio 5.1 for Android and web
+on:
+  push:
+    branches: [main]
+    paths: ['packaging/5.1/*']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'trongcheckmateking/ARCTHEME' && !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Assemble the signed APK and verify its digest
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e releases/Arc-Studio-5.1.apk
+          cat packaging/5.1/apk-{00,01,02} > releases/Arc-Studio-5.1.apk
+          echo "a0049b9766f58204eb72d9bfd407e2c1c78330ee97f628f8118579c50e58e160  releases/Arc-Studio-5.1.apk" | sha256sum -c -
+          (cd releases && sha256sum -c ../SHA256SUMS)
+          unzip -tq releases/Arc-Studio-5.1.apk
+      - name: Prepare a portable copy of the web preview
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd web
+          (cd assets && sha256sum -c SHA256SUMS)
+          for f in assets/*.zip; do unzip -qo "$f" -d dist; done
+          cd dist
+          test -s index.html
+          test "$(find img/set -name '*.webp' | wc -l)" = 1048
+          test "$(find img -name '*.webp' | wc -l)" = 1593
+          zip -q -X -r "$RUNNER_TEMP/Arc-Studio-5.1-Web.zip" .
+          cd "$RUNNER_TEMP"
+          unzip -tq Arc-Studio-5.1-Web.zip
+          sha256sum Arc-Studio-5.1-Web.zip > Arc-Studio-5.1-Web.zip.sha256
+      - name: Commit only the verified APK and remove transport pieces
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -- packaging/5.1/apk-{00,01,02}
+          git add -- releases/Arc-Studio-5.1.apk
+          git commit -m "Publish verified Arc Studio 5.1 APK"
+          git push origin HEAD:refs/heads/main
+      - name: Publish and verify the downloaded releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          sed '/^## Arc Studio 5.0/,$d' CHANGELOG.md > "$RUNNER_TEMP/arc-notes.md"
+          gh release create v5.1 releases/Arc-Studio-5.1.apk SHA256SUMS \
+            "$RUNNER_TEMP/Arc-Studio-5.1-Web.zip" "$RUNNER_TEMP/Arc-Studio-5.1-Web.zip.sha256" \
+            --target "$(git rev-parse HEAD)" --title 'Arc Studio 5.1 · Sắc Việt, so sánh icon và pin Mew' \
+            --notes-file "$RUNNER_TEMP/arc-notes.md"
+          gh release download v5.1 -D "$RUNNER_TEMP/arc-check"
+          cd "$RUNNER_TEMP/arc-check"
+          sha256sum -c SHA256SUMS
+          sha256sum -c Arc-Studio-5.1-Web.zip.sha256
+          cmp "$GITHUB_WORKSPACE/releases/Arc-Studio-5.1.apk" Arc-Studio-5.1.apk
+          cmp "$RUNNER_TEMP/Arc-Studio-5.1-Web.zip" Arc-Studio-5.1-Web.zip

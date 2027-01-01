@@ -14,6 +14,7 @@ final class Gallery {
  static final int[] ORDER=order();
  private static int[] order(){
   int[] out=new int[Themes.all.length];int at=0;out[at++]=Themes.GLASS;
+  for(int i=0;i<4;i++)for(int j=0;j<3;j++)out[at++]=Atlas.NONLA+j*4+i;
   for(int i=0;i<4;i++)for(int j=0;j<6;j++)out[at++]=Atlas.ASTRONAUT+j*4+i;
   for(int i=0;i<4;i++){
    out[at++]=Atlas.BITCASTLE+i;out[at++]=Atlas.JELLYFISH+i;

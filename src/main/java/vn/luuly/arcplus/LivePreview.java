@@ -17,6 +17,7 @@ final class LivePreview {
  private int offset,material=-1;
  private LinearLayout stage;
  private TextView compare;
+ private CompareSheet sheet;
  private boolean before,queued,running;
  private volatile int page;
  private final Runnable schedule=this::render;
@@ -25,7 +26,7 @@ final class LivePreview {
  }
  LivePreview(MainActivity activity){a=activity;}
  void reset(){offset=0;before=false;}
- void leave(){page++;a.frame.removeCallbacks(schedule);stage=null;examples.clear();queued=false;Arrays.fill(slots,null);}
+ void leave(){if(sheet!=null){sheet.close();sheet=null;}page++;a.frame.removeCallbacks(schedule);stage=null;examples.clear();queued=false;Arrays.fill(slots,null);}
  void close(){leave();draw.shutdownNow();}
  void attach(LinearLayout parent){
   leave();before=false;
@@ -34,14 +35,20 @@ final class LivePreview {
   if(offset>=examples.size())offset=0;
   stage=a.stack();a.pad(stage,12,a.height()<590?8:13);parent.addView(stage);material=-1;
   LinearLayout cap=a.row();stage.addView(cap);
-  compare=a.pill("Giữ xem trước",0,()->{});compare.setTextSize(12);a.pad(compare,10,5);compare.setMinHeight(a.dp(34));
-  compare.setContentDescription("Giữ để xem kiểu trước khi sửa");
-  compare.setOnTouchListener((v,e)->{
-   int action=e.getActionMasked();if(action==MotionEvent.ACTION_DOWN)setBefore(true);
-   if(action==MotionEvent.ACTION_UP||action==MotionEvent.ACTION_CANCEL)setBefore(false);
-   return true;
+  compare=a.pill("So sánh",0,()->{
+   if(a.draft==null||a.pub==null||draw.isShutdown())return;
+   if(sheet!=null)sheet.close();
+   sheet=new CompareSheet(a,draw,examples,offset);sheet.show();
   });
-  compare.setOnClickListener(v->setBefore(!before));cap.addView(compare);
+  compare.setTextSize(12);a.pad(compare,10,5);compare.setMinHeight(a.dp(36));
+  compare.setContentDescription("So sánh trước và sau");
+  compare.setOnLongClickListener(v->{setBefore(true);return true;});
+  compare.setOnTouchListener((v,e)->{
+   int action=e.getActionMasked();
+   if(before&&(action==MotionEvent.ACTION_UP||action==MotionEvent.ACTION_CANCEL))setBefore(false);
+   return false;
+  });
+  cap.addView(compare);
   a.add(cap,new Space(a),0,1,1);
   if(examples.size()>4){
    TextView next=a.pill("Tiếp  ›",0,()->{offset+=4;if(offset>=examples.size())offset=0;attachAgain(parent);});
@@ -65,7 +72,7 @@ final class LivePreview {
   Gleam.add(stage,a.dp(26),false);request();
  }
  private void attachAgain(LinearLayout p){p.removeAllViews();attach(p);}
- private void setBefore(boolean on){before=on;compare.setText(on?"Trước khi sửa":"Giữ xem trước");request();}
+ private void setBefore(boolean on){before=on;compare.setText(on?"Trước khi sửa":"So sánh");request();}
  void request(){
   if(stage==null)return;
   GlassStyle style=before?a.style:a.draft;

@@ -54,7 +54,7 @@ public class CollectionSpec {
   assertEquals(sections.length,tabs.size());
   for(int f=0;f<Themes.all.length;f++){
    if(in(f,CN))china++;if(in(f,WORLD))world++;if(in(f,0))fresh++;
-   assertEquals(in(f,0),in(f,COSMOS)||in(f,MUSIC)||in(f,CAMP)||in(f,GARDEN)||in(f,JAPAN)||in(f,FEST));
+   assertEquals(in(f,0),in(f,VIET51)||in(f,SOFT51)||in(f,GLASS51));
    if(f<CLOISON)continue;
    assertFalse(in(f,CN)&&in(f,WORLD));
    assertEquals(6,Themes.size(f));assertNotNull(texture(f));
@@ -70,8 +70,8 @@ public class CollectionSpec {
    assertEquals(0,Color.alpha(a.getPixel(239,239)));
    assertEquals(Themes.all[f].name,new WidgetTheme(preset.encode()).name());
   }
-  assertEquals(16,china);assertEquals(16,world);assertEquals(24,fresh);
-  for(int cat:new int[]{PETS,BAKERY,FANTASY,PIXELART,OCEAN,ROBOT,SEASONS,COSMOS,MUSIC,CAMP,GARDEN,JAPAN,FEST}){
+  assertEquals(16,china);assertEquals(16,world);assertEquals(12,fresh);
+  for(int cat:new int[]{PETS,BAKERY,FANTASY,PIXELART,OCEAN,ROBOT,SEASONS,COSMOS,MUSIC,CAMP,GARDEN,JAPAN,FEST,VIET51,SOFT51,GLASS51}){
    int total=0;for(int f=0;f<Themes.all.length;f++)if(in(f,cat))total++;
    assertEquals(cat>=PIXELART?4:8,total);
   }

@@ -36,7 +36,7 @@ public class WebSpec {
   for(int i=0;i<Themes.TOTAL;i++){
    GlassStyle s=GlassStyle.preset(i);int f=Themes.family(i);
    rs.put(new JSONObject().put("name",s.title()).put("family",f).put("top",col(s.top())).put("bottom",col(s.bottom())).put("ink",s.tint==null?"":col(s.tint)).put("bright",s.pale()).put("size",s.size).put("lift",f>=Atlas.CLOISON?Atelier.lift(f):0));
-   if(f<Atlas.ASTRONAUT&&!"all".equals(System.getenv("ARC_WEB")))continue;
+   if(f<Atlas.NONLA&&!"all".equals(System.getenv("ARC_WEB")))continue;
    if(i==Themes.first(f))for(int mode=0;mode<2;mode++){
     Bitmap bg=Bitmap.createBitmap(680,322,Bitmap.Config.ARGB_8888);Drawable d=Cover.of(s,0,mode>0);d.setBounds(0,0,680,322);d.draw(new Canvas(bg));save(bg,"back/f"+f+(mode==0?"":"b"));
    }

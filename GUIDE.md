@@ -1,12 +1,23 @@
 # ARCTHEME
 
-## Arc Studio 5.0
+## Arc Studio 5.1
 
-Bộ tùy chỉnh biểu tượng, widget và thú cưng cho Android. Có 164 chủ đề, 976 kiểu icon và 8 hiệu ứng pin.
+Bộ tùy chỉnh biểu tượng, widget và thú cưng cho Android. Có 176 chủ đề, 1.048 kiểu icon và 12 hiệu ứng pin.
 
-Mở **Arc-Studio-5.0.apk** và chọn **Cập nhật** trên máy đã có bản 4.9 cùng chữ ký. Giữ dữ liệu Arc để bảo toàn các nhóm, mẫu riêng và khóa ký gói Cá nhân. Arc dùng Android 10 trở lên, giữ launcher gốc và hình nền hiện có. Trên điện thoại chỉ cần cài APK.
+Mở **Arc-Studio-5.1.apk** và chọn **Cập nhật** trên máy đã có bản 5.0 cùng chữ ký. Giữ dữ liệu Arc để bảo toàn các nhóm, mẫu riêng và khóa ký gói Cá nhân. Arc dùng Android 10 trở lên, giữ launcher gốc và hình nền hiện có. Trên điện thoại chỉ cần cài APK.
 
-[Tải APK 5.0 đã ký](https://github.com/trongcheckmateking/ARCTHEME/releases/download/v5.0/Arc-Studio-5.0.apk) · [Mã SHA-256](SHA256SUMS) · [Kiểm thử](docs/QA-5.0.md)
+[Tải APK 5.1 đã ký](https://github.com/trongcheckmateking/ARCTHEME/releases/download/v5.1/Arc-Studio-5.1.apk) · [Mã SHA-256](SHA256SUMS) · [Kiểm thử](docs/QA-5.1.md)
+
+## So sánh trước khi lưu
+
+1. Chọn chủ đề trong **Khám phá**. Vào **Tùy chỉnh** cho một kiểu hoặc chọn nhiều app trong **Chỉnh nhóm**.
+2. Chạm **So sánh** để mở bản lớn. Nửa trái là kiểu đã lưu trong Arc. Nửa phải là bản đang chỉnh. Kéo ngón tay trên hình hoặc dùng thanh trượt. Chạm **Đang dùng** hoặc **Bản chỉnh** để xem trọn một phía.
+3. Chuyển **Nền sáng** hoặc **Nền tối** để kiểm tra độ rõ. Mũi tên chuyển ứng dụng mà vẫn giữ vị trí vạch. Khi chỉnh nhóm, mặc định mỗi app giữ riêng logo, cỡ và vị trí.
+4. Chọn **Đóng** để trở về. Có thể nhấn giữ nút **So sánh** trong trình chỉnh sửa để nhìn nhanh kiểu cũ và thả ra để tiếp tục.
+
+Khung so sánh dùng các kiểu lưu trong Arc. Khi chưa chọn ứng dụng, Arc dùng logo mẫu. Khung này không đọc màn hình launcher và không ghi ảnh vào album.
+
+Tại **Cá nhân → Bản cập nhật**, Arc chuyển đến trang GitHub Releases bằng trình duyệt. Bạn tự chọn thời điểm tải và xác nhận cập nhật. Xem [cách chạy bản web](web/README.md) để thử bằng trình duyệt.
 
 ## Mew trên màn hình
 
@@ -29,7 +40,7 @@ Với ba chế độ nổi, nhấn **Mở quyền hiển thị nổi**. Cho phé
 ## Dùng thử Mew 2.0
 
 1. Nhấn **Thử pin động**, đổi giữa **Pin máy**, **Pin yếu** và **Đang sạc**, hoặc kéo **Thử mức pin**. Giá trị thử chỉ dùng trong màn hình chỉnh sửa.
-2. Chọn mẫu Kính lỏng, Đuôi mèo, Hồ cá, Pixel, Pha lê, Nhịp tim, Ngân hà hoặc Ôm pin. Kéo sắc màu, cường độ và thay đổi hiển thị phần trăm hoặc hình thú cưng. Bật **Đồng bộ với widget Pin** để lấy ảnh mẫu theo mức pin mỗi lần widget cập nhật. Thẻ nổi và phần xem trước có chuyển động.
+2. Chọn mẫu Kính lỏng, Đuôi mèo, Hồ cá, Pixel, Pha lê, Nhịp tim, Ngân hà, Ôm pin, Dấu chân, Trà sữa, Hoa sen hoặc Mặt trăng. Kéo sắc màu, cường độ và thay đổi hiển thị phần trăm hoặc hình thú cưng. Bật **Đồng bộ với widget Pin** để lấy ảnh mẫu theo mức pin mỗi lần widget cập nhật. Thẻ nổi và phần xem trước có chuyển động.
 3. Chọn **Đi dạo** để mở **Đội bạn đi dạo**. Chọn thêm bạn, kiểu đi, tính cách, trang phục và giờ ngủ. Thử kéo thả, chạm nhanh bốn lần khi cho phép dỗi, rồi vuốt qua lại để dỗ. Nhấn giữ bé để tắt lớp nổi.
 4. Nhấn **Bật Mew** lần đầu hoặc **Lưu thay đổi** nếu Mew đang bật. Để lưu cả cách phối icon và Mew, vào **Cá nhân**, chọn một trong ba ô. Sau khi khôi phục, kiểm tra thiết lập và bật lại Mew theo ý bạn.
 
@@ -59,13 +70,21 @@ Chỉ số được tính theo từng nửa giờ khi cập nhật. Trong lúc n
 
 ## Chọn chủ đề
 
-**Mới** gồm 24 bộ chia đều cho **Vũ trụ**, **Âm nhạc**, **Cắm trại**, **Vườn nhỏ**, **Nhật Bản** và **Lễ hội**. Mỗi bộ có sáu kiểu. Thử kéo thanh hiệu ứng để đổi chiều dài ngọn lửa dưới Tên lửa, số phím đàn hoặc mật độ đom đóm trong lều trại.
+**Mới** có 12 bộ. Mỗi bộ có sáu kiểu.
+
+| Bộ lọc | Chủ đề |
+| --- | --- |
+| Sắc Việt | Nón lá, Phố Hội, Mùa lúa, Cà phê phin |
+| Bông mềm | Đệm chân mèo, Cừu mây, Gấu len, Bướm nỉ |
+| Kính màu | Kính quỹ đạo, Ngọc nước, Mưa trên kính, Lụa ánh sáng |
+
+Các bộ trước vẫn có trong **Vũ trụ**, **Âm nhạc**, **Cắm trại**, **Vườn nhỏ**, **Nhật Bản** và **Lễ hội**. Mỗi bộ có sáu kiểu. Thử kéo thanh hiệu ứng để đổi chiều dài ngọn lửa dưới Tên lửa, số phím đàn hoặc mật độ đom đóm trong lều trại.
 
 ## Thử ba logo
 
 1. Trên trang chủ, nhấn **Thử logo**. Chạm vào một ô để chọn vị trí, rồi tìm ứng dụng bằng tên có dấu hoặc không dấu. Khi chọn xong, ô kế tiếp sẽ sáng. Chọn logo đã có trong một ô khác để hoán đổi hai ô.
 2. Bấm **Xong** để giữ lựa chọn trên máy này, **Hủy** để bỏ thay đổi, hoặc **Mặc định → Xong** để quay lại Zalo, ChatGPT và YouTube. Sau khi lưu lựa chọn riêng, nút trên trang chủ hiện **Đổi logo thử**.
-3. Chọn **Mới** để so sánh 24 bộ mới ngay trên ba logo ấy. **Thú cưng**, **Tiệm bánh** và **Huyền ảo** có tám bộ mỗi nhóm. Mỗi bộ có sáu kiểu sẵn. Khi mở một bộ, ba logo đã chọn xuất hiện đầu tiên. Những logo này chỉ dùng để xem thử. Các chỉnh sửa ứng dụng đã lưu, nhóm, lựa chọn widget và gói xuất vẫn giữ nguyên.
+3. Chọn **Mới** để so sánh 12 bộ mới ngay trên ba logo ấy. **Thú cưng**, **Tiệm bánh** và **Huyền ảo** có tám bộ mỗi nhóm. Mỗi bộ có sáu kiểu sẵn. Khi mở một bộ, ba logo đã chọn xuất hiện đầu tiên. Những logo này chỉ dùng để xem thử. Các chỉnh sửa ứng dụng đã lưu, nhóm, lựa chọn widget và gói xuất vẫn giữ nguyên.
 4. Thử vào **Cún Shiba → Tùy chỉnh → Hiệu ứng** và điều chỉnh khăn. Với Trà sữa, đổi số trân châu. Với Rồng ngọc, đổi số lớp vảy. Nhấn **So sánh** để xem bên cạnh kiểu chung, sau đó dùng **Tạo APK riêng** nếu muốn cài.
 5. Cùng một phối màu có thể dùng trên widget qua mục **Widget**. Màu xem trước trên web có thể khác ảnh kết xuất trên Android. Hai nơi lưu lựa chọn độc lập.
 
@@ -87,7 +106,7 @@ Gói Cá nhân ở bản cũ vẫn dùng được qua **Áp dụng → Cá nhân
 
 ## Bắt đầu từ một chủ đề
 
-1. Mở Arc. Trang đầu là danh sách **164 chủ đề, 976 kiểu**. Thẻ lớn ở đầu cho biết kiểu chung đang lưu trong Arc. Khi cài mới, đây là **Lưu Ly**. Các nút chỉnh và thanh điều hướng xuất hiện sau khi mở một chủ đề.
+1. Mở Arc. Trang đầu là danh sách **176 chủ đề, 1.048 kiểu**. Thẻ lớn ở đầu cho biết kiểu chung đang lưu trong Arc. Khi cài mới, đây là **Lưu Ly**. Các nút chỉnh và thanh điều hướng xuất hiện sau khi mở một chủ đề.
 2. Nhấn **Lưu Ly** để xem đủ 12 kiểu kính. Chọn **Tùy chỉnh → Kính** để chỉnh phản chiếu, độ trong, khúc xạ và viền. Đối với chất liệu khác, dùng **Hiệu ứng**. **Pha màu** mở thẳng bảng kéo màu.
 3. Nhấn **So sánh** để xếp cùng bốn icon theo hai hàng trên một nền. Hàng trên theo kiểu chung đang lưu, hàng dưới theo kiểu đang thử. **App trên máy** hiển thị các ứng dụng đã cài, dấu • biểu thị ứng dụng có kiểu riêng được giữ nguyên.
 4. Bấm **Lưu vào chủ đề** trong trình chỉnh để lưu một bản riêng của chủ đề. **Bản đã chỉnh** gọi lại bản này. Tùy chọn **Kiểu → Lưu thành kiểu** lưu thêm các bản có tên. Khi quay lại kho, lựa chọn chỉ xem thử được bỏ qua.
@@ -274,7 +293,7 @@ Mỗi chủ đề có một bản phối cá nhân. Danh sách ứng dụng, nh�
 | Khinh khí cầu | 6 | Số dải vải |
 | Hộp quà | 6 | Bề rộng nơ |
 
-976 kiểu trên dùng chung kho logo. 48 phối màu là lựa chọn bổ sung khi chỉnh một kiểu. Hiệu ứng được vẽ vào icon tĩnh. Gói không can thiệp Trung tâm điều khiển hay giao diện bên trong ứng dụng khác.
+1.048 kiểu dùng chung kho logo. 48 phối màu là lựa chọn bổ sung khi chỉnh một kiểu. Hiệu ứng được vẽ vào icon tĩnh. Gói không can thiệp Trung tâm điều khiển hay giao diện bên trong ứng dụng khác.
 
 ## Giữ icon ngoài thư viện ảnh
 
@@ -437,6 +456,10 @@ Các thiết kế dùng hình học Canvas, lớp màu và họa tiết do Arc t
 - Tham khảo phong cách dễ thương và chuyển sắc trong [cuộc thi quốc tế Xiaomi](https://theme-intl.cdn.zhuti.xiaomi.com/theme-competition/2025/index.html), đường ghép màu trong [Stained Glass](https://play.google.com/store/apps/details?id=com.mortek.icons.stained) và chi tiết cơ khí trong [Steampunk](https://play.google.com/store/apps/details?id=com.steampunkpd.iconpack).
 - Không đóng gói tệp chủ đề, hình nền hoặc tài sản đồ họa của các tác giả tham khảo.
 
+## Kiểm tra bản 5.1
+
+Các mã từ 976 đến 1047 dùng bộ vẽ StudioArt. Các mã 0 đến 975 giữ nguyên thứ tự cũ. Xem [quy trình thử Android và web](docs/QA-5.1.md).
+
 ## Kiểm tra bản 5.0
 
 Xem [kết quả và lệnh chạy lại](docs/QA-5.0.md). Bộ mã nguồn không chứa khóa ký riêng.
@@ -459,7 +482,7 @@ Xem [quy trình dựng và thử Mew](docs/QA-4.9.md). Chạy `bash tests/regres
 - Chạy `bash tests/verify-release.sh /path/to/Arc-Studio-4.7.apk` để đối chiếu chữ ký, tên gói, phiên bản và quyền. Bản tự dựng dùng khóa khác.
 - Chạy `python3 tests/verify-packs.py` với biến môi trường SDK giống lúc dựng. Bài kiểm tra đọc trực tiếp APK chính, ghép bảng tài nguyên theo từng chủ đề rồi dùng aapt đọc lại tên, mã gói và quyền.
 - `bash tests/run.sh vn.luuly.arcplus.SeparateSpec vn.luuly.arcwidgets.ArcAuditSpec` kiểm tra riêng luồng mới và hồi quy widget. Dùng `bash tests/run.sh` để chạy toàn bộ. Ảnh màn hình và APK thử trong checks được tạo bằng dữ liệu mô phỏng và khóa tạm, không phát hành.
-- Các mã `vn.luuly.arcplus.theme01` đến `vn.luuly.arcplus.theme164` đi theo số thứ tự cố định của Themes. Không thay thứ tự định danh khi sắp xếp lại giao diện. `pack_assets.py` dùng aapt2 cho từng gói, chỉ lưu phần khác nhau trong bảng tài nguyên. Khi xuất, Arc kiểm tra CRC trước khi ký bằng khóa trên máy.
+- Các mã `vn.luuly.arcplus.theme01` đến `vn.luuly.arcplus.theme176` đi theo số thứ tự cố định của Themes. Không thay thứ tự định danh khi sắp xếp lại giao diện. `pack_assets.py` dùng aapt2 cho từng gói, chỉ lưu phần khác nhau trong bảng tài nguyên. Khi xuất, Arc kiểm tra CRC trước khi ký bằng khóa trên máy.
 - Thử trên máy thật bằng cách cài hai chủ đề khác nhau, đổi một màu, kiểm tra Art+ và quay lại bộ cũ. Kiểm tra trạng thái sau khi hủy cài hoặc từ chối quyền cài theo nguồn. Đảm bảo thư viện Ảnh không có icon rời.
 
 ## Kiểm tra bản 4.3

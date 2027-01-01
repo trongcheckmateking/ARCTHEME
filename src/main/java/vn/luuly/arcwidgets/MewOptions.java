@@ -19,14 +19,14 @@ final class MewOptions {
  static final int[] TINT={0xff94ffe1,0xffffbe9e,0xffd8b5ff,0xffa1d2ff};
  int mode=HOME,size=64,speed=42,alpha=100,tint=0;
  boolean move=true,charge=true;
- static final String[] SKINS={"Kính lỏng","Đuôi mèo","Hồ cá","Pixel","Pha lê","Nhịp tim","Ngân hà","Ôm pin"};
+ static final String[] SKINS={"Kính lỏng","Đuôi mèo","Hồ cá","Pixel","Pha lê","Nhịp tim","Ngân hà","Ôm pin","Dấu chân","Trà sữa","Hoa sen","Mặt trăng"};
  static final String[] CHARACTERS={"Dịu dàng","Tinh nghịch","Mơ màng"};
  static final String[] OUTFITS={"Theo cấp","Cơ bản","Vòng cổ","Vương miện"};
  static final String[] ROUTES={"Đi ngang","Leo mép","Sát đáy"};
  static final int SKIN=0,LOW=1,WAVE=2,DIGITS=3,PET=4,HUE=5,CHAR=6,GEAR=7,FRIENDS=8,PATH=9,
     FALL=10,NIGHT=11,FROM=12,UNTIL=13,TOUCH=14,PLAYFUL=15,EXTRA=16,WIDGET=17,FX=18,BALL=19,ROAR=20;
  static final int[] DEFAULT={0,15,55,1,1,-1,0,0,0,0,0,0,23,7,1,1,0,0,1,1,1};
- static final int[] MAX={7,50,100,1,1,359,2,3,15,2,1,1,23,23,1,1,3,1,1,1,1};
+ static final int[] MAX={SKINS.length-1,50,100,1,1,359,2,3,15,2,1,1,23,23,1,1,3,1,1,1,1};
  final int[] cfg=DEFAULT.clone();
  int get(int n){return cfg[n];}
  boolean on(int n){return cfg[n]!=0;}

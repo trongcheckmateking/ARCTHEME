@@ -5,18 +5,18 @@ old=""
 if [[ "$#" -gt 0 ]];then old=$(realpath "$1");fi
 cd "$(dirname "$0")"/..
 bt=$(realpath "${SDK:-../tools}")/android-16
-apk=dist/Arc-Studio-5.0.apk
+apk=dist/Arc-Studio-5.1.apk
 verify_signer() {
   "$bt/apksigner" verify --print-certs "$1" | grep 'certificate SHA-256 digest:'
 }
 "$bt/zipalign" -c -p 4 "$apk"
 verify_signer "$apk"
 badging=$("$bt/aapt" dump badging "$apk")
-grep -F "package: name='vn.luuly.arcplus' versionCode='50' versionName='5.0'" <<<"$badging"
+grep -F "package: name='vn.luuly.arcplus' versionCode='51' versionName='5.1'" <<<"$badging"
 "$bt/aapt" dump permissions "$apk"
 if [[ -n "$old" ]]; then
   test "$(verify_signer "$old")" = "$(verify_signer "$apk")"
-  # Same declared permissions as 4.9.
+  # Same declared permissions as 5.0.
   perm() { "$bt/aapt" dump permissions "$1" | sed -n "s/.*name='\([^']*\)'.*/\1/p" | LC_ALL=C sort -u; }
   diff -u <(perm "$old") <(perm "$apk")
 fi

@@ -26,10 +26,12 @@ final class Atlas {
   WYRM=116,WIZARD=117,PRISM=118,PHOENIX=119,WING=120,FROST=121,PORTAL=122,SHROOM=123;
  static final int BITCASTLE=124,BITHEART=125,BITSPACE=126,BITFOREST=127,JELLYFISH=128,DIVER=129,REEF=130,WHALE=131,BOT=132,GEARBOT=133,NEONBOT=134,DRONE=135,SPRING=136,SUMMER=137,AUTUMN=138,WINTER=139;
  static final int ASTRONAUT=140,ROCKET=141,ORBITAL=142,BLACKHOLE=143,HEADSET=144,PIANOKEY=145,EQUALIZER=146,DECK=147,TENT=148,CAMPFIRE=149,COMPASS48=150,MOUNTAIN48=151,SUNFLOWER=152,CACTUS=153,HONEY=154,LILY=155,TORII=156,DARUMA=157,KOINOBORI=158,MATCHA=159,FIREWORK=160,MOONCAKE=161,BALLOON=162,RIBBON=163;
- static final int[] travelTags={524,640,384,130,384,640,384,640,258,532,130,640,132,768,514,192,644,520,72,324,128,128,640,384,514,192,130,260,384,260,130,192,130,130,130,258,260,258,130,260,132,640,132,640,384,132,260,640,132,1152,20,132,130,260,68,384,1152,1152,192,384,260,264,384,384,72,72,72,72,384,384,384,384,72,192,324,320,72,1152,192,72,384,384,1032,384,384,384,384,384,1152,640,640,896,128,640,128,640};
- static final int[] logoSizes={72,66,71,61,69,76,73,59,67,66,61,66,78,75,65,71,70,72,67,81,74,65,74,72,70,59,73,69,72,68,63,56,57,51,56,53,64,53,56,50,51,63,55,70,65,58,60,67,54,54,65,55,51,58,66,51,64,68,66,62,65,64,60,63,61,65,67,62,64,65,63,62,63,63,61,63,66,64,65,62,62,63,61,64,63,63,63,62,61,61,63,63,62,63,64,64};
- static final int[] navigation={0,COSMOS,MUSIC,CAMP,GARDEN,JAPAN,FEST,PIXELART,OCEAN,ROBOT,SEASONS,PETS,BAKERY,FANTASY,CN,WORLD,11,1,2,3,4,5,6,7,8,9,10};
- static final String[] sections={"Mới","Mềm mại","Bóng","Kim loại","Khoáng vật","Thể thao","Công nghệ","Minh họa","Thiên nhiên","Thủ công","Cổ điển","Việt Nam","Trung Hoa","Thế giới","Thú cưng","Tiệm bánh","Huyền ảo","Pixel art","Đại dương","Robot","Bốn mùa","Vũ trụ","Âm nhạc","Cắm trại","Vườn nhỏ","Nhật Bản","Lễ hội"};
+ static final int VIET51=27,SOFT51=28,GLASS51=29;
+ static final int NONLA=164,HOIAN=165,TERRACE=166,PHIN=167,PAW=168,WOOLLY=169,PLUSH=170,MOTH=171,OPTIC=172,PEARL51=173,RAIN51=174,RAY51=175;
+ static final int[] travelTags={524,640,384,130,384,640,384,640,258,532,130,640,132,768,514,192,644,520,72,324,128,128,640,384,514,192,130,260,384,260,130,192,130,130,130,258,260,258,130,260,132,640,132,640,384,132,260,640,132,1152,20,132,130,260,68,384,1152,1152,192,384,260,264,384,384,72,72,72,72,384,384,384,384,72,192,324,320,72,1152,192,72,384,384,1032,384,384,384,384,384,1152,640,640,896,128,640,128,640,2688,2304,2304,2560,130,514,514,642,68,20,260,68};
+ static final int[] logoSizes={72,66,71,61,69,76,73,59,67,66,61,66,78,75,65,71,70,72,67,81,74,65,74,72,70,59,73,69,72,68,63,56,57,51,56,53,64,53,56,50,51,63,55,70,65,58,60,67,54,54,65,55,51,58,66,51,64,68,66,62,65,64,60,63,61,65,67,62,64,65,63,62,63,63,61,63,66,64,65,62,62,63,61,64,63,63,63,62,61,61,63,63,62,63,64,64,63,62,65,64,61,65,67,61,71,71,72,70};
+ static final int[] navigation={0,VIET51,SOFT51,GLASS51,COSMOS,MUSIC,CAMP,GARDEN,JAPAN,FEST,PIXELART,OCEAN,ROBOT,SEASONS,PETS,BAKERY,FANTASY,CN,WORLD,11,1,2,3,4,5,6,7,8,9,10};
+ static final String[] sections={"Mới","Mềm mại","Bóng","Kim loại","Khoáng vật","Thể thao","Công nghệ","Minh họa","Thiên nhiên","Thủ công","Cổ điển","Việt Nam","Trung Hoa","Thế giới","Thú cưng","Tiệm bánh","Huyền ảo","Pixel art","Đại dương","Robot","Bốn mùa","Vũ trụ","Âm nhạc","Cắm trại","Vườn nhỏ","Nhật Bản","Lễ hội","Sắc Việt","Bông mềm","Kính màu"};
  static final String[] keywords={
   "liquid glass kinh trong ios","3d clay","cyberpunk","paper","mono","game 8bit","titanium","dan",
   "fluffy cotton fur bong gon bong long xu mem may","thu nhoi bong gau bong teddy bear plush tho","kim loai sat thep dinh tan","da soi da tang xi mang granite",
@@ -139,10 +141,23 @@ final class Atlas {
   "festival firework fireworks 烟花 节日",
   "festival mooncake mid autumn 中秋 月饼",
   "festival hot air balloon 气球 节日",
-  "festival gift wrap present 礼物 节日"
+  "festival gift wrap present 礼物 节日",
+  "non la palm hat vietnam hue 越南 斗笠",
+  "hoi an lantern old town vietnam 会安 灯笼",
+  "ruong bac thang mu cang chai sapa terrace rice mountain 梯田",
+  "phin ca phe sai gon vietnam coffee espresso 咖啡",
+  "paw cat paws meo bong kitten 猫爪",
+  "cuu may sheep lamb wool plush chenille 羊毛",
+  "gau len handmade knitted teddy bear 毛绒 小熊",
+  "buom ni felt butterfly plush stitch 蝴蝶",
+  "optical liquid glass lens ice refraction 透镜",
+  "pearl dew bubble opal glass 露珠",
+  "rain window wet glass drops 雨滴",
+  "ribbon light aurora glass rainbow 极光 彩虹"
  };
  static boolean in(int f,int cat){
-  if(cat==0)return f>=ASTRONAUT;
+  if(cat==0)return f>=NONLA;
+  if(cat>=VIET51&&cat<=GLASS51)return f>=NONLA&&(f-NONLA)/4==cat-VIET51;
   if(cat>=COSMOS&&cat<=FEST)return f>=ASTRONAUT&&(f-ASTRONAUT)/4==cat-COSMOS;
   if(cat>=PIXELART&&cat<=SEASONS)return f>=BITCASTLE&&(f-BITCASTLE)/4==cat-PIXELART;
   if(cat==PETS)return f>=SHIBA&&f<BOBA;
@@ -963,7 +978,19 @@ final class Atlas {
     p("Bạc hà",0xc0fff3,0x66dfbe,0x073939,4),
     p("Đêm sao",0x26395e,0x0c101f,0x73eeff,4),
     p("Hổ phách",0xfce2a7,0xf9924d,0x56210e,4),
-    p("Mật vàng",0xffe79c,0xf5ae50,0x542813,4))
+    p("Mật vàng",0xffe79c,0xf5ae50,0x542813,4)),
+   s("Nón lá","Lá đan xếp nan, quai lụa và vành tre",milk,pine,aqua,plum,honey,azur),
+   s("Phố Hội","Đèn giấy trên mái ngói, sắc nước sông Hoài",azur,honey,plum,aqua,pine,peach),
+   s("Mùa lúa","Ruộng bậc thang uốn quanh triền núi",moss,pine,gold,azur,blue,plum),
+   s("Cà phê phin","Giọt cà phê rơi trên lớp sữa đặc",brown,milk,night,aqua,plum,cream),
+   s("Đệm chân mèo","Bốn đệm thịt tròn mềm trên lớp nhung",cream,violet,peach,pine,milk,slate),
+   s("Cừu mây","Từng lọn len cuộn thành bờm cừu",milk,night,lilac,azur,peach,pine),
+   s("Gấu len","Tai len và mũi thêu nổi trên mặt đan",brown,cream,pine,ice,plum,milk),
+   s("Bướm nỉ","Cánh vải ghép đôi với đường chỉ nổi",lilac,plum,blue,azur,cream,pine),
+   s("Kính quỹ đạo","Vòng thấu kính nổi trên mặt phản chiếu",laser,ice,night,aqua,violet,peach),
+   s("Ngọc nước","Giọt ngọc nổi lên trong quầng sáng mỏng",aqua,azur,rose,plum,ice,pine),
+   s("Mưa trên kính","Hạt nước đọng và vệt mưa xiên qua nền",pine,fog,azur,lilac,night,aqua),
+   s("Lụa ánh sáng","Dải quang phổ uốn lượn qua bốn cạnh",neon,blue,azur,lilac,night,aqua)
   };
   Set[] out=Arrays.copyOf(base,base.length+extra.length);
   System.arraycopy(extra,0,out,base.length,extra.length);
@@ -1000,7 +1027,8 @@ final class Atlas {
    "Cốm đường","Vạch màn hình",
    "Độ dài khăn","Độ dài tai","Độ dài ria","Bề rộng cánh","Đốm tròn","Độ to bàn tay","Độ dày vằn","Tua mang","Số trân châu","Số ô bánh","Lượng cốm","Hạt sô cô la","Hạt dưa","Độ chảy sốt","Hạt dâu","Độ xốp","Số lớp vảy","Bụi phép","Số mặt cắt","Chiều cao lửa","Số lông cánh","Số nhánh băng","Số đường xoáy","Chấm trên mũ",
    "Số lớp gạch","Số tim","Mật độ sao","Tầng đất","Độ dài tua","Số vạch đo","Số bọt khí","Độ cao sóng","Độ sáng đèn","Số răng","Vạch năng lượng","Góc cánh quạt","Số cánh rơi","Số tia nắng","Số lá rơi","Mật độ tuyết",
-   "Vạch áp suất","Độ dài lửa","Góc vệ tinh","Vòng bụi sao","Vân đệm","Số phím","Độ cao cột","Vạch chỉnh","Số đom đóm","Tàn lửa","Vạch chia","Lớp núi","Số cánh","Số gai","Ô mật","Gợn hồ","Làn mây","Vệt cọ","Hàng vảy","Bọt trà","Tia pháo","Nếp khuôn","Số dải vải","Bề rộng nơ"};
+   "Vạch áp suất","Độ dài lửa","Góc vệ tinh","Vòng bụi sao","Vân đệm","Số phím","Độ cao cột","Vạch chỉnh","Số đom đóm","Tàn lửa","Vạch chia","Lớp núi","Số cánh","Số gai","Ô mật","Gợn hồ","Làn mây","Vệt cọ","Hàng vảy","Bọt trà","Tia pháo","Nếp khuôn","Số dải vải","Bề rộng nơ",
+    "Số nan lá","Dây đèn","Thửa ruộng","Giọt cà phê","Độ mịn đệm","Lọn len","Mật độ sợi","Chấm cánh","Vành khúc xạ","Số hạt ngọc","Mật độ mưa","Số dải sáng"};
   return labels[f-8];
  }
 }

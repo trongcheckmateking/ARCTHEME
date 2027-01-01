@@ -29,7 +29,7 @@ final class MewLab {
   MewOptions o=opt();
   LinearLayout cap=a.row();parent.addView(cap);
   a.add(cap,a.tx("Pin động",19,TEXT,true),0,-2,1);
-  cap.addView(a.tx("8 kiểu",13,MINT,true));
+  cap.addView(a.tx(SKINS.length+" kiểu",13,MINT,true));
   LinearLayout row=null;
   for(int i=0;i<SKINS.length;i++){
    if(i%4==0){a.gap(parent,7);row=a.row();parent.addView(row);}else a.gap(row,6);

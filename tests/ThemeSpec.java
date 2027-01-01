@@ -37,7 +37,7 @@ public class ThemeSpec {
    Bitmap adjusted=art.render("luuly_chatgpt",g.adjust(12,37).withSize(74));
    assertFalse(adjusted.sameAs(b));b.recycle();adjusted.recycle();
   }
-  assertEquals(976,imageIds.size());
+  assertEquals(1048,imageIds.size());
  }
  @Test public void stableCoversAfterRedraw(){
   for(int f=1;f<Themes.all.length;f++)for(boolean light:new boolean[]{false,true}){

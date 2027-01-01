@@ -62,7 +62,7 @@ public class GallerySpec {
   }
  }
  @Test public void themesSearchAndRange(){
-  assertEquals(164,Themes.all.length);assertEquals(976,Themes.TOTAL);
+  assertEquals(176,Themes.all.length);assertEquals(1048,Themes.TOTAL);
   for(int f=0;f<Themes.all.length;f++)for(int k=0;k<Themes.size(f);k++){
    int id=Themes.index(f,k);assertEquals(f,Themes.family(id));
    assertEquals(id,GlassStyle.decode(GlassStyle.preset(id).encode()).material);
@@ -86,7 +86,7 @@ public class GallerySpec {
   try(ActivityController<MainActivity> ctl=Robolectric.buildActivity(MainActivity.class).setup()){
    MainActivity a=ctl.get();waitFor(a);String before=a.style.encode();
    snap(a,"arc41-onboard");
-   ImageView first=(ImageView)pick(find(a.frame,"Xem bộ Mũ phi hành gia"),ImageView.class);
+   ImageView first=(ImageView)pick(find(a.frame,"Xem bộ Nón lá"),ImageView.class);
    assertNotNull(first.getDrawable());
    ImageView last=(ImageView)pick(find(a.frame,"Xem bộ Sticker"),ImageView.class);
    assertNull(last.getDrawable());

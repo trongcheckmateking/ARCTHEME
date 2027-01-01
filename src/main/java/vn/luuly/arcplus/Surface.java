@@ -33,7 +33,8 @@ class Surface {
  static Bitmap make(GlassStyle g){
   Bitmap bitmap=Finish.empty();
   Canvas canvas=new Canvas(bitmap);int family=Themes.family(g);
-  Surface surface=family>=ASTRONAUT?new VoyageArt(g,canvas):
+  Surface surface=family>=NONLA?new StudioArt(g,canvas):
+    family>=ASTRONAUT?new VoyageArt(g,canvas):
     family>=BITCASTLE?new AdventureArt(g,canvas):
     family>=WYRM?new MagicArt(g,canvas):
     family>=BOBA?new BakeryArt(g,canvas):

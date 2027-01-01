@@ -34,7 +34,7 @@ public class ShowcaseSpec {
  @Test public void nativeArtComparison()throws Exception{
   art=new Art(RuntimeEnvironment.getApplication());
   String[] names={"zalo","chatgpt","youtube","gmail","phone","shopee"};
-  start(2640,280+41*286,"164 chủ đề icon","Mỗi bộ hiển thị một kiểu mẫu trên Zalo, ChatGPT và YouTube.");
+  start(2640,280+44*286,"176 chủ đề icon","Mỗi bộ hiển thị một kiểu mẫu trên Zalo, ChatGPT và YouTube.");
   for(int n=0;n<Themes.all.length;n++){
    int f=(n+8)%Themes.all.length,x=41+n%4*644,y=285+n/4*286;
    GlassStyle style=GlassStyle.preset(Themes.first(f));

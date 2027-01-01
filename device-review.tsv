@@ -6,6 +6,7 @@ Facebook	luuly_facebook	com.facebook.katana
 MoMo	luuly_momo	com.mservice.momotransfer
 Instagram	luuly_instagram	com.instagram.android
 ChatGPT	luuly_chatgpt	com.openai.chatgpt
+ChatGPT 1	luuly_chatgpt	org.clone.app7
 Điện thoại	luuly_phone	com.google.android.dialer
 Danh bạ	luuly_contacts	com.google.android.contacts
 ACB ONE	luuly_acb	mobile.acb.com.vn
@@ -123,6 +124,5 @@ UEH Students	luuly_arc_443a7c678	vn.edu.ueh.students
 Speak	luuly_arc_449294264	com.selabs.speak
 Migii HSK	luuly_arc_475d27eac	com.eup.migiihsk
 GrabMerchant	luuly_arc_475f2cd88	com.grab.merchant
-UEH Alumni	luuly_arc_47aaa61d5	vn.ueh.alumni.alumni_mobile
-Manus AI	luuly_arc_47fb70490	tech.butterfly.app
-Stockfish	luuly_arc_488797a68	com.stockfish141
+Nhân bản điện thoại	luuly_clone	com.oplus.phoneclone
+Sao chép điện thoại	luuly_clone	com.coloros.backuprestore

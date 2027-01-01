@@ -60,12 +60,17 @@ final class ArcShelf {
   link(page,"Áp dụng","Art+, Live Icon và xuất APK",R.drawable.nav_done,()->a.gallery.apply());
  }
  void profile(){
-  a.heading("Cá nhân","Arc Studio 5.0  ·  Lưu trên máy");
+  a.heading("Cá nhân","Arc Studio 5.1  ·  Lưu trên máy");
   LinearLayout page=a.page();
   link(page,"Mew và pin động",CompanionPreview.subtitle(a),R.drawable.ic_mew,()->MewSettings.open(a));
   link(page,"Kiểu đã lưu",a.getSharedPreferences("saved_looks",0).getAll().size()+" kiểu cá nhân",R.drawable.nav_books,a::savedLooks);
   link(page,"Nhóm ứng dụng",a.batch.names().size()+" nhóm đã lưu",R.drawable.nav_apps,()->a.show(1));
   link(page,"Cài đặt Arc","Mật độ icon, tên và chuyển động",R.drawable.nav_studio,a::preferences);
+  link(page,"Bản cập nhật","Xem bản mới nhất trên GitHub",R.drawable.nav_done,()->{
+   try{
+    a.startActivity(new Intent(Intent.ACTION_VIEW,android.net.Uri.parse("https://github.com/trongcheckmateking/ARCTHEME/releases/latest")));
+   }catch(ActivityNotFoundException | SecurityException e){a.note("Không mở được GitHub. Hãy thử lại bằng trình duyệt.");}
+  });
   a.title(page,"Bản phối trên máy");
   page.addView(a.info("Lưu kiểu icon chung và các tùy chọn Mew vào 3 ô. Khôi phục sẽ tắt Mew nổi để bạn kiểm tra trước khi bật lại."));a.gap(page,12);
   SharedPreferences saved=a.getSharedPreferences("arc_mix_50",0);

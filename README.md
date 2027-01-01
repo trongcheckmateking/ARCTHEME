@@ -1,8 +1,16 @@
 # ARCTHEME
 
-**Arc Studio 5.0** · Tùy biến icon, widget và thú cưng trên Android 10 trở lên. Dùng chung với launcher và hình nền hiện tại.
+**Arc Studio 5.1** · Tùy biến icon, widget và thú cưng trên Android 10 trở lên. Dùng chung với launcher và hình nền hiện tại.
 
-[Tải APK 5.0](https://github.com/trongcheckmateking/ARCTHEME/releases/download/v5.0/Arc-Studio-5.0.apk) · [Hướng dẫn đầy đủ](GUIDE.md) · [Xem 8 kiểu pin](docs/media/Arc-5.0-Pin.mp4) · [Kiểm thử](docs/QA-5.0.md)
+[Tải APK 5.1](https://github.com/trongcheckmateking/ARCTHEME/releases/download/v5.1/Arc-Studio-5.1.apk) · [Hướng dẫn đầy đủ](GUIDE.md) · [Video 8 mẫu pin của 5.0](docs/media/Arc-5.0-Pin.mp4) · [Kiểm thử](docs/QA-5.1.md)
+
+### Mới trong 5.1
+
+Chọn **Khám phá → Mới** để xem 12 chủ đề. Mở **Tùy chỉnh → So sánh** để kéo vạch phân cách trên một icon. Dùng mũi tên để đổi ứng dụng mà vẫn giữ vị trí vạch chia. Trong **Mew**, thử Dấu chân, Trà sữa, Hoa sen hoặc Mặt trăng.
+
+<img src="docs/media/Arc-5.1.png" width="660" alt="Ảnh từ bộ vẽ Android gồm 12 chủ đề Sắc Việt, Bông mềm và Kính màu">
+
+[Tải bản web chạy riêng](https://github.com/trongcheckmateking/ARCTHEME/releases/download/v5.1/Arc-Studio-5.1-Web.zip) · [Mã web và hướng dẫn](web/README.md)
 
 <table>
 <tr>
@@ -11,8 +19,8 @@
 
 ### Dùng thử
 
-1. Tải **Arc-Studio-5.0.apk**. Nếu đang dùng bản phát hành 4.9, chọn **Cập nhật** để giữ dữ liệu.
-2. Vào **Khám phá** để chọn trong 164 chủ đề với 976 kiểu. Mở **Studio** để tùy chỉnh từng icon hoặc chọn theo nhóm.
+1. Tải **Arc-Studio-5.1.apk**. Nếu đang dùng bản phát hành 5.0, chọn **Cập nhật** để giữ dữ liệu.
+2. Vào **Khám phá** để chọn trong 176 chủ đề với 1.048 kiểu. Mở **Studio** để tùy chỉnh từng icon hoặc chọn theo nhóm.
 3. Chọn **Mew → Thử pin động**. Thử kéo mức pin, chọn màu, đổi trạng thái sạc và chạm vào bé.
 4. Bật **Tự đổi** để hiện thẻ khi sạc hoặc pin yếu. Khi đủ pin và đã rút sạc, bé đi dạo.
 5. Vào **Cá nhân** để lưu ba bản phối và đổi lại bất cứ lúc nào.
@@ -37,6 +45,7 @@
 | [arcplus](src/main/java/vn/luuly/arcplus) | Studio, kho chủ đề, bộ vẽ icon, xuất gói và Live Icon |
 | [arcwidgets](src/main/java/vn/luuly/arcwidgets) | Widget, Mew, hiệu ứng pin, tương tác và lịch ngủ |
 | [app](app) và [template](template) | Ứng dụng Android và mẫu gói icon |
+| [web](web) | Mã nguồn bản xem thử, ảnh mẫu, phông chữ, hoạt ảnh và kiểm tra trên Node.js |
 | [tests](tests) | Bài kiểm thử JUnit, Robolectric và kiểm tra APK |
 | [docs](docs) | Lịch sử kiểm thử, ghi chú dự án và hình xem trước |
 
@@ -53,6 +62,6 @@ Khi dựng cục bộ, script tạo khóa phát triển riêng trong thư mục 
 
 ### Xác minh bản phát hành
 
-Bản Android có mã gói `vn.luuly.arcplus`, mã phiên bản 50 và kích thước 25.434.419 byte. Tải [SHA256SUMS](SHA256SUMS) vào cùng thư mục với APK rồi chạy `sha256sum -c SHA256SUMS`. Xem [ghi chú 5.0](CHANGELOG.md) để biết phạm vi đã kiểm thử. Chưa kiểm tra trực tiếp trên realme GT 8 Pro ROM nội địa.
+Bản Android có mã gói `vn.luuly.arcplus`, mã phiên bản 51 và kích thước 25.463.943 byte. Tải [SHA256SUMS](SHA256SUMS) vào cùng thư mục với APK rồi chạy `sha256sum -c SHA256SUMS`. Xem [ghi chú 5.1](CHANGELOG.md) để biết phạm vi đã kiểm thử. Chưa kiểm tra trực tiếp trên realme GT 8 Pro ROM nội địa.
 
 Thông tin giấy phép tài nguyên có trong [Simple Icons](app/assets/SimpleIcons.txt) và [Lucide](app/assets/Lucide.txt). Tên và logo thuộc các chủ thể tương ứng.

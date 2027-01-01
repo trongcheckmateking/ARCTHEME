@@ -41,8 +41,8 @@ public class SeparateSpec {
     assertEquals(pack.pkg,PackTarget.of(g).pkg);assertTrue(pack.filename(g).matches("Arc-[0-9]{2,3}-[a-z0-9]+-[a-z0-9]+\\.apk"));
    }
   }
-  for(String pkg:new String[]{"invalid","vn.luuly.arcplus.theme00","vn.luuly.arcplus.theme165","vn.luuly.arcplus.theme01.bad","vn.luuly.arcplus.theme+1"})assertNull(PackTarget.fromPackage(pkg));
-  assertEquals(164,ids.size());assertEquals(976,count);
+  for(String pkg:new String[]{"invalid","vn.luuly.arcplus.theme00","vn.luuly.arcplus.theme177","vn.luuly.arcplus.theme01.bad","vn.luuly.arcplus.theme+1"})assertNull(PackTarget.fromPackage(pkg));
+  assertEquals(176,ids.size());assertEquals(1048,count);
  }
  @Test public void browseBothCollections()throws Exception{
   try(ActivityController<MainActivity> ctl=Robolectric.buildActivity(MainActivity.class).setup()){

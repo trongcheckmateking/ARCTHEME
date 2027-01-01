@@ -112,6 +112,51 @@ final class ArcGauge extends View {
      shine();c.drawCircle(50,50,24,p);c.rotate(-28,50,50);
      line(0xccdcd6ff,4);c.drawOval(10,39,90,61,p);
      spot(c,50+40*cos(t),50+11*sin(t),6,0xffffc685);spot(c,63,17,3,-1);break;
+    case 8:{
+     // Four toes and a common fill line through the pad.
+     path.moveTo(50,39);path.cubicTo(32,39,7,72,21,85);
+     path.cubicTo(32,96,40,86,50,86);path.cubicTo(60,86,68,96,79,85);
+     path.cubicTo(93,72,68,39,50,39);path.close();
+     for(int j=0;j<4;j++){
+      float x=16+j*22,y=(j==0||j==3?36:21)+3*sin(4*t-j)*a;
+      box.set(x-8,y-12,x+8,y+12);path.addOval(box,Path.Direction.CCW);
+     }
+     fill(ghost);c.drawPath(path,p);c.save();c.clipPath(path);
+     fillTo(c,v,a*.48f,t*2);c.restore();line(color,3);c.drawPath(path,p);
+     spot(c,38,63,3,INK);spot(c,62,63,3,INK);line(INK,3);c.drawArc(44,64,56,73,8,164,false,p);break;
+    }
+    case 9:{
+     line(MILK,6);c.drawLine(57,44,70,6,p);
+     path.moveTo(18,24);path.lineTo(82,24);path.lineTo(72,92);path.lineTo(28,92);path.close();
+     fill(ghost);c.drawPath(path,p);c.save();c.clipPath(path);
+     c.translate(0,24);c.scale(1,.68f);fillTo(c,v,a*1.3f,t*3);
+     for(int j=0;j<5;j++){
+      float x=35+7.5f*j,y=84-(j%2)*14-5*sin(t*3+j)*a;
+      spot(c,x,y,5,INK);spot(c,x-1,y-1,1.6f,MILK);
+     }
+     c.restore();line(color,4);c.drawPath(path,p);line(MILK,7);c.drawLine(14,23,86,23,p);break;
+    }
+    case 10:{
+     float open=18+v*16+a*3*sin(t*2);
+     for(int i=-2;i<=2;i++){
+      c.save();c.rotate(i*open,50,77);
+      path.reset();path.moveTo(50,83);path.cubicTo(20,63,44,28,50,11+Math.abs(i)*8);
+      path.cubicTo(56,28,80,63,50,83);path.close();
+      fill(ghost);c.drawPath(path,p);c.save();c.clipPath(path);
+      c.translate(0,11+Math.abs(i)*8);c.scale(1,(72-Math.abs(i)*8)/100f);
+      fillTo(c,v,.18f*a,t*2);c.restore();line(color,2.8f);c.drawPath(path,p);c.restore();
+     }
+     line(MILK,3);c.drawLine(28,92,72,92,p);spot(c,50,78,5,0xffffcb68);break;
+    }
+    case 11:{
+     line(ghost,6);c.drawCircle(50,50,43,p);
+     if(v>0){line(color,6);c.drawArc(7,7,93,93,-90,360*v,false,p);}
+     path.moveTo(63,24);path.cubicTo(24,8,8,72,49,79);path.cubicTo(65,81,76,71,79,58);
+     path.cubicTo(49,68,38,38,63,24);path.close();shine();c.drawPath(path,p);
+     float sz=5+3*a*sin(t*3);fill(MILK);c.drawOval(63-sz,36-sz*.25f,63+sz,36+sz*.25f,p);
+     c.drawOval(63-sz*.25f,36-sz,63+sz*.25f,36+sz,p);
+     spot(c,74,47,2+a*cos(t*3),MILK);break;
+    }
     default:
      fill(color);c.drawRoundRect(40,9,60,22,4,4,p);box.set(22,19,78,88);
      line(color,5);c.drawRoundRect(box,11,11,p);shine();c.drawRoundRect(28,82-v*57,72,82,5,5,p);

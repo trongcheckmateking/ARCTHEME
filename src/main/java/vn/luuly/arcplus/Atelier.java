@@ -20,6 +20,12 @@ abstract class Atelier extends Surface {
  }
  static int lift(int family){
   switch(family){
+   case NONLA:return 23;
+   case HOIAN:return 9;
+   case TERRACE:return -10;
+   case PHIN:return 7;
+   case PAW:return 27;
+   case WOOLLY:case PLUSH:return 19;
    case ROCKET:return -5;
    case PIANOKEY:return -10;
    case RIBBON:return 21;
@@ -57,6 +63,12 @@ abstract class Atelier extends Surface {
   Path path=new Path(Lens.shape(style.curve));
   float x=1,y=1,offset=0;
   switch(family){
+   case NONLA:x=.88f;y=.74f;offset=24;break;
+   case PHIN:x=.78f;y=.83f;offset=6;break;
+   case PAW:x=.82f;y=.70f;offset=31;break;
+   case WOOLLY:x=.79f;y=.72f;offset=14;break;
+   case PLUSH:x=.87f;y=.82f;offset=17;break;
+   case MOTH:x=.71f;y=.78f;break;
    case ASTRONAUT:x=.855f;y=.92f;break;
    case ROCKET:x=.73f;y=.78f;offset=-6;break;
    case ORBITAL:x=y=.73f;break;

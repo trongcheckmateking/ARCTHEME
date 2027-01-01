@@ -120,7 +120,7 @@ public class WorkspaceSpec {
    MainActivity a=ctl.get();waitFor(a);String saved=a.style.encode();
    tap(a,"Lọc Mới");int found=0;
    for(Themes.Set theme:Themes.all)if(find(a.body,"Xem bộ "+theme.name)!=null)found++;
-   assertEquals(24,found);assertNotNull(find(a.body,"Xem bộ Tên lửa"));
+   assertEquals(12,found);assertNotNull(find(a.body,"Xem bộ Phố Hội"));
    assertNull(find(a.body,"Xem bộ Đèn lồng"));snap(a,"arc43-new-page");
    tap(a,"Lọc Mới");
    tap(a,"Xem bộ Đèn lồng");tap(a,"Thử Tím Huế");

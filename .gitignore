@@ -23,3 +23,9 @@ __pycache__/
 /app/res/drawable-nodpi/
 /template/res/drawable-nodpi/
 .nomedia
+
+/app/res/drawable-nodpi-v29/
+/web/dist/img/
+/web/dist/*.woff
+/web/dist/app.png
+/web/dist/releases/

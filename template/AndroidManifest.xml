@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="vn.luuly.arcplus.personal" android:versionCode="17" android:versionName="5.0">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="vn.luuly.arcplus.personal" android:versionCode="18" android:versionName="5.1">
  <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
  <application android:theme="@style/AppTheme" android:label="Arc Studio · Cá nhân" android:icon="@drawable/app_icon" android:allowBackup="false" android:usesCleartextTraffic="false">
  <activity android:name="vn.luuly.arcpack.PackActivity" android:exported="true">

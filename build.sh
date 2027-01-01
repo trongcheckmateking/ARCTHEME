@@ -32,7 +32,7 @@ javac8 -classpath "$BT/lib/apksigner.jar" -d build/main-classes $(find src/main/
 (cd build/main-dex; TZ=UTC touch -t 200001010000 classes*.dex; TZ=UTC zip -q -X -9 ../app.apk classes*.dex)
 python3 graphics.py build/app.apk
 "$BT/zipalign" -f -p 4 build/app.apk build/app-aligned.apk
-out=dist/Arc-Studio-5.0.apk
+out=dist/Arc-Studio-5.1.apk
 KS=${KS:-build/dev.p12}; PASSFILE=${PASSFILE:-build/dev.pass}
 if [[ "$KS" = "build/dev.p12" && ! -f "$KS" ]]; then
  umask 077

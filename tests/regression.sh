@@ -27,3 +27,4 @@ bash tests/run.sh vn.luuly.arcplus.ArcSpec \
   vn.luuly.arcplus.PhoneSpec \
   vn.luuly.arcplus.StudioSpec \
   vn.luuly.arcplus.ApplySpec
+bash tests/run.sh vn.luuly.arcplus.Studio51Spec
